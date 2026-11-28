@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-11-28T19:08:10.644Z",
+  "startedAt": "2026-11-28T22:44:48.880Z",
   "sources": {
     "arbeitnow": "900 offres",
     "remotive": "96 offres",
@@ -8,40 +8,41 @@
     "manuel": "1 offre(s)",
     "laBonneBoite": "314 entreprises"
   },
-  "summaries": "40 résumés IA",
-  "finishedAt": "2026-11-28T19:10:30.583Z",
+  "summaries": "résumés automatiques (IA indisponible : Gemini indisponible (gemini-omni-1.1-flash: 429, gemini-flash-latest: 503, gemini-3.8-flash: 0))",
+  "finishedAt": "2026-11-28T22:47:06.680Z",
   "fetched": 1756,
-  "unique": 1482,
-  "kept": 108,
+  "unique": 1479,
+  "kept": 107,
   "zones": {
     "autres": {
-      "trouvees": 876,
+      "trouvees": 875,
       "retenues": 0,
       "exclues": {
-        "aucun mot obligatoire": 165,
-        "lieu hors zone": 581,
+        "aucun mot obligatoire": 163,
+        "lieu hors zone": 582,
         "mot exclu dans le titre": 130
       }
     },
     "Genève": {
       "trouvees": 36,
-      "retenues": 3,
+      "retenues": 2,
       "exclues": {
         "note < 75": 17,
         "aucun mot obligatoire": 8,
         "mot exclu dans le titre": 7,
+        "offre trop ancienne": 1,
         "lieu hors zone": 1
       }
     },
     "Haute-Savoie": {
-      "trouvees": 242,
+      "trouvees": 240,
       "retenues": 17,
       "exclues": {
-        "note < 75": 156,
+        "note < 75": 153,
         "mot exclu dans le titre": 36,
         "lieu hors zone": 3,
         "aucun mot obligatoire": 20,
-        "offre trop ancienne": 10
+        "offre trop ancienne": 11
       }
     },
     "Lyon": {

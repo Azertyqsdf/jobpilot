@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T19:10:30.583Z",
+ "updatedAt": "2026-11-28T22:47:06.680Z",
  "jobs": [
   {
    "tags": [
@@ -553,7 +553,7 @@
    "id": "adzuna-5970817182",
    "source": "Adzuna",
    "title": "Responsable commercial - Supports impresions H/F (CDI)",
-   "company": "talents commerciaux",
+   "company": "Talents Commerciaux",
    "location": "1er-Arrondissement, Lyon",
    "remote": false,
    "url": "https://www.adzuna.fr/details/5970817182?utm_medium=api&utm_source=d81896fb",
@@ -1667,7 +1667,7 @@
    "id": "adzuna-5977273720",
    "source": "Adzuna",
    "title": "Responsable Commercial Industry Manager - Chimie H/F (CDI)",
-   "company": "talents commerciaux",
+   "company": "Talents Commerciaux",
    "location": "1er-Arrondissement, Lyon",
    "remote": false,
    "url": "https://www.adzuna.fr/details/5977273720?utm_medium=api&utm_source=d81896fb",
@@ -2249,7 +2249,7 @@
    "company": "Co-Efficience",
    "location": "Ecully, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5981883464?se=PPRREl_r8RGgp9ofPpeEiA&utm_medium=api&utm_source=d81896fb&v=46D05F128EBDE3CC8FB79F4434D21C6D8605B7E2",
+   "url": "https://www.adzuna.fr/details/5981883464?utm_medium=api&utm_source=d81896fb",
    "description": "80 commerciaux, 4 managers, plusieurs Business Units et une ambition forte : franchir un nouveau cap de croissance. Je recherche un Directeur Commercial H/F pour accompagner le développement d'un éditeur français de logiciels SaaS, rentable, solidement implanté sur ses marchés et disposant d'un portefeuille conséquent de clients TPE. L'entreprise dispose de véritables atouts commerciaux. Elle souhaite aujourd'hui aller plus loin en créant une direction commerciale transverse, après plusieurs an…",
    "contactEmail": null,
    "contract": "permanent",
@@ -3550,7 +3550,7 @@
    "company": "Les Colettes Sourcing",
    "location": "Ecully, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5977273286?se=XDQeE1_r8RGgp9ofPpeEiA&utm_medium=api&utm_source=d81896fb&v=73DD43CB5007F810F1BFCDFF2433AAF342DAC16A",
+   "url": "https://www.adzuna.fr/details/5977273286?utm_medium=api&utm_source=d81896fb",
    "description": "Rejoins une startup solidement installée et en forte croissance qui révolutionne le quotidien des commerçants grâce à des solutions digitales innovantes (encaissement, gestion des stocks, e-commerce). L'entreprise a pour objectif d'aider les commerces de proximité à pérenniser leur activité, en leur proposant une solution de caisse innovante : vente en ligne, gestion des stocks, carnet de commandes connecté, gestion d'une base de données clients, comptabilité, statistiques L'équipe est jeune e…",
    "contactEmail": null,
    "contract": "permanent",
@@ -4525,48 +4525,6 @@
    "recruiterWhy": "employeur direct",
    "reference": null,
    "summary": "Plongez dans l'univers vibrant de Maison Nô, au coeur de Lyon ! Niché dans le 1er arrondissement, cet hôtel design et contemporain cultive un art de vivre urbain, élégant et chaleureux. Maison Nô, c'est un lieu où se croisent voyageurs, lyonnais, amis et curieux autour d'une même envie : partager, découvrir et profiter."
-  },
-  {
-   "id": "adzuna-5970787746",
-   "source": "Adzuna Suisse",
-   "title": "IT Project Manager",
-   "company": "Michael Page Switzerland",
-   "location": "Kanton Genf, Schweiz",
-   "remote": false,
-   "url": "https://www.adzuna.ch/land/ad/5970787746?se=TItHFl_r8RGJUPCTQCT0_w&utm_medium=api&utm_source=d81896fb&v=6CB7D19AECE6D9E712F2FD338860D9A9EE6E5FEC",
-   "description": "Ref 2583842 | Date: 18 Nov 2026 Our client is seeking an experienced IT Project Manager to lead the delivery and continuous improvement of strategic software initiatives supporting business operations and customer-facing services worldwide. IT Project Manager Our client is an international company located in Geneva. Description Our client is seeking an experienced IT Project Manager to lead the delivery and continuous improvement of strategic software initiatives supporting business operations …",
-   "contactEmail": null,
-   "contract": "",
-   "salary": "",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryPredicted": false,
-   "salaryCurrency": "CHF",
-   "postedAt": "2026-11-18T22:15:28Z",
-   "tags": [
-    "Unknown"
-   ],
-   "score": 78,
-   "reasons": [
-    "Compétences : Management d'équipe, Gestion de projets, Développement international",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Management d'équipe",
-    "Gestion de projets",
-    "Développement international"
-   ],
-   "status": "new",
-   "firstSeen": "2026-11-25T23:02:33.617Z",
-   "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
-   },
-   "viaAgency": true,
-   "viaPlatform": false,
-   "recruiterWhy": "cabinet / agence de recrutement connu",
-   "reference": "2583842",
-   "summary": "Ref 2583842 | Date: 18 Nov 2026 Our client is seeking an experienced IT Project Manager to lead the delivery and continuous improvement of strategic software initiatives supporting business operations and customer-facing services worldwide. IT Project Manager Our client is an international company located in Geneva."
   },
   {
    "id": "adzuna-5971976471",
