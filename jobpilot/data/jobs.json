@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T19:35:46.504Z",
+ "updatedAt": "2026-11-29T23:08:51.720Z",
  "jobs": [
   {
    "tags": [
@@ -1796,6 +1796,50 @@
    "reference": null,
    "summary": "Rattaché à l'agence de Lyon 7e, vous participez au développement de l'activité BTP dans le recrutement et le travail temporaire. Vous assurez notamment la prospection commerciale et la conquête de nouveaux clients sur le secteur lyonnais.",
    "summaryAi": true
+  },
+  {
+   "id": "adzuna-5981513541",
+   "source": "Adzuna",
+   "title": "Consultant en recrutement Life Science",
+   "company": "KARPOS RH",
+   "location": "Lyon, Rhône",
+   "remote": false,
+   "url": "https://www.adzuna.fr/details/5981513541?utm_medium=api&utm_source=d81896fb",
+   "description": "Votre double mission Vous développez votre portefeuille clients et vous pilotez vos mandats de recrutement, sur les fonctions commerciales et marketing en Life Sciences. 1 · Développer • Prospecter et développer votre portefeuille de clients (PME, ETI, grands comptes) : identification de cibles, rendez-vous de découverte • Cadrer le besoin, construire la proposition commerciale et conclure les mandats • Fidéliser dans la durée : suivi de l’intégration, satisfaction, mandats récurrents • Représe…",
+   "contactEmail": "contact@karpos-rh.com",
+   "contract": "permanent",
+   "salary": "",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-11-28T08:47:16Z",
+   "tags": [
+    "Unknown"
+   ],
+   "score": 95,
+   "reasons": [
+    "Compétences : Négociation grands comptes, Gestion de portefeuille clients, Recrutement",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Négociation grands comptes",
+    "Gestion de portefeuille clients",
+    "Recrutement"
+   ],
+   "status": "new",
+   "firstSeen": "2026-11-29T23:06:12.282Z",
+   "salaryAnnual": {
+    "label": "Salaire annuel non indiqué",
+    "known": false
+   },
+   "viaAgency": true,
+   "viaPlatform": false,
+   "recruiterWhy": "cabinet / agence de recrutement connu",
+   "reference": null,
+   "summary": "Votre double mission Vous développez votre portefeuille clients et vous pilotez vos mandats de recrutement, sur les fonctions commerciales et marketing en Life Sciences. 1 · Développer • Prospecter et développer votre portefeuille de clients (PME, ETI, grands comptes) : identification de cibles, rendez-vous de découver",
+   "contactEmailSource": "https://karpos-rh.com/contacter-notre-equipe/",
+   "contactEmailWhy": "petite entreprise (10 à 19 salariés)"
   },
   {
    "id": "adzuna-5981512550",
@@ -3822,46 +3866,6 @@
    "recruiterWhy": "employeur direct",
    "reference": null,
    "summary": "VOTRE MISSION Véritable ambassadeur(rice) de l'entreprise sur votre secteur, vous aurez pour mission de développer la prescription et de transformer les opportunités commerciales en ventes concrètes."
-  },
-  {
-   "id": "adzuna-5972006664",
-   "source": "Adzuna",
-   "title": "Responsable Commercial Technique marché France H/F (CDI)",
-   "company": "Michael Page",
-   "location": "4ème-Arrondissement, Lyon",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5972006664?utm_medium=api&utm_source=d81896fb",
-   "description": "Notre client évolue dans l'univers des solutions d'automatisation industrielle et du mouvement linéaire. Présent sur des marchés internationaux, notre client favorise la proximité avec sa clientèle, l'innovation et la qualité de service. Responsabilités du poste : * Être en charge des initiatives commerciales sur le marché français, tant auprès des distributeurs que des clients directs : se concentrer sur les nouvelles opportunités commerciales, les visites clients et la gestion de la relation …",
-   "contactEmail": null,
-   "contract": "permanent",
-   "salary": "",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-11-19T20:07:26Z",
-   "tags": [
-    "Unknown"
-   ],
-   "score": 78,
-   "reasons": [
-    "Compétences : Direction commerciale",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Direction commerciale"
-   ],
-   "status": "new",
-   "firstSeen": "2026-11-25T23:02:33.617Z",
-   "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
-   },
-   "viaAgency": true,
-   "viaPlatform": false,
-   "recruiterWhy": "l'annonce indique un recrutement pour un client",
-   "reference": null,
-   "summary": "Notre client évolue dans l'univers des solutions d'automatisation industrielle et du mouvement linéaire. Présent sur des marchés internationaux, notre client favorise la proximité avec sa clientèle, l'innovation et la qualité de service."
   },
   {
    "id": "adzuna-5979097009",
