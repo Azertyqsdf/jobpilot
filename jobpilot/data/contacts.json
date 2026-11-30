@@ -4728,5 +4728,34 @@
     "reason": "site officiel introuvable",
     "v": 3,
     "checkedAt": "2026-11-28T14:21:51.759Z"
+  },
+  "talent in sight": {
+    "name": "TALENT IN SIGHT",
+    "website": "https://www.talent-in-sight.fr/",
+    "email": "recrutement@talent-in-sight.fr",
+    "source": "https://www.talent-in-sight.fr/candidats.html",
+    "verified": "nom",
+    "kind": "recrutement",
+    "v": 3,
+    "isRecruiter": true,
+    "sirens": [
+      "813570488",
+      "131406423"
+    ],
+    "generic": {
+      "email": "contact@talent-in-sight.fr",
+      "source": "https://www.talent-in-sight.fr/contact"
+    },
+    "checkedAt": "2026-11-30T17:07:58.782Z"
+  },
+  "cdg conseil": {
+    "name": "CDG CONSEIL",
+    "website": "https://www.cdgconseil.com/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": true,
+    "sirens": [],
+    "generic": null,
+    "checkedAt": "2026-11-30T17:08:02.309Z"
   }
 }
