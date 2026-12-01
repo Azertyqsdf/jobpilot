@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T17:07:53.674Z",
+ "updatedAt": "2026-12-01T00:23:59.743Z",
  "jobs": [
   {
    "tags": [
@@ -54,6 +54,58 @@
    "reference": null,
    "summary": "Ce Business Manager IT prospecte des décideurs techniques et gère des comptes clés. Il faut un niveau Bac +5 et au moins deux ans d'expérience, dont un an en ESN ou conseil. Avantages : RTT, titres-restaurant et accès à des BSPCE.",
    "summaryAi": true
+  },
+  {
+   "id": "adzuna-5983362757",
+   "source": "Adzuna",
+   "title": "STRATEGIC KEY ACCOUNT MANAGER F/H",
+   "company": "TALENT IN SIGHT",
+   "location": "Lyon, Rhône",
+   "remote": false,
+   "url": "https://www.adzuna.fr/details/5983362757?utm_medium=api&utm_source=d81896fb",
+   "description": "Talent In Sight, Cabinet de Conseil en Recrutement, recherche pour la filiale française d’un Groupe industriel, spécialisé dans la fabrication, la commercialisation et l’installation de barrières de protections périmétriques pour les personnes, les machines et l’aménagement d’entrepôts : UN STRATEGIC KEY ACCOUNT MANAGER F/H Poste en home-office Vous souhaitez créer votre fonction et lancer une nouvelle gamme de produits auprès des grands acteurs de la logistique et de l’industrie ? Alors ce pos…",
+   "contactEmail": "recrutement@talent-in-sight.fr",
+   "contract": "permanent",
+   "salary": "48000–52000 €",
+   "salaryMin": 48000,
+   "salaryMax": 52000,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-11-30T14:19:51Z",
+   "tags": [
+    "Unknown"
+   ],
+   "score": 100,
+   "reasons": [
+    "Compétences : Management d'équipe, Négociation grands comptes, Gestion de portefeuille clients, Supply chain & logistique, Recrutement",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Management d'équipe",
+    "Négociation grands comptes",
+    "Gestion de portefeuille clients",
+    "Supply chain & logistique",
+    "Recrutement"
+   ],
+   "status": "sent",
+   "firstSeen": "2026-11-30T17:05:16.912Z",
+   "application": "adzuna-5983362757",
+   "salaryAnnual": {
+    "min": 48000,
+    "max": 52000,
+    "currency": "EUR",
+    "from": "year",
+    "estimated": false,
+    "known": true,
+    "label": "48 k–52 k € / an"
+   },
+   "viaAgency": true,
+   "viaPlatform": false,
+   "recruiterWhy": "le site de l'annonceur présente un cabinet de recrutement",
+   "reference": null,
+   "summary": "Talent In Sight, Cabinet de Conseil en Recrutement, recherche pour la filiale française d’un Groupe industriel, spécialisé dans la fabrication, la commercialisation et l’installation de barrières de protections périmétriques pour les personnes, les machines et l’aménagement d’entrepôts : UN STRATEGIC KEY ACCOUNT MANAGE",
+   "contactEmailSource": "https://www.talent-in-sight.fr/candidats.html",
+   "contactEmailWhy": "adresse de recrutement"
   },
   {
    "id": "adzuna-5974608493",
@@ -1014,22 +1066,22 @@
    "summaryAi": true
   },
   {
-   "id": "adzuna-5981346349",
+   "id": "adzuna-5980687279",
    "source": "Adzuna",
    "title": "Key Account Manager - Industrie H/F",
-   "company": "Direct Emploi",
+   "company": "Elodie Sumeire",
    "location": "Thyez, Bonneville",
    "remote": false,
-   "url": "https://www.adzuna.fr/details/5981346349?utm_medium=api&utm_source=d81896fb",
-   "description": "Description du poste : Rattaché(e) au Responsable de site, vous pilotez et développez un portefeuille de clients stratégiques, en veillant à leur satisfaction ainsi qu'à la rentabilité des affaires. Le poste est principalement orienté vers la gestion et le développement des clients existants (environ 90 % de l'activité), avec une forte dimension internationale.Vos missions :- Assurer la gestion, la fidélisation et le développement d'un portefeuille de comptes clés. - Identifier les besoins clie…",
+   "url": "https://www.adzuna.fr/details/5980687279?utm_medium=api&utm_source=d81896fb",
+   "description": "traitance industrielle constitue un véritable atout. Votre excellent relationnel, votre rigueur, votre autonomie et votre sens de la satisfaction client vous permettent de construire des relations commerciales solides et pérennes. Vu sur PMEjob",
    "contactEmail": null,
-   "contract": "",
-   "salary": "",
-   "salaryMin": null,
-   "salaryMax": null,
+   "contract": "permanent",
+   "salary": "58000–75000 €",
+   "salaryMin": 58000,
+   "salaryMax": 75000,
    "salaryPredicted": false,
    "salaryCurrency": "EUR",
-   "postedAt": "2026-11-28T05:53:32Z",
+   "postedAt": "2026-11-27T13:47:40Z",
    "tags": [
     "Unknown"
    ],
@@ -1044,17 +1096,21 @@
     "Gestion de portefeuille clients"
    ],
    "status": "new",
-   "firstSeen": "2026-11-28T14:19:23.015Z",
+   "firstSeen": "2026-11-29T14:22:45.512Z",
    "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
+    "min": 58000,
+    "max": 75000,
+    "currency": "EUR",
+    "from": "year",
+    "estimated": false,
+    "known": true,
+    "label": "58 k–75 k € / an"
    },
    "viaAgency": false,
-   "viaPlatform": true,
-   "recruiterWhy": "publiée sur un site d'annonces, employeur non nommé",
+   "viaPlatform": false,
+   "recruiterWhy": "employeur direct",
    "reference": null,
-   "summary": "Rattaché au Responsable de site, le Key Account Manager gère et développe des comptes clés existants avec une forte dimension internationale. Il veille à la satisfaction client et à la rentabilité des affaires.",
-   "summaryAi": true
+   "summary": "traitance industrielle constitue un véritable atout. Votre excellent relationnel, votre rigueur, votre autonomie et votre sens de la satisfaction client vous permettent de construire des relations commerciales solides et pérennes."
   },
   {
    "id": "adzuna-5981344970",
@@ -1101,22 +1157,22 @@
    "summaryAi": true
   },
   {
-   "id": "adzuna-5980687279",
+   "id": "adzuna-5981346349",
    "source": "Adzuna",
    "title": "Key Account Manager - Industrie H/F",
-   "company": "Elodie Sumeire",
+   "company": "Direct Emploi",
    "location": "Thyez, Bonneville",
    "remote": false,
-   "url": "https://www.adzuna.fr/details/5980687279?utm_medium=api&utm_source=d81896fb",
-   "description": "traitance industrielle constitue un véritable atout. Votre excellent relationnel, votre rigueur, votre autonomie et votre sens de la satisfaction client vous permettent de construire des relations commerciales solides et pérennes. Vu sur PMEjob",
+   "url": "https://www.adzuna.fr/details/5981346349?utm_medium=api&utm_source=d81896fb",
+   "description": "Description du poste : Rattaché(e) au Responsable de site, vous pilotez et développez un portefeuille de clients stratégiques, en veillant à leur satisfaction ainsi qu'à la rentabilité des affaires. Le poste est principalement orienté vers la gestion et le développement des clients existants (environ 90 % de l'activité), avec une forte dimension internationale.Vos missions :- Assurer la gestion, la fidélisation et le développement d'un portefeuille de comptes clés. - Identifier les besoins clie…",
    "contactEmail": null,
-   "contract": "permanent",
-   "salary": "58000–75000 €",
-   "salaryMin": 58000,
-   "salaryMax": 75000,
+   "contract": "",
+   "salary": "",
+   "salaryMin": null,
+   "salaryMax": null,
    "salaryPredicted": false,
    "salaryCurrency": "EUR",
-   "postedAt": "2026-11-27T13:47:40Z",
+   "postedAt": "2026-11-28T05:53:32Z",
    "tags": [
     "Unknown"
    ],
@@ -1131,21 +1187,17 @@
     "Gestion de portefeuille clients"
    ],
    "status": "new",
-   "firstSeen": "2026-11-29T14:22:45.512Z",
+   "firstSeen": "2026-11-28T14:19:23.015Z",
    "salaryAnnual": {
-    "min": 58000,
-    "max": 75000,
-    "currency": "EUR",
-    "from": "year",
-    "estimated": false,
-    "known": true,
-    "label": "58 k–75 k € / an"
+    "label": "Salaire annuel non indiqué",
+    "known": false
    },
    "viaAgency": false,
-   "viaPlatform": false,
-   "recruiterWhy": "employeur direct",
+   "viaPlatform": true,
+   "recruiterWhy": "publiée sur un site d'annonces, employeur non nommé",
    "reference": null,
-   "summary": "traitance industrielle constitue un véritable atout. Votre excellent relationnel, votre rigueur, votre autonomie et votre sens de la satisfaction client vous permettent de construire des relations commerciales solides et pérennes."
+   "summary": "Rattaché au Responsable de site, le Key Account Manager gère et développe des comptes clés existants avec une forte dimension internationale. Il veille à la satisfaction client et à la rentabilité des affaires.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5976870903",
@@ -1525,57 +1577,6 @@
    "summaryAi": true
   },
   {
-   "id": "adzuna-5983362757",
-   "source": "Adzuna",
-   "title": "STRATEGIC KEY ACCOUNT MANAGER F/H",
-   "company": "TALENT IN SIGHT",
-   "location": "Lyon, Rhône",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5983362757?utm_medium=api&utm_source=d81896fb",
-   "description": "Talent In Sight, Cabinet de Conseil en Recrutement, recherche pour la filiale française d’un Groupe industriel, spécialisé dans la fabrication, la commercialisation et l’installation de barrières de protections périmétriques pour les personnes, les machines et l’aménagement d’entrepôts : UN STRATEGIC KEY ACCOUNT MANAGER F/H Poste en home-office Vous souhaitez créer votre fonction et lancer une nouvelle gamme de produits auprès des grands acteurs de la logistique et de l’industrie ? Alors ce pos…",
-   "contactEmail": "recrutement@talent-in-sight.fr",
-   "contract": "permanent",
-   "salary": "48000–52000 €",
-   "salaryMin": 48000,
-   "salaryMax": 52000,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-11-30T14:19:51Z",
-   "tags": [
-    "Unknown"
-   ],
-   "score": 100,
-   "reasons": [
-    "Compétences : Management d'équipe, Négociation grands comptes, Gestion de portefeuille clients, Supply chain & logistique, Recrutement",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Management d'équipe",
-    "Négociation grands comptes",
-    "Gestion de portefeuille clients",
-    "Supply chain & logistique",
-    "Recrutement"
-   ],
-   "status": "new",
-   "firstSeen": "2026-11-30T17:05:16.912Z",
-   "salaryAnnual": {
-    "min": 48000,
-    "max": 52000,
-    "currency": "EUR",
-    "from": "year",
-    "estimated": false,
-    "known": true,
-    "label": "48 k–52 k € / an"
-   },
-   "viaAgency": true,
-   "viaPlatform": false,
-   "recruiterWhy": "le site de l'annonceur présente un cabinet de recrutement",
-   "reference": null,
-   "summary": "Talent In Sight, Cabinet de Conseil en Recrutement, recherche pour la filiale française d’un Groupe industriel, spécialisé dans la fabrication, la commercialisation et l’installation de barrières de protections périmétriques pour les personnes, les machines et l’aménagement d’entrepôts : UN STRATEGIC KEY ACCOUNT MANAGE",
-   "contactEmailSource": "https://www.talent-in-sight.fr/candidats.html",
-   "contactEmailWhy": "adresse de recrutement"
-  },
-  {
    "id": "adzuna-5977161716",
    "source": "Adzuna",
    "title": "Key Account Manager Régional Sud-Est F/H",
@@ -1724,7 +1725,7 @@
    "company": "ADSEARCH",
    "location": "Villeurbanne, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/details/5981514874?utm_medium=api&utm_source=d81896fb",
+   "url": "https://www.adzuna.fr/land/ad/5981514874?se=EPVNVB3t8RG67qCXc8F-Mw&utm_medium=api&utm_source=d81896fb&v=D2FF057F4A5E6EB02B5FF2FCAEB617E99FFE806D",
    "description": "EN BREF : Consultant en Recrutement H/F - CDI - Lyon (Villeurbanne) L'ENTREPRISE Créé en 2011, Adsearch est un cabinet de recrutement multi-spécialisé comptant 130 collaborateurs dans 11 grandes villes françaises. Notre bureau de Lyon renforce aujourd'hui son pôle AEC et recrute un(e) Consultant(e) en Recrutement. VOS MISSIONS Tu rejoindra le pôle AEC composé d'une manager et des 4 consultants. -Développer et fidéliser un portefeuille client existant, identifier leurs besoins et les accompagner…",
    "contactEmail": null,
    "contract": "permanent",
@@ -1760,13 +1761,57 @@
    "summary": "Notre bureau de Lyon renforce aujourd'hui son pôle AEC et recrute un(e) Consultant(e) en Recrutement. VOS MISSIONS Tu rejoindra le pôle AEC composé d'une manager et des 4 consultants. -Développer et fidéliser un portefeuille client existant, identifier leurs besoins et les accompagner…"
   },
   {
+   "id": "adzuna-5981513541",
+   "source": "Adzuna",
+   "title": "Consultant en recrutement Life Science",
+   "company": "KARPOS RH",
+   "location": "Lyon, Rhône",
+   "remote": false,
+   "url": "https://www.adzuna.fr/land/ad/5981513541?se=EPVNVB3t8RG67qCXc8F-Mw&utm_medium=api&utm_source=d81896fb&v=486793AFD33962773FEB7EF8BB8C29B3CDB61219",
+   "description": "Votre double mission Vous développez votre portefeuille clients et vous pilotez vos mandats de recrutement, sur les fonctions commerciales et marketing en Life Sciences. 1 · Développer • Prospecter et développer votre portefeuille de clients (PME, ETI, grands comptes) : identification de cibles, rendez-vous de découverte • Cadrer le besoin, construire la proposition commerciale et conclure les mandats • Fidéliser dans la durée : suivi de l’intégration, satisfaction, mandats récurrents • Représe…",
+   "contactEmail": "contact@karpos-rh.com",
+   "contract": "permanent",
+   "salary": "",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-11-28T08:47:16Z",
+   "tags": [
+    "Unknown"
+   ],
+   "score": 95,
+   "reasons": [
+    "Compétences : Négociation grands comptes, Gestion de portefeuille clients, Recrutement",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Négociation grands comptes",
+    "Gestion de portefeuille clients",
+    "Recrutement"
+   ],
+   "status": "new",
+   "firstSeen": "2026-12-01T00:22:30.575Z",
+   "salaryAnnual": {
+    "label": "Salaire annuel non indiqué",
+    "known": false
+   },
+   "viaAgency": true,
+   "viaPlatform": false,
+   "recruiterWhy": "cabinet / agence de recrutement connu",
+   "reference": null,
+   "summary": "Votre double mission Vous développez votre portefeuille clients et vous pilotez vos mandats de recrutement, sur les fonctions commerciales et marketing en Life Sciences. 1 · Développer • Prospecter et développer votre portefeuille de clients (PME, ETI, grands comptes) : identification de cibles, rendez-vous de découver",
+   "contactEmailSource": "https://karpos-rh.com/contacter-notre-equipe/",
+   "contactEmailWhy": "petite entreprise (10 à 19 salariés)"
+  },
+  {
    "id": "adzuna-5981512550",
    "source": "Adzuna",
    "title": "Consultant en Recrutement Senior BTP (H/F)",
    "company": "Adsearch",
    "location": "Villeurbanne, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/details/5981512550?utm_medium=api&utm_source=d81896fb",
+   "url": "https://www.adzuna.fr/land/ad/5981512550?se=EPVNVB3t8RG67qCXc8F-Mw&utm_medium=api&utm_source=d81896fb&v=D741AFDD25499B663A952D92B1FAEA7F6B20C8E2",
    "description": "- EN BREF - Consultant en Recrutement Senior BTP F/H - CDI - Villeurbanne (69) - Poste en 360° Commerce/Sourcing Le cabinet de recrutement Adsearch recherche dans le cadre de développement sa/son futur Consultant(e) en recrutement Senior BTP F/H. Poste basé à Villeurbanne. Tous les secteurs d'activité sont représentés chez ADSEARCH : Immobilier Construction, AEC, FRJ, Juridique, Commercial / Marketing, Industrie, Life Science, Supply chain / Logistique, IT, IT Contracting, Management de Transit…",
    "contactEmail": null,
    "contract": "permanent",
@@ -1808,7 +1853,7 @@
    "company": "MAAF",
    "location": "Annemasse, Saint-Julien-en-Genevois",
    "remote": false,
-   "url": "https://www.adzuna.fr/details/5981534474?utm_medium=api&utm_source=d81896fb",
+   "url": "https://www.adzuna.fr/land/ad/5981534474?se=vrATTR3t8RGCVKvD_uTuqg&utm_medium=api&utm_source=d81896fb&v=31247DCF5D887AB8F033DE266BCB25C8F4DD882A",
    "description": "Au sein du Réseau des Agences et rattaché au Directeur Régional, nous recherchons un Responsable Commercial Territorial F/H. Contexte et spécificités : - Animation Commerciale de la Zone commerciale T23 ( départements 73 et 74) - Management d'une équipe d'une cinquantaine de collaborateurs dont 10 directeurs d'agence - Déplacements très fréquents et rattachement à l'agence d'Annemasse (département 74) Vos missions : - Décline les orientations stratégiques de sa direction en objectifs opérationn…",
    "contactEmail": null,
    "contract": "permanent",
@@ -2117,53 +2162,6 @@
    "recruiterWhy": "employeur direct",
    "reference": null,
    "summary": "Ce poste en CDI consiste à encadrer une équipe commerciale et à développer le chiffre d'affaires ainsi que le portefeuille clients. Le candidat fédère les équipes et gère des clients en direct. Un parking est mis à disposition des collaborateurs.",
-   "summaryAi": true
-  },
-  {
-   "id": "adzuna-5973114220",
-   "source": "Adzuna",
-   "title": "Responsable commercial - Métrologie - H/F",
-   "company": "Team.Is",
-   "location": "1er-Arrondissement, Lyon",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5973114220?utm_medium=api&utm_source=d81896fb",
-   "description": "Présentation de la société Depuis 2021, Team.is accompagne les startups, scale-ups et entreprises innovantes, industries de pointe et entreprises de services dans leurs recrutements les plus stratégiques, en France comme à l'international. AI, GenAI, DeepTech, Tech, Gaming, Industrie ou fonctions Business critiques : nous identifions et attirons les talents capables d'accélérer la croissance, l'innovation et l'exécution. Grâce à une approche AI-powered , une connaissance approfondie des marchés…",
-   "contactEmail": null,
-   "contract": "full_time",
-   "salary": "40000–65000 €",
-   "salaryMin": 40000,
-   "salaryMax": 65000,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-11-20T18:07:50Z",
-   "tags": [
-    "Unknown"
-   ],
-   "score": 88,
-   "reasons": [
-    "Compétences : Direction commerciale, Développement international",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Direction commerciale",
-    "Développement international"
-   ],
-   "status": "new",
-   "firstSeen": "2026-11-25T23:02:33.617Z",
-   "salaryAnnual": {
-    "min": 40000,
-    "max": 65000,
-    "currency": "EUR",
-    "from": "year",
-    "estimated": false,
-    "known": true,
-    "label": "40 k–65 k € / an"
-   },
-   "viaAgency": true,
-   "viaPlatform": false,
-   "recruiterWhy": "le site de l'annonceur présente un cabinet de recrutement",
-   "reference": null,
-   "summary": "Ce poste de responsable commercial dans le secteur de la métrologie vise à soutenir la croissance de clients innovants. L'entreprise recherche des talents pour des fonctions stratégiques. Aucune précision n'est donnée sur le profil exact ni sur les avantages.",
    "summaryAi": true
   },
   {
@@ -2599,6 +2597,52 @@
    "summary": "Entreprise : 'Fidérim Lyon Anvers, est un véritable acteur de l'emploi local : une équipe accueillante, experte et réactive qui est à votre écoute, nous avons pour objectif de vous accompagner dans votre parcours professionnel."
   },
   {
+   "id": "adzuna-5979650358",
+   "source": "Adzuna",
+   "title": "Chargé de Recrutement (H/F)",
+   "company": "Domino RH - Recrutement interne",
+   "location": "Marignier, Bonneville",
+   "remote": false,
+   "url": "https://www.adzuna.fr/details/5979650358?utm_medium=api&utm_source=d81896fb",
+   "description": "Domino RH recrute son futur Chargé de Recrutement passionné et dynamique pour rejoindre notre équipe en pleine expansion au sein de notre agence Domino Missions (logistique). Sous la responsabilité du responsable d'agence, vous travaillerez en collaboration directe avec l'ensemble de l'équipe. Vous serez en relation permanente avec les intérimaires. Vos missions seront : Accueillir nos clients et prospects avec le sourire, que ce soit physiquement ou au téléphone Comprendre et identifier leurs …",
+   "contactEmail": null,
+   "contract": "permanent, full_time",
+   "salary": "25000–30000 €",
+   "salaryMin": 25000,
+   "salaryMax": 30000,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-11-26T14:17:03Z",
+   "tags": [
+    "Emplois RH et Recrutement"
+   ],
+   "score": 83,
+   "reasons": [
+    "Compétences : Supply chain & logistique, Recrutement",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Supply chain & logistique",
+    "Recrutement"
+   ],
+   "status": "new",
+   "firstSeen": "2026-12-01T00:22:30.575Z",
+   "salaryAnnual": {
+    "min": 25000,
+    "max": 30000,
+    "currency": "EUR",
+    "from": "year",
+    "estimated": false,
+    "known": true,
+    "label": "25 k–30 k € / an"
+   },
+   "viaAgency": true,
+   "viaPlatform": false,
+   "recruiterWhy": "l'annonce indique un recrutement pour un client",
+   "reference": null,
+   "summary": "Domino RH recrute son futur Chargé de Recrutement passionné et dynamique pour rejoindre notre équipe en pleine expansion au sein de notre agence Domino Missions (logistique). Vous serez en relation permanente avec les intérimaires."
+  },
+  {
    "id": "adzuna-5980212778",
    "source": "Adzuna",
    "title": "Commercial Export Dispositifs médicaux (H/F)",
@@ -2730,6 +2774,47 @@
    "recruiterWhy": "cabinet / agence de recrutement connu",
    "reference": null,
    "summary": "Nous recherchons pour notre cabinet situé à Lyon 9ème, Un Consultant en recrutement Comptabilité/Audit/Finance H/F. Rattaché(e) au dirigeant, vous aurez à la fois pour responsabilité, le développement et le suivi de votre portefeuille client, ainsi que le recrutement / entretiens des candidats."
+  },
+  {
+   "id": "adzuna-5973700749",
+   "source": "Adzuna",
+   "title": "Consultant en recrutement division Industrie H/F",
+   "company": "ECLIPSE - Cabinet de recrutement",
+   "location": "Ecully, Lyon",
+   "remote": false,
+   "url": "https://www.adzuna.fr/details/5973700749?utm_medium=api&utm_source=d81896fb",
+   "description": "Pour poursuivre sa croissance et dans le cadre de la création d'une nouvelle division métier , nous recherchons un Consultant en recrutement H/F spécialisé sur les métiers de l'Industrie. Le poste : Au sein d'une équipe à taille humaine, vous interviendrez de A à Z sur l'ensemble de vos process de recrutement et gèrerez votre activité comme un véritable centre de profit. Rattaché(e) au dirigeant, vous aurez à la fois pour responsabilité, le développement et le suivi de votre portefeuille client…",
+   "contactEmail": null,
+   "contract": "full_time",
+   "salary": "",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-11-21T08:17:18Z",
+   "tags": [
+    "Emplois Comptabilité et Finance"
+   ],
+   "score": 83,
+   "reasons": [
+    "Compétences : Gestion de portefeuille clients, Recrutement",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Gestion de portefeuille clients",
+    "Recrutement"
+   ],
+   "status": "new",
+   "firstSeen": "2026-12-01T00:22:30.575Z",
+   "salaryAnnual": {
+    "label": "Salaire annuel non indiqué",
+    "known": false
+   },
+   "viaAgency": true,
+   "viaPlatform": false,
+   "recruiterWhy": "cabinet / agence de recrutement connu",
+   "reference": null,
+   "summary": "Pour poursuivre sa croissance et dans le cadre de la création d'une nouvelle division métier , nous recherchons un Consultant en recrutement H/F spécialisé sur les métiers de l'Industrie. Rattaché(e) au dirigeant, vous aurez à la fois pour responsabilité, le développement et le suivi de votre portefeuille client…"
   },
   {
    "id": "adzuna-5977351785",
@@ -3013,7 +3098,7 @@
    "company": "Les Colettes Sourcing",
    "location": "Ecully, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5977273286?se=OH43PeDs8RGcKPwAAL_ZKg&utm_medium=api&utm_source=d81896fb&v=73DD43CB5007F810F1BFCDFF2433AAF342DAC16A",
+   "url": "https://www.adzuna.fr/details/5977273286?utm_medium=api&utm_source=d81896fb",
    "description": "Rejoins une startup solidement installée et en forte croissance qui révolutionne le quotidien des commerçants grâce à des solutions digitales innovantes (encaissement, gestion des stocks, e-commerce). L'entreprise a pour objectif d'aider les commerces de proximité à pérenniser leur activité, en leur proposant une solution de caisse innovante : vente en ligne, gestion des stocks, carnet de commandes connecté, gestion d'une base de données clients, comptabilité, statistiques L'équipe est jeune e…",
    "contactEmail": null,
    "contract": "permanent",
@@ -3091,6 +3176,49 @@
    "recruiterWhy": "employeur direct",
    "reference": null,
    "summary": "Entreprise : Rejoins une startup solidement installée et en forte croissance qui révolutionne le quotidien des commerçants grâce à des solutions digitales innovantes (encaissement, gestion des stocks, e-commerce…)."
+  },
+  {
+   "id": "adzuna-5980338703",
+   "source": "Adzuna",
+   "title": "Sales Manager France – Évolutif vers la Direction (H/F)",
+   "company": "Direct Emploi",
+   "location": "1er-Arrondissement, Lyon",
+   "remote": false,
+   "url": "https://www.adzuna.fr/details/5980338703?utm_medium=api&utm_source=d81896fb",
+   "description": "Description du poste : Vos missions : - Construire et mettre en œuvre le plan de développement commercial en France. - Identifier les prospects, rencontrer les décideurs et négocier de nouvelles affaires. - Développer les comptes stratégiques en identifiant les besoins en pièces de rechange, en réparation et en modernisation des équipements. - Travailler avec les équipes commerciales et techniques pour proposer des solutions adaptées aux besoins des sites industriels. - Piloter le portefeuille …",
+   "contactEmail": null,
+   "contract": "",
+   "salary": "",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-11-27T05:54:09Z",
+   "tags": [
+    "Unknown"
+   ],
+   "score": 80,
+   "reasons": [
+    "Compétences : Business development, Management d'équipe, Négociation grands comptes, Gestion de portefeuille clients",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Business development",
+    "Management d'équipe",
+    "Négociation grands comptes",
+    "Gestion de portefeuille clients"
+   ],
+   "status": "new",
+   "firstSeen": "2026-12-01T00:22:30.575Z",
+   "salaryAnnual": {
+    "label": "Salaire annuel non indiqué",
+    "known": false
+   },
+   "viaAgency": false,
+   "viaPlatform": true,
+   "recruiterWhy": "publiée sur un site d'annonces, employeur non nommé",
+   "reference": null,
+   "summary": "Description du poste : Vos missions : - Construire et mettre en œuvre le plan de développement commercial en France. - Identifier les prospects, rencontrer les décideurs et négocier de nouvelles affaires. - Développer les comptes stratégiques en identifiant les besoins en pièces de rechange, en réparation et en moderni"
   },
   {
    "id": "adzuna-5978350413",
@@ -3456,7 +3584,7 @@
    "company": "Emile Maurin Fixation",
    "location": "1er-Arrondissement, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/details/5980339059?utm_medium=api&utm_source=d81896fb",
+   "url": "https://www.adzuna.fr/land/ad/5980339059?se=dPZjUR3t8RGtEdVuvcHfTA&utm_medium=api&utm_source=d81896fb&v=2E402ACF15E0C56F8998AB7AA9EBF2E1C3032260",
    "description": "Entreprise : Acteur majeur de la fourniture de produits techniques pour l'industrie, le Groupe MAURIN (690 collaborateurs, 250M€ de CA) s'appuie sur 5 filiales spécialisées et propose une offre globale à sa clientèle BtoB. Emile Maurin Fixation, filiale du groupe, est spécialisée dans la visserie et la boulonnerie depuis 1871. Nous accompagnons les professionnels de l'industrie, du bâtiment, du ferroviaire et de la défense avec une large gamme de produits et des solutions sur mesure. Nous rejoi…",
    "contactEmail": null,
    "contract": "",
@@ -3568,86 +3696,6 @@
    "recruiterWhy": "publiée sur un site d'annonces, employeur non nommé",
    "reference": null,
    "summary": "Description du poste : Responsable du développement commercial BtoB - Informatique & Logiciels (H/F) Poste basé à Lyon ou dans le Grand Lyon 69 / 42 / 38 / 63 - Démarrage le 4 janvier 2027 Qui sommes-nous ? Également organisme de formation certifié QUALIOPI, nous accompagnons les entreprises dans …"
-  },
-  {
-   "id": "adzuna-5977685718",
-   "source": "Adzuna",
-   "title": "Responsable F&B et Développement Commercial F&B (H/F)",
-   "company": "Younight Hospitality",
-   "location": "1er-Arrondissement, Lyon",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5977685718?utm_medium=api&utm_source=d81896fb",
-   "description": "Plongez dans l’univers vibrant de Maison Nô, au cœur de Lyon ! Niché dans le 1er arrondissement, cet hôtel design et contemporain cultive un art de vivre urbain, élégant et chaleureux. Maison Nô, c’est un lieu où se croisent voyageurs, lyonnais, amis et curieux autour d’une même envie : partager, découvrir et profiter. On s’y retrouve pour travailler, se détendre, boire un verre ou simplement savourer l’instant, dans une atmosphère conviviale et inspirante. L’hôtel Maison Nô recherche son Respo…",
-   "contactEmail": null,
-   "contract": "",
-   "salary": "",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-11-25T02:22:39Z",
-   "tags": [
-    "Unknown"
-   ],
-   "score": 78,
-   "reasons": [
-    "Compétences : Business development",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Business development"
-   ],
-   "status": "new",
-   "firstSeen": "2026-11-25T23:02:33.617Z",
-   "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
-   },
-   "viaAgency": false,
-   "viaPlatform": false,
-   "recruiterWhy": "employeur direct",
-   "reference": null,
-   "summary": "Plongez dans l’univers vibrant de Maison Nô, au cœur de Lyon ! Niché dans le 1er arrondissement, cet hôtel design et contemporain cultive un art de vivre urbain, élégant et chaleureux. Maison Nô, c’est un lieu où se croisent voyageurs, lyonnais, amis et curieux autour d’une même envie : partager, découvrir et profiter."
-  },
-  {
-   "id": "adzuna-5981257067",
-   "source": "Adzuna",
-   "title": "Responsable F&B et Développement Commercial F&B H/F",
-   "company": "Younight Hospitality",
-   "location": "Lyon, Rhône",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5981257067?utm_medium=api&utm_source=d81896fb",
-   "description": "Plongez dans l'univers vibrant de Maison Nô, au coeur de Lyon ! Niché dans le 1er arrondissement, cet hôtel design et contemporain cultive un art de vivre urbain, élégant et chaleureux. Maison Nô, c'est un lieu où se croisent voyageurs, lyonnais, amis et curieux autour d'une même envie : partager, découvrir et profiter. On s'y retrouve pour travailler, se détendre, boire un verre ou simplement savourer l'instant, dans une atmosphère conviviale et inspirante. L'hôtel Maison Nô recherche son Resp…",
-   "contactEmail": null,
-   "contract": "",
-   "salary": "",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-11-28T04:35:03Z",
-   "tags": [
-    "Emplois Hospitalité et Restauration"
-   ],
-   "score": 78,
-   "reasons": [
-    "Compétences : Business development",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Business development"
-   ],
-   "status": "new",
-   "firstSeen": "2026-11-30T17:05:16.912Z",
-   "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
-   },
-   "viaAgency": false,
-   "viaPlatform": false,
-   "recruiterWhy": "employeur direct",
-   "reference": null,
-   "summary": "Plongez dans l'univers vibrant de Maison Nô, au coeur de Lyon ! Niché dans le 1er arrondissement, cet hôtel design et contemporain cultive un art de vivre urbain, élégant et chaleureux. Maison Nô, c'est un lieu où se croisent voyageurs, lyonnais, amis et curieux autour d'une même envie : partager, découvrir et profiter."
   },
   {
    "id": "adzuna-5974675656",
@@ -3773,6 +3821,86 @@
    "recruiterWhy": "l'annonce indique un recrutement pour un client",
    "reference": null,
    "summary": "Nous sommes passionnés par les nouvelles technologies, et vous ? Rejoindre Amiltone, c'est intégrer des équipes dynamiques et soudées dans le cadre de projets novateurs et ambitieux. Nous relevons les challenges techniques de nos clients et les accompagnons dans leur transformation digitale."
+  },
+  {
+   "id": "adzuna-5977685718",
+   "source": "Adzuna",
+   "title": "Responsable F&B et Développement Commercial F&B (H/F)",
+   "company": "Younight Hospitality",
+   "location": "1er-Arrondissement, Lyon",
+   "remote": false,
+   "url": "https://www.adzuna.fr/details/5977685718?utm_medium=api&utm_source=d81896fb",
+   "description": "Plongez dans l’univers vibrant de Maison Nô, au cœur de Lyon ! Niché dans le 1er arrondissement, cet hôtel design et contemporain cultive un art de vivre urbain, élégant et chaleureux. Maison Nô, c’est un lieu où se croisent voyageurs, lyonnais, amis et curieux autour d’une même envie : partager, découvrir et profiter. On s’y retrouve pour travailler, se détendre, boire un verre ou simplement savourer l’instant, dans une atmosphère conviviale et inspirante. L’hôtel Maison Nô recherche son Respo…",
+   "contactEmail": null,
+   "contract": "",
+   "salary": "",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-11-25T02:22:39Z",
+   "tags": [
+    "Unknown"
+   ],
+   "score": 78,
+   "reasons": [
+    "Compétences : Business development",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Business development"
+   ],
+   "status": "new",
+   "firstSeen": "2026-11-25T23:02:33.617Z",
+   "salaryAnnual": {
+    "label": "Salaire annuel non indiqué",
+    "known": false
+   },
+   "viaAgency": false,
+   "viaPlatform": false,
+   "recruiterWhy": "employeur direct",
+   "reference": null,
+   "summary": "Plongez dans l’univers vibrant de Maison Nô, au cœur de Lyon ! Niché dans le 1er arrondissement, cet hôtel design et contemporain cultive un art de vivre urbain, élégant et chaleureux. Maison Nô, c’est un lieu où se croisent voyageurs, lyonnais, amis et curieux autour d’une même envie : partager, découvrir et profiter."
+  },
+  {
+   "id": "adzuna-5981257067",
+   "source": "Adzuna",
+   "title": "Responsable F&B et Développement Commercial F&B H/F",
+   "company": "Younight Hospitality",
+   "location": "Lyon, Rhône",
+   "remote": false,
+   "url": "https://www.adzuna.fr/details/5981257067?utm_medium=api&utm_source=d81896fb",
+   "description": "Plongez dans l'univers vibrant de Maison Nô, au coeur de Lyon ! Niché dans le 1er arrondissement, cet hôtel design et contemporain cultive un art de vivre urbain, élégant et chaleureux. Maison Nô, c'est un lieu où se croisent voyageurs, lyonnais, amis et curieux autour d'une même envie : partager, découvrir et profiter. On s'y retrouve pour travailler, se détendre, boire un verre ou simplement savourer l'instant, dans une atmosphère conviviale et inspirante. L'hôtel Maison Nô recherche son Resp…",
+   "contactEmail": null,
+   "contract": "",
+   "salary": "",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-11-28T04:35:03Z",
+   "tags": [
+    "Emplois Hospitalité et Restauration"
+   ],
+   "score": 78,
+   "reasons": [
+    "Compétences : Business development",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Business development"
+   ],
+   "status": "new",
+   "firstSeen": "2026-11-30T17:05:16.912Z",
+   "salaryAnnual": {
+    "label": "Salaire annuel non indiqué",
+    "known": false
+   },
+   "viaAgency": false,
+   "viaPlatform": false,
+   "recruiterWhy": "employeur direct",
+   "reference": null,
+   "summary": "Plongez dans l'univers vibrant de Maison Nô, au coeur de Lyon ! Niché dans le 1er arrondissement, cet hôtel design et contemporain cultive un art de vivre urbain, élégant et chaleureux. Maison Nô, c'est un lieu où se croisent voyageurs, lyonnais, amis et curieux autour d'une même envie : partager, découvrir et profiter."
   },
   {
    "id": "adzuna-5977397260",
