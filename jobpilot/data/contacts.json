@@ -4757,5 +4757,23 @@
     "sirens": [],
     "generic": null,
     "checkedAt": "2026-11-30T17:08:02.309Z"
+  },
+  "aptenia": {
+    "name": "APTENIA",
+    "website": "https://www.aptenia.fr/",
+    "email": "contact@aptenia.fr",
+    "source": "https://www.aptenia.fr/nous-rejoindre",
+    "verified": "nom",
+    "kind": "recrutement",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [
+      "900403734"
+    ],
+    "generic": {
+      "email": "hello@aptenia.fr",
+      "source": "https://www.aptenia.fr/nous-contacter"
+    },
+    "checkedAt": "2026-12-01T07:42:54.018Z"
   }
 }
