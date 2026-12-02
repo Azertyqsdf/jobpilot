@@ -4775,5 +4775,56 @@
       "source": "https://www.aptenia.fr/nous-contacter"
     },
     "checkedAt": "2026-12-01T07:42:54.018Z"
+  },
+  "implid": {
+    "name": "implid",
+    "website": "https://www.implid.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [
+      "443416912",
+      "419453824"
+    ],
+    "generic": null,
+    "checkedAt": "2026-12-02T00:01:53.261Z"
+  },
+  "dhl freight sas": {
+    "name": "DHL Freight  SAS",
+    "website": "https://www.dhl.com/de-en/home/freight.html?locale=true&default=DE-EN&error=CANDIDATE_PAGE_NOT_FOUND|us",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": null,
+    "checkedAt": "2026-12-02T00:01:54.480Z"
+  },
+  "humanae": {
+    "name": "HUMANAE",
+    "website": "https://humanae.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [
+      "797571247"
+    ],
+    "generic": null,
+    "checkedAt": "2026-12-02T00:01:55.557Z"
+  },
+  "harry hope": {
+    "name": "HARRY HOPE",
+    "website": "https://www.harry-hope.com/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": true,
+    "sirens": [],
+    "generic": null,
+    "checkedAt": "2026-12-02T00:01:57.898Z"
+  },
+  "plus que pro": {
+    "name": "Plus Que PRO",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-02T00:02:17.491Z"
   }
 }
