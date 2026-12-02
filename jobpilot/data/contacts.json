@@ -4826,5 +4826,44 @@
     "reason": "site officiel introuvable",
     "v": 3,
     "checkedAt": "2026-12-02T00:02:17.491Z"
+  },
+  "jobmania": {
+    "name": "Jobmania",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-02T09:29:53.697Z"
+  },
+  "collective work": {
+    "name": "Collective.work",
+    "website": "https://www.collective.work/",
+    "email": "candidaturepgo@espace-freelance.com",
+    "source": "https://www.collective.work/jobs/fr",
+    "verified": "nom",
+    "kind": "recrutement",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": null,
+    "checkedAt": "2026-12-02T09:29:53.864Z"
+  },
+  "leyton": {
+    "name": "Leyton",
+    "website": "https://leyton.com/us/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": {
+      "email": "contact-us@leyton.com",
+      "source": "https://leyton.com/us/contact-us/"
+    },
+    "genericVerdict": "taille inconnue et activité hors recrutement : on préfère ne pas écrire à l'adresse générale",
+    "checkedAt": "2026-12-02T09:29:59.486Z"
+  },
+  "proman recrute pour proman": {
+    "name": "Proman recrute pour Proman",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-02T09:30:07.949Z"
   }
 }
