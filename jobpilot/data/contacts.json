@@ -4865,5 +4865,26 @@
     "reason": "site officiel introuvable",
     "v": 3,
     "checkedAt": "2026-12-02T09:30:07.949Z"
+  },
+  "aquisit": {
+    "name": "AquisIT",
+    "website": "https://www.aquisit.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": true,
+    "sirens": [
+      "912802469"
+    ],
+    "generic": {
+      "email": "contact@aquisit.fr",
+      "source": "https://www.aquisit.fr/mentions-legales"
+    },
+    "genericVerdict": "cabinet de recrutement : l'adresse est lue par les recruteurs",
+    "email": "contact@aquisit.fr",
+    "source": "https://www.aquisit.fr/mentions-legales",
+    "kind": "contact-pertinent",
+    "why": "cabinet de recrutement : l'adresse est lue par les recruteurs",
+    "verified": "nom",
+    "checkedAt": "2026-12-02T14:27:17.342Z"
   }
 }
