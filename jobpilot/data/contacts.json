@@ -4886,5 +4886,17 @@
     "why": "cabinet de recrutement : l'adresse est lue par les recruteurs",
     "verified": "nom",
     "checkedAt": "2026-12-02T14:27:17.342Z"
+  },
+  "astra x rh": {
+    "name": "ASTRA X RH",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-03T05:16:37.090Z"
+  },
+  "julius baer": {
+    "name": "Julius Baer",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-03T05:16:42.675Z"
   }
 }
