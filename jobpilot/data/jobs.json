@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T13:53:38.264Z",
+ "updatedAt": "2026-12-03T18:49:45.170Z",
  "jobs": [
   {
    "tags": [
@@ -1192,24 +1192,24 @@
    "summaryAi": true
   },
   {
-   "id": "adzuna-5980687279",
+   "id": "adzuna-5980734206",
    "source": "Adzuna",
    "title": "Key Account Manager - Industrie H/F",
    "company": "Elodie Sumeire",
    "location": "Thyez, Bonneville",
    "remote": false,
-   "url": "https://www.adzuna.fr/details/5980687279?utm_medium=api&utm_source=d81896fb",
-   "description": "traitance industrielle constitue un véritable atout. Votre excellent relationnel, votre rigueur, votre autonomie et votre sens de la satisfaction client vous permettent de construire des relations commerciales solides et pérennes. Vu sur PMEjob",
+   "url": "https://www.adzuna.fr/details/5980734206?utm_medium=api&utm_source=d81896fb",
+   "description": "Rattaché(e) au Responsable de site, vous pilotez et développez un portefeuille de clients stratégiques, en veillant à leur satisfaction ainsi qu'à la rentabilité des affaires. Le poste est principalement orienté vers la gestion et le développement des clients existants (environ 90 % de l'activité), avec une forte dimension internationale. Vos missions : - Assurer la gestion, la fidélisation et le développement d'un portefeuille de comptes clés. - Identifier les besoins clients et construire des…",
    "contactEmail": null,
-   "contract": "permanent",
-   "salary": "58000–75000 €",
-   "salaryMin": 58000,
-   "salaryMax": 75000,
+   "contract": "permanent, full_time",
+   "salary": "",
+   "salaryMin": null,
+   "salaryMax": null,
    "salaryPredicted": false,
    "salaryCurrency": "EUR",
-   "postedAt": "2026-11-27T13:47:40Z",
+   "postedAt": "2026-11-27T14:13:38Z",
    "tags": [
-    "Unknown"
+    "Emplois Vente"
    ],
    "score": 100,
    "reasons": [
@@ -1222,21 +1222,16 @@
     "Gestion de portefeuille clients"
    ],
    "status": "new",
-   "firstSeen": "2026-12-03T13:52:11.088Z",
+   "firstSeen": "2026-12-03T18:47:38.740Z",
    "salaryAnnual": {
-    "min": 58000,
-    "max": 75000,
-    "currency": "EUR",
-    "from": "year",
-    "estimated": false,
-    "known": true,
-    "label": "58 k–75 k € / an"
+    "label": "Salaire annuel non indiqué",
+    "known": false
    },
    "viaAgency": false,
    "viaPlatform": false,
    "recruiterWhy": "employeur direct",
    "reference": null,
-   "summary": "traitance industrielle constitue un véritable atout. Votre excellent relationnel, votre rigueur, votre autonomie et votre sens de la satisfaction client vous permettent de construire des relations commerciales solides et pérennes."
+   "summary": "Rattaché(e) au Responsable de site, vous pilotez et développez un portefeuille de clients stratégiques, en veillant à leur satisfaction ainsi qu'à la rentabilité des affaires."
   },
   {
    "id": "adzuna-5976870903",
@@ -1378,54 +1373,6 @@
    "recruiterWhy": "publiée sur un site d'annonces, employeur non nommé",
    "reference": null,
    "summary": "Rattaché au directeur commercial, ce poste en CDI implique de développer un portefeuille de clients B2B au niveau national. Vous identifierez les équipements informatiques usagés pour proposer des solutions de rachat et de reprise.",
-   "summaryAi": true
-  },
-  {
-   "id": "adzuna-5976260303",
-   "source": "Adzuna",
-   "title": "Crowne Plaza - Responsable commercial (H/F)",
-   "company": "Holiday Inn Marseille",
-   "location": "Caluire-et-Cuire, Lyon",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5976260303?utm_medium=api&utm_source=d81896fb",
-   "description": "Description Au cœur d’un environnement verdoyant et recherché du 6ᵉ arrondissement, notre hôtel offre un équilibre idéal entre accessibilité, dynamisme et confort de travail. Situé à seulement 10 minutes du centre-ville et de la gare, il bénéficie d’une excellente desserte en transports en commun. Notre établissement dispose de 156 chambres, 5 salles de réunions, 1 restaurant italien et 1 spa Mission Développement commercial et prospection Élaborer et mettre en œuvre un plan d'actions commercia…",
-   "contactEmail": null,
-   "contract": "full_time",
-   "salary": "3000–3000 €",
-   "salaryMin": 3000,
-   "salaryMax": 3000,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-11-23T17:58:30Z",
-   "tags": [
-    "Unknown"
-   ],
-   "score": 100,
-   "reasons": [
-    "Compétences : Direction commerciale, Business development, Prospection B2B",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Direction commerciale",
-    "Business development",
-    "Prospection B2B"
-   ],
-   "status": "new",
-   "firstSeen": "2026-11-25T23:02:33.617Z",
-   "salaryAnnual": {
-    "min": 3000,
-    "max": 3000,
-    "currency": "EUR",
-    "from": "year",
-    "estimated": false,
-    "known": true,
-    "label": "3000€ / an"
-   },
-   "viaAgency": false,
-   "viaPlatform": false,
-   "recruiterWhy": "employeur direct",
-   "reference": null,
-   "summary": "Vous élaborerez et mettrez en œuvre le plan d'actions commerciales pour l'établissement. L'hôtel offre un cadre verdoyant, situé à seulement dix minutes du centre-ville et très bien desservi par les transports.",
    "summaryAi": true
   },
   {
@@ -1612,54 +1559,6 @@
    "summaryAi": true
   },
   {
-   "id": "adzuna-5976139476",
-   "source": "Adzuna",
-   "title": "Key account manager F/H",
-   "company": "Atypique",
-   "location": "Villeurbanne, Lyon",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5976139476?utm_medium=api&utm_source=d81896fb",
-   "description": "Tu auras pour mission d'a nimer, piloter et optimiser la fidélisation des comptes clé, notamment en coordonnant les actions commerciales dans l'équipe que tu manage (équipé fidélisation composée de 3 cConseillers commerciaux). Ton objectif est de développer le CA en réduisant le churn et en réactivant les clients dormants. Tu défendre les intérêts d’Atypique et garanti une proximité avec les donneurs d'ordre auprès de nos principaux clients afin. Autant dire que tu seras un membre essentiel de …",
-   "contactEmail": null,
-   "contract": "permanent",
-   "salary": "40000–50000 €",
-   "salaryMin": 40000,
-   "salaryMax": 50000,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-11-23T14:22:12Z",
-   "tags": [
-    "Emplois Industrie et Construction"
-   ],
-   "score": 100,
-   "reasons": [
-    "Compétences : Management d'équipe, Négociation grands comptes, Gestion de portefeuille clients",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Management d'équipe",
-    "Négociation grands comptes",
-    "Gestion de portefeuille clients"
-   ],
-   "status": "new",
-   "firstSeen": "2026-11-25T23:02:33.617Z",
-   "salaryAnnual": {
-    "min": 40000,
-    "max": 50000,
-    "currency": "EUR",
-    "from": "year",
-    "estimated": false,
-    "known": true,
-    "label": "40 k–50 k € / an"
-   },
-   "viaAgency": true,
-   "viaPlatform": false,
-   "recruiterWhy": "cabinet / agence de recrutement connu",
-   "reference": null,
-   "summary": "Le poste consiste à manager une équipe de trois conseillers commerciaux pour fidéliser les comptes clés, réduire le churn et relancer les clients dormants. Le profil attendu et les avantages ne sont pas spécifiés dans le texte.",
-   "summaryAi": true
-  },
-  {
    "id": "adzuna-5979667367",
    "source": "Adzuna",
    "title": "Key Account Manager F/H",
@@ -1797,100 +1696,6 @@
    "reference": null,
    "summary": "Le Key Account Manager développe la présence de la coopérative dans le Sud-Est auprès d'entreprises de paysage. Il prospecte les dirigeants, relance d'anciens adhérents et anime le réseau lors de salons. Le profil requis n'est pas mentionné.",
    "summaryAi": true
-  },
-  {
-   "id": "adzuna-5976135914",
-   "source": "Adzuna",
-   "title": "Commercial Hôtellerie H/F / Key Account Manager Hospitality F/H",
-   "company": "Mercato de l'Emploi",
-   "location": "Lyon, Rhône",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5976135914?utm_medium=api&utm_source=d81896fb",
-   "description": "Votre univers : l'hôtel et plus particulièrement la chambre. Rattaché(e) à la Direction Commerciale, vous prenez en charge le développement de l'activité Hospitality sur l'ensemble de la région Auvergne-Rhône-Alpes. Votre objectif sera de développer durablement la présence des marques du groupe auprès des professionnels de l'hôtellerie. Vous aurez notamment pour missions de : Prospecter et ouvrir de nouveaux comptes sur votre territoire ; Développer et fidéliser un portefeuille de clients hôtel…",
-   "contactEmail": null,
-   "contract": "permanent",
-   "salary": "40000–50000 €",
-   "salaryMin": 40000,
-   "salaryMax": 50000,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-11-23T14:20:38Z",
-   "tags": [
-    "Emplois Informatique"
-   ],
-   "score": 100,
-   "reasons": [
-    "Compétences : Direction commerciale, Management d'équipe, Négociation grands comptes, Gestion de portefeuille clients",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Direction commerciale",
-    "Management d'équipe",
-    "Négociation grands comptes",
-    "Gestion de portefeuille clients"
-   ],
-   "status": "new",
-   "firstSeen": "2026-11-25T23:02:33.617Z",
-   "salaryAnnual": {
-    "min": 40000,
-    "max": 50000,
-    "currency": "EUR",
-    "from": "year",
-    "estimated": false,
-    "known": true,
-    "label": "40 k–50 k € / an"
-   },
-   "viaAgency": true,
-   "viaPlatform": false,
-   "recruiterWhy": "cabinet / agence de recrutement connu",
-   "reference": null,
-   "summary": "Ce poste de Commercial / Key Account Manager Hospitality consiste à développer la présence des marques du groupe en Auvergne-Rhône-Alpes. La mission principale est de prospecter et fidéliser des clients hôteliers. Le profil requis n'est pas spécifié.",
-   "summaryAi": true
-  },
-  {
-   "id": "adzuna-5977273720",
-   "source": "Adzuna",
-   "title": "Responsable Commercial Industry Manager - Chimie H/F (CDI)",
-   "company": "Talents Commerciaux",
-   "location": "1er-Arrondissement, Lyon",
-   "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5977273720?se=tIx2wiDv8RGanYXFtxyIQQ&utm_medium=api&utm_source=d81896fb&v=36EF188D18FA36DD31168AEEF3FDBAD53A220E5B",
-   "description": "Talents Commerciaux s'appuie sur l'expertise, le dynamisme et l'expérience professionnelle de son équipe pour accompagner chaque entreprise dans la recherche de son futur collaborateur commercial, et chaque candidat dans la concrétisation de ses projets professionnels. Talents Commerciaux, cabinet de recrutement spécialisé en Commerce et Marketing, vous propose régulièrement des offres d'emploi ciblées sur ces métiers. Dans le cadre d'un remplacement, notre client, distributeur de matières prem…",
-   "contactEmail": "contact@talentscommerciaux.fr",
-   "contract": "permanent",
-   "salary": "",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-11-24T16:15:02Z",
-   "tags": [
-    "Unknown"
-   ],
-   "score": 98,
-   "reasons": [
-    "Compétences : Direction commerciale, Management d'équipe, Recrutement",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Direction commerciale",
-    "Management d'équipe",
-    "Recrutement"
-   ],
-   "status": "new",
-   "firstSeen": "2026-11-25T23:02:33.617Z",
-   "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
-   },
-   "viaAgency": true,
-   "viaPlatform": false,
-   "recruiterWhy": "l'annonce indique un recrutement pour un client",
-   "reference": null,
-   "summary": "Ce poste en CDI chez un distributeur de matières premières chimiques consiste à prendre en charge la fonction de Responsable Commercial Industry Manager. Le recrutement intervient dans le cadre d'un remplacement au sein de l'équipe commerciale.",
-   "summaryAi": true,
-   "contactEmailSource": "https://www.talentscommerciaux.fr/",
-   "contactEmailWhy": "cabinet de recrutement : l'adresse est lue par les recruteurs"
   },
   {
    "id": "adzuna-5984711473",
@@ -2254,7 +2059,7 @@
    "company": "Co-Efficience",
    "location": "Ecully, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5981883464?se=JnYCwiDv8RGanYXFtxyIQQ&utm_medium=api&utm_source=d81896fb&v=46D05F128EBDE3CC8FB79F4434D21C6D8605B7E2",
+   "url": "https://www.adzuna.fr/land/ad/5981883464?se=KvrFBkrv8RGswNAFVlmfLQ&utm_medium=api&utm_source=d81896fb&v=46D05F128EBDE3CC8FB79F4434D21C6D8605B7E2",
    "description": "80 commerciaux, 4 managers, plusieurs Business Units et une ambition forte : franchir un nouveau cap de croissance. Je recherche un Directeur Commercial H/F pour accompagner le développement d'un éditeur français de logiciels SaaS, rentable, solidement implanté sur ses marchés et disposant d'un portefeuille conséquent de clients TPE. L'entreprise dispose de véritables atouts commerciaux. Elle souhaite aujourd'hui aller plus loin en créant une direction commerciale transverse, après plusieurs an…",
    "contactEmail": null,
    "contract": "permanent",
@@ -2378,13 +2183,13 @@
    "summaryAi": true
   },
   {
-   "id": "adzuna-5986428885",
+   "id": "adzuna-5988195263",
    "source": "Adzuna",
    "title": "Responsable developpement commercial b2b h/f (CDI)",
    "company": "Mercato de l'emploi",
    "location": "1er-Arrondissement, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5986428885?se=tIx2wiDv8RGanYXFtxyIQQ&utm_medium=api&utm_source=d81896fb&v=F34213858AB8ACFA8455BBDD1DD5997CF97D5944",
+   "url": "https://www.adzuna.fr/land/ad/5988195263?se=ZucyB0rv8RGOn6h1RowLHw&utm_medium=api&utm_source=d81896fb&v=B5A55904B9956DCEFD7B137A9B9A083FE4474965",
    "description": "Notre client est une entreprise à taille humaine, spécialisée dans la commercialisation de solutions, de machines et d'équipements techniques destinés aux professionnels des secteurs du recyclage des matériaux, des carrières, des travaux publics, de l'industrie minérale et des cimenteries. Forte d'une solide expertise technique et d'une connaissance approfondie de son marché, l'entreprise s'appuie sur une organisation opérationnelle expérimentée et une approche de proximité avec ses clients. El…",
    "contactEmail": null,
    "contract": "permanent",
@@ -2393,7 +2198,7 @@
    "salaryMax": null,
    "salaryPredicted": false,
    "salaryCurrency": "EUR",
-   "postedAt": "2026-12-02T16:45:33Z",
+   "postedAt": "2026-12-03T16:36:30Z",
    "tags": [
     "Unknown"
    ],
@@ -2407,7 +2212,7 @@
     "Prospection B2B"
    ],
    "status": "new",
-   "firstSeen": "2026-12-03T05:13:47.951Z",
+   "firstSeen": "2026-12-03T18:47:38.740Z",
    "salaryAnnual": {
     "label": "Salaire annuel non indiqué",
     "known": false
@@ -2815,7 +2620,7 @@
    "company": "Talents Executive",
    "location": "1er-Arrondissement, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5977273719?se=tIx2wiDv8RGanYXFtxyIQQ&utm_medium=api&utm_source=d81896fb&v=67D675CB7771773C402C24791BE946903A2253D0",
+   "url": "https://www.adzuna.fr/land/ad/5977273719?se=ZucyB0rv8RGOn6h1RowLHw&utm_medium=api&utm_source=d81896fb&v=67D675CB7771773C402C24791BE946903A2253D0",
    "description": "Talents Executive (Groupe Linking Talents) est un cabinet de recrutement qui a pour vocation d'accompagner les entreprises dans la recherche de leurs cadres sur l'ensemble des fonctions support : Finance, Ressources Humaines, Juridique, Paie, Marketing / Communication ou encore Achats / Supply. Notre client, leader national dans le secteur du bâtiment, recherche un(e) Responsable Commercial (H/F) basé dans le secteur Lyonnais (69) en CDI. En tant que Responsable Commercial, vous êtes chargé de …",
    "contactEmail": "contact@talentsexecutive.fr",
    "contract": "permanent",
@@ -2942,24 +2747,24 @@
    "summary": "Fort de plus de 30 ans d'expertise, le Groupe accompagne plus de 6 000 clients grâce à ses 11 agences réparties en France et dans les DOM. Dans le cadre de son organisation et de son développement commercial, notre client recherche un…"
   },
   {
-   "id": "adzuna-5983333094",
+   "id": "adzuna-5983355487",
    "source": "Adzuna",
    "title": "Responsable d'Agence – Développement Commercial & Conseil aux Entreprises H/F",
    "company": "VOLUNTAE",
    "location": "1er-Arrondissement, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/details/5983333094?utm_medium=api&utm_source=d81896fb",
-   "description": "Billancourt (près de Paris) a accompagné plus de 200 clients dans près de 800 recrutements dans des métiers très variés. POSTE / MISSIONS VOLUNTAE, cabinet de recrutement spécialisé dans les fonctions comptables, financières et commerciales, accompagne un acteur reconnu du conseil aux entreprises, spécialisé dans l'optimisation de la performance financière, sociale et fiscale. Fort de plus de 30 ans d'expertise, le Groupe accompagne plus de 6 000 clients grâce à ses 11 agences réparties en Fran…",
+   "url": "https://www.adzuna.fr/details/5983355487?utm_medium=api&utm_source=d81896fb",
+   "description": "VOLUNTAE, cabinet de recrutement spécialisé dans les fonctions comptables, financières et commerciales, accompagne un acteur reconnu du conseil aux entreprises, spécialisé dans l'optimisation de la performance financière, sociale et fiscale. Fort de plus de 30 ans d'expertise, le Groupe accompagne plus de 6 000 clients grâce à ses 11 agences réparties en France et dans les DOM. Dans le cadre de son organisation et de son développement commercial, notre client recherche un(e) Responsable d'Agenc…",
    "contactEmail": "contact@voluntae.fr",
-   "contract": "contract",
-   "salary": "45000–50000 €",
-   "salaryMin": 45000,
-   "salaryMax": 50000,
+   "contract": "permanent, full_time",
+   "salary": "",
+   "salaryMin": null,
+   "salaryMax": null,
    "salaryPredicted": false,
    "salaryCurrency": "EUR",
-   "postedAt": "2026-11-30T13:47:08Z",
+   "postedAt": "2026-11-30T14:15:09Z",
    "tags": [
-    "Unknown"
+    "Emplois Vente"
    ],
    "score": 85,
    "reasons": [
@@ -2971,21 +2776,16 @@
     "Recrutement"
    ],
    "status": "new",
-   "firstSeen": "2026-12-03T13:52:11.088Z",
+   "firstSeen": "2026-12-03T18:47:38.740Z",
    "salaryAnnual": {
-    "min": 45000,
-    "max": 50000,
-    "currency": "EUR",
-    "from": "year",
-    "estimated": false,
-    "known": true,
-    "label": "45 k–50 k € / an"
+    "label": "Salaire annuel non indiqué",
+    "known": false
    },
    "viaAgency": true,
    "viaPlatform": false,
    "recruiterWhy": "l'annonce indique un recrutement pour un client",
    "reference": null,
-   "summary": "POSTE / MISSIONS VOLUNTAE, cabinet de recrutement spécialisé dans les fonctions comptables, financières et commerciales, accompagne un acteur reconnu du conseil aux entreprises, spécialisé dans l'optimisation de la performance financière, sociale et fiscale.",
+   "summary": "VOLUNTAE, cabinet de recrutement spécialisé dans les fonctions comptables, financières et commerciales, accompagne un acteur reconnu du conseil aux entreprises, spécialisé dans l'optimisation de la performance financière, sociale et fiscale.",
    "contactEmailSource": "https://voluntae.fr/contact/",
    "contactEmailWhy": "petite entreprise (6 à 9 salariés)"
   },
@@ -3484,7 +3284,7 @@
    "company": "Les Colettes Sourcing",
    "location": "Ecully, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5977273286?se=RjPjwiDv8RGteZb5EiT1Gg&utm_medium=api&utm_source=d81896fb&v=73DD43CB5007F810F1BFCDFF2433AAF342DAC16A",
+   "url": "https://www.adzuna.fr/land/ad/5977273286?se=oheFB0rv8RGOn6h1RowLHw&utm_medium=api&utm_source=d81896fb&v=73DD43CB5007F810F1BFCDFF2433AAF342DAC16A",
    "description": "Rejoins une startup solidement installée et en forte croissance qui révolutionne le quotidien des commerçants grâce à des solutions digitales innovantes (encaissement, gestion des stocks, e-commerce). L'entreprise a pour objectif d'aider les commerces de proximité à pérenniser leur activité, en leur proposant une solution de caisse innovante : vente en ligne, gestion des stocks, carnet de commandes connecté, gestion d'une base de données clients, comptabilité, statistiques L'équipe est jeune e…",
    "contactEmail": null,
    "contract": "permanent",
@@ -4023,7 +3823,7 @@
    "company": "Emile Maurin Fixation",
    "location": "1er-Arrondissement, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5980339059?se=tIx2wiDv8RGanYXFtxyIQQ&utm_medium=api&utm_source=d81896fb&v=2E402ACF15E0C56F8998AB7AA9EBF2E1C3032260",
+   "url": "https://www.adzuna.fr/land/ad/5980339059?se=ZucyB0rv8RGOn6h1RowLHw&utm_medium=api&utm_source=d81896fb&v=2E402ACF15E0C56F8998AB7AA9EBF2E1C3032260",
    "description": "Entreprise : Acteur majeur de la fourniture de produits techniques pour l'industrie, le Groupe MAURIN (690 collaborateurs, 250M€ de CA) s'appuie sur 5 filiales spécialisées et propose une offre globale à sa clientèle BtoB. Emile Maurin Fixation, filiale du groupe, est spécialisée dans la visserie et la boulonnerie depuis 1871. Nous accompagnons les professionnels de l'industrie, du bâtiment, du ferroviaire et de la défense avec une large gamme de produits et des solutions sur mesure. Nous rejoi…",
    "contactEmail": null,
    "contract": "",
@@ -4057,44 +3857,46 @@
    "summary": "Entreprise : Acteur majeur de la fourniture de produits techniques pour l'industrie, le Groupe MAURIN (690 collaborateurs, 250M€ de CA) s'appuie sur 5 filiales spécialisées et propose une offre globale à sa clientèle BtoB."
   },
   {
-   "id": "adzuna-5976140506",
+   "id": "adzuna-5988272069",
    "source": "Adzuna",
-   "title": "Responsable commercial régional F/H",
-   "company": "SBMD",
-   "location": "Lyon, Rhône",
+   "title": "Responsable Développement Commercial - Auvergne Rhone-Alpes & Suisse",
+   "company": "Locapal",
+   "location": "1er-Arrondissement, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/details/5976140506?utm_medium=api&utm_source=d81896fb",
-   "description": "VOTRE MISSION Véritable ambassadeur(rice) de l'entreprise sur votre secteur, vous aurez pour mission de développer la prescription et de transformer les opportunités commerciales en ventes concrètes. Vous serez en relation directe avec la direction et travaillerez en collaboration avec les équipes techniques et commerciales. VOS PRINCIPALES RESPONSABILITÉS 1. Développer la prescription Développer et fidéliser un réseau de prescripteurs : architectes, maîtres d'œuvre, bureaux d'études et entrepr…",
-   "contactEmail": null,
-   "contract": "permanent",
+   "url": "https://www.adzuna.fr/details/5988272069?utm_medium=api&utm_source=d81896fb",
+   "description": "Description Depuis 45 ans, Locapal conçoit, fabrique, installe et loue des ouvrages provisoires pour les chantiers du bâtiment, des travaux publics et du génie civil : passerelles et ponts provisoires , portiques (bases-vie, stockage, survol), estacades maritimes et fluviales, étaiement de soutènement et coffrant , blindage, supports de grue , platelages de circulation, butons , HEB, tôles, coffrages , plateaux , panneaux. L’ADN de l’entreprise est d’apporter à nos clients des solutions experte…",
+   "contactEmail": "contact@locapal.fr",
+   "contract": "full_time",
    "salary": "",
    "salaryMin": null,
    "salaryMax": null,
    "salaryPredicted": false,
    "salaryCurrency": "EUR",
-   "postedAt": "2026-11-23T14:23:13Z",
+   "postedAt": "2026-12-03T17:43:13Z",
    "tags": [
-    "Emplois Industrie et Construction"
+    "Unknown"
    ],
    "score": 78,
    "reasons": [
-    "Compétences : Direction commerciale",
+    "Compétences : Business development",
     "Intitulé proche de ton profil"
    ],
    "matchedSkills": [
-    "Direction commerciale"
+    "Business development"
    ],
    "status": "new",
-   "firstSeen": "2026-11-25T23:02:33.617Z",
+   "firstSeen": "2026-12-03T18:47:38.740Z",
    "salaryAnnual": {
     "label": "Salaire annuel non indiqué",
     "known": false
    },
-   "viaAgency": false,
+   "viaAgency": true,
    "viaPlatform": false,
-   "recruiterWhy": "employeur direct",
+   "recruiterWhy": "l'annonce indique un recrutement pour un client",
    "reference": null,
-   "summary": "VOTRE MISSION Véritable ambassadeur(rice) de l'entreprise sur votre secteur, vous aurez pour mission de développer la prescription et de transformer les opportunités commerciales en ventes concrètes."
+   "summary": "L’ADN de l’entreprise est d’apporter à nos clients des solutions experte…",
+   "contactEmailSource": "https://locapal.fr/contact/",
+   "contactEmailWhy": "petite entreprise (20 à 49 salariés)"
   },
   {
    "id": "adzuna-5979097009",

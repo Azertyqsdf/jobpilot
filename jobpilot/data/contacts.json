@@ -4904,5 +4904,26 @@
     "reason": "site officiel introuvable",
     "v": 3,
     "checkedAt": "2026-12-03T13:53:50.447Z"
+  },
+  "locapal": {
+    "name": "Locapal",
+    "website": "https://locapal.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [
+      "341341121"
+    ],
+    "generic": {
+      "email": "contact@locapal.fr",
+      "source": "https://locapal.fr/contact/"
+    },
+    "genericVerdict": "petite entreprise (20 à 49 salariés)",
+    "email": "contact@locapal.fr",
+    "source": "https://locapal.fr/contact/",
+    "kind": "contact-pertinent",
+    "why": "petite entreprise (20 à 49 salariés)",
+    "verified": "nom",
+    "checkedAt": "2026-12-03T18:49:50.729Z"
   }
 }
