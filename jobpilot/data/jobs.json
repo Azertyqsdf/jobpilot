@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T05:16:16.236Z",
+ "updatedAt": "2026-12-03T13:53:38.264Z",
  "jobs": [
   {
    "tags": [
@@ -864,6 +864,54 @@
    "application": "adzuna-5979018780"
   },
   {
+   "id": "adzuna-5986315253",
+   "source": "Adzuna",
+   "title": "Responsable commercial Infogérance F/H",
+   "company": "AquisIT",
+   "location": "Villeurbanne, Lyon",
+   "remote": false,
+   "url": "https://www.adzuna.fr/details/5986315253?utm_medium=api&utm_source=d81896fb",
+   "description": "Notre client, société spécialisée dans les services informatiques basée à Villeurbanne, recherche un Ingénieur Commercial IT pour renforcer son équipe commerciale et accompagner sa croissance. Le Commercial IT sera l'interface privilégiée entre les clients (DSI, RSSI, directions métiers) et les équipes techniques internes. Sous la responsabilité hiérarchique du dirigeant, en étroite collaboration avec les managers de BU, le titulaire du poste évoluera dans un environnement stimulant où l'innova…",
+   "contactEmail": "contact@aquisit.fr",
+   "contract": "permanent",
+   "salary": "38000–65000 €",
+   "salaryMin": 38000,
+   "salaryMax": 65000,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-12-02T14:23:54Z",
+   "tags": [
+    "Unknown"
+   ],
+   "score": 78,
+   "reasons": [
+    "Compétences : Direction commerciale",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Direction commerciale"
+   ],
+   "status": "sent",
+   "firstSeen": "2026-12-02T14:25:42.923Z",
+   "application": "adzuna-5986315253",
+   "salaryAnnual": {
+    "min": 38000,
+    "max": 65000,
+    "currency": "EUR",
+    "from": "year",
+    "estimated": false,
+    "known": true,
+    "label": "38 k–65 k € / an"
+   },
+   "viaAgency": true,
+   "viaPlatform": false,
+   "recruiterWhy": "l'annonce indique un recrutement pour un client",
+   "reference": null,
+   "summary": "Notre client, société spécialisée dans les services informatiques basée à Villeurbanne, recherche un Ingénieur Commercial IT pour renforcer son équipe commerciale et accompagner sa croissance.",
+   "contactEmailSource": "https://www.aquisit.fr/mentions-legales",
+   "contactEmailWhy": "cabinet de recrutement : l'adresse est lue par les recruteurs"
+  },
+  {
    "id": "adzuna-5977155536",
    "source": "Adzuna",
    "title": "Responsable Commercial viticulture-arboriculture -maraîchage F/H",
@@ -910,6 +958,54 @@
    "summary": "Vous aimez le terrain, le challenge commercial et l’univers agricole ? Alors, donnez un nouvel ancrage à votre carrière ! Implantée à Saint-Avold (57), ANCR’EST conçoit et fabrique des solutions d’ancrage écologiques pour l'agriculture, le génie civil et les espaces verts.",
    "contactEmailSource": "https://www.jbl-conseil.fr/contact/",
    "contactEmailWhy": "cabinet de recrutement : l'adresse est lue par les recruteurs"
+  },
+  {
+   "id": "adzuna-5985694512",
+   "source": "Adzuna",
+   "title": "Business Developer IT – Cabinet de conseil tech – Lyon - CDI",
+   "company": "Collective.work",
+   "location": "1er-Arrondissement, Lyon",
+   "remote": false,
+   "url": "https://www.adzuna.fr/details/5985694512?utm_medium=api&utm_source=d81896fb",
+   "description": "Description du poste Salaire: 90k (package) Un cabinet de conseil tech indépendant, créé par des ingénieurs pour des ingénieurs. Le Software Craftsmanship est au cœur de sa culture : qualité de code, tests, architecture propre et partage. On y vend de l'expertise et des projets à forte valeur, pas du volume. Le poste L'agence lyonnaise, à taille humaine, renforce son équipe commerciale. Vous êtes rattaché au directeur d'agence et vous développez le business du cabinet en Auvergne-Rhône-Alpes. U…",
+   "contactEmail": "candidaturepgo@espace-freelance.com",
+   "contract": "permanent, full_time",
+   "salary": "90000–90000 €",
+   "salaryMin": 90000,
+   "salaryMax": 90000,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-12-02T05:17:03Z",
+   "tags": [
+    "Unknown"
+   ],
+   "score": 78,
+   "reasons": [
+    "Compétences : Business development",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Business development"
+   ],
+   "status": "sent",
+   "firstSeen": "2026-12-02T09:26:58.657Z",
+   "application": "adzuna-5985694512",
+   "salaryAnnual": {
+    "min": 90000,
+    "max": 90000,
+    "currency": "EUR",
+    "from": "year",
+    "estimated": false,
+    "known": true,
+    "label": "90 k€ / an"
+   },
+   "viaAgency": false,
+   "viaPlatform": false,
+   "recruiterWhy": "employeur direct",
+   "reference": null,
+   "summary": "Description du poste Salaire: 90k (package) Un cabinet de conseil tech indépendant, créé par des ingénieurs pour des ingénieurs. On y vend de l'expertise et des projets à forte valeur, pas du volume. Vous êtes rattaché au directeur d'agence et vous développez le business du cabinet en Auvergne-Rhône-Alpes.",
+   "contactEmailSource": "https://www.collective.work/jobs/fr",
+   "contactEmailWhy": "adresse de recrutement"
   },
   {
    "id": "adzuna-5978962925",
@@ -1009,48 +1105,6 @@
    "contactEmailWhy": "petite entreprise (20 à 49 salariés)"
   },
   {
-   "id": "adzuna-5980734206",
-   "source": "Adzuna",
-   "title": "Key Account Manager - Industrie H/F",
-   "company": "Elodie Sumeire",
-   "location": "Thyez, Bonneville",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5980734206?utm_medium=api&utm_source=d81896fb",
-   "description": "Rattaché(e) au Responsable de site, vous pilotez et développez un portefeuille de clients stratégiques, en veillant à leur satisfaction ainsi qu'à la rentabilité des affaires. Le poste est principalement orienté vers la gestion et le développement des clients existants (environ 90 % de l'activité), avec une forte dimension internationale. Vos missions : - Assurer la gestion, la fidélisation et le développement d'un portefeuille de comptes clés. - Identifier les besoins clients et construire des…",
-   "contactEmail": null,
-   "contract": "permanent, full_time",
-   "salary": "",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-11-27T14:13:38Z",
-   "tags": [
-    "Emplois Vente"
-   ],
-   "score": 100,
-   "reasons": [
-    "Compétences : Management d'équipe, Négociation grands comptes, Gestion de portefeuille clients",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Management d'équipe",
-    "Négociation grands comptes",
-    "Gestion de portefeuille clients"
-   ],
-   "status": "new",
-   "firstSeen": "2026-12-01T23:59:24.823Z",
-   "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
-   },
-   "viaAgency": false,
-   "viaPlatform": false,
-   "recruiterWhy": "employeur direct",
-   "reference": null,
-   "summary": "Rattaché(e) au Responsable de site, vous pilotez et développez un portefeuille de clients stratégiques, en veillant à leur satisfaction ainsi qu'à la rentabilité des affaires."
-  },
-  {
    "id": "adzuna-5981344970",
    "source": "Adzuna",
    "title": "Key Account Manager - Industrie H/F",
@@ -1138,6 +1192,53 @@
    "summaryAi": true
   },
   {
+   "id": "adzuna-5980687279",
+   "source": "Adzuna",
+   "title": "Key Account Manager - Industrie H/F",
+   "company": "Elodie Sumeire",
+   "location": "Thyez, Bonneville",
+   "remote": false,
+   "url": "https://www.adzuna.fr/details/5980687279?utm_medium=api&utm_source=d81896fb",
+   "description": "traitance industrielle constitue un véritable atout. Votre excellent relationnel, votre rigueur, votre autonomie et votre sens de la satisfaction client vous permettent de construire des relations commerciales solides et pérennes. Vu sur PMEjob",
+   "contactEmail": null,
+   "contract": "permanent",
+   "salary": "58000–75000 €",
+   "salaryMin": 58000,
+   "salaryMax": 75000,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-11-27T13:47:40Z",
+   "tags": [
+    "Unknown"
+   ],
+   "score": 100,
+   "reasons": [
+    "Compétences : Management d'équipe, Négociation grands comptes, Gestion de portefeuille clients",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Management d'équipe",
+    "Négociation grands comptes",
+    "Gestion de portefeuille clients"
+   ],
+   "status": "new",
+   "firstSeen": "2026-12-03T13:52:11.088Z",
+   "salaryAnnual": {
+    "min": 58000,
+    "max": 75000,
+    "currency": "EUR",
+    "from": "year",
+    "estimated": false,
+    "known": true,
+    "label": "58 k–75 k € / an"
+   },
+   "viaAgency": false,
+   "viaPlatform": false,
+   "recruiterWhy": "employeur direct",
+   "reference": null,
+   "summary": "traitance industrielle constitue un véritable atout. Votre excellent relationnel, votre rigueur, votre autonomie et votre sens de la satisfaction client vous permettent de construire des relations commerciales solides et pérennes."
+  },
+  {
    "id": "adzuna-5976870903",
    "source": "Adzuna",
    "title": "Business developer (Chargé de développement commercial) H/F",
@@ -1185,6 +1286,55 @@
    "reference": null,
    "summary": "Ce poste en CDI consiste à développer et fidéliser un portefeuille de clients B2B sur le territoire national. Vous identifierez leurs parcs informatiques usagés afin de leur proposer des solutions de reprise adaptées.",
    "summaryAi": true
+  },
+  {
+   "id": "adzuna-5986650032",
+   "source": "Adzuna",
+   "title": "Key Account Manager F/H - Packaging cosmétique",
+   "company": "Adsearch",
+   "location": "1er-Arrondissement, Lyon",
+   "remote": false,
+   "url": "https://www.adzuna.fr/details/5986650032?utm_medium=api&utm_source=d81896fb",
+   "description": "Description du poste En bref : Key Account Manager – Packaging Cosmétique H/F - CDI – Home office - Packaging cosmétique, injection plastique, développement commercial, grands comptes. La division Sales & Marketing de notre bureau de Lyon recherche pour son client, groupe industriel reconnu dans l’injection plastique de haute précision et spécialisé dans la conception et la fabrication de solutions d’emballage pour l’industrie cosmétique, un Key Account Manager H/F pour couvrir l’ensemble du te…",
+   "contactEmail": null,
+   "contract": "permanent, full_time",
+   "salary": "50000–60000 €",
+   "salaryMin": 50000,
+   "salaryMax": 60000,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-12-02T20:32:43Z",
+   "tags": [
+    "Unknown"
+   ],
+   "score": 100,
+   "reasons": [
+    "Compétences : Business development, Management d'équipe, Négociation grands comptes, Gestion de portefeuille clients, Branding & packaging",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Business development",
+    "Management d'équipe",
+    "Négociation grands comptes",
+    "Gestion de portefeuille clients",
+    "Branding & packaging"
+   ],
+   "status": "new",
+   "firstSeen": "2026-12-03T13:52:11.088Z",
+   "salaryAnnual": {
+    "min": 50000,
+    "max": 60000,
+    "currency": "EUR",
+    "from": "year",
+    "estimated": false,
+    "known": true,
+    "label": "50 k–60 k € / an"
+   },
+   "viaAgency": true,
+   "viaPlatform": false,
+   "recruiterWhy": "cabinet / agence de recrutement connu",
+   "reference": null,
+   "summary": "Description du poste En bref : Key Account Manager – Packaging Cosmétique H/F - CDI – Home office - Packaging cosmétique, injection plastique, développement commercial, grands comptes."
   },
   {
    "id": "adzuna-5976749318",
@@ -1285,7 +1435,7 @@
    "company": "PEPITE CONSEIL",
    "location": "Lyon, Rhône",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5984180540?se=boTiVtju8RGGrIfKJujS2Q&utm_medium=api&utm_source=d81896fb&v=AE31A08E7076B78B91AA9535B22D81A58841569A",
+   "url": "https://www.adzuna.fr/details/5984180540?utm_medium=api&utm_source=d81896fb",
    "description": "Rattaché à la Direction Commerciale Europe basée en France, au sein d'une équipe d'une 15ne de collaborateurs commerciaux, vous serez en charge d'une zone Europe du Nord (Benelux, zone DACH, Scandinavie, pays de l'est). Vos principales missions : * Suivre et développer les relations avec les grands comptes clés européens de la Piscine, * Renforcer les référencements des acteurs traditionnels du négoce piscinier, des réseaux sous enseigne, des réseaux indépendants mais également des comptes e-co…",
    "contactEmail": null,
    "contract": "permanent",
@@ -1698,55 +1848,13 @@
    "summaryAi": true
   },
   {
-   "id": "adzuna-5985816937",
-   "source": "Adzuna",
-   "title": "Directeur Commercial Industrie & Automatisation France",
-   "company": "M&J TRUSTED PARTNERS",
-   "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5985816937?utm_medium=api&utm_source=d81896fb",
-   "description": "Le groupe industriel international M&J Trusted Partners recherche un Directeur Commercial France (H/F) basé en Haute-Savoie (Annecy-Genève) pour piloter une équipe d'environ 30 commerciaux et assurer la croissance France. Vous définissez la stratégie commerciale, pilotez les prévisions et le budget, et travaillez en proximité avec les équipes terrain et les experts produits, dans un cadre international et exigeant. J-18808-Ljbffr",
-   "contactEmail": null,
-   "contract": "permanent",
-   "salary": "",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-12-02T08:05:14Z",
-   "tags": [
-    "Emplois Vente"
-   ],
-   "score": 98,
-   "reasons": [
-    "Compétences : Direction commerciale, Pilotage stratégique, Développement international",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Direction commerciale",
-    "Pilotage stratégique",
-    "Développement international"
-   ],
-   "status": "new",
-   "firstSeen": "2026-12-02T09:26:58.657Z",
-   "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
-   },
-   "viaAgency": true,
-   "viaPlatform": false,
-   "recruiterWhy": "cabinet / agence de recrutement connu",
-   "reference": null,
-   "summary": "Le groupe industriel international M&J Trusted Partners recherche un Directeur Commercial France (H/F) basé en Haute-Savoie (Annecy-Genève) pour piloter une équipe d'environ 30 commerciaux et assurer la croissance France."
-  },
-  {
    "id": "adzuna-5977273720",
    "source": "Adzuna",
    "title": "Responsable Commercial Industry Manager - Chimie H/F (CDI)",
    "company": "Talents Commerciaux",
    "location": "1er-Arrondissement, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5977273720?se=0KJxVtju8RGjmefEj8-k-A&utm_medium=api&utm_source=d81896fb&v=36EF188D18FA36DD31168AEEF3FDBAD53A220E5B",
+   "url": "https://www.adzuna.fr/land/ad/5977273720?se=tIx2wiDv8RGanYXFtxyIQQ&utm_medium=api&utm_source=d81896fb&v=36EF188D18FA36DD31168AEEF3FDBAD53A220E5B",
    "description": "Talents Commerciaux s'appuie sur l'expertise, le dynamisme et l'expérience professionnelle de son équipe pour accompagner chaque entreprise dans la recherche de son futur collaborateur commercial, et chaque candidat dans la concrétisation de ses projets professionnels. Talents Commerciaux, cabinet de recrutement spécialisé en Commerce et Marketing, vous propose régulièrement des offres d'emploi ciblées sur ces métiers. Dans le cadre d'un remplacement, notre client, distributeur de matières prem…",
    "contactEmail": "contact@talentscommerciaux.fr",
    "contract": "permanent",
@@ -1880,7 +1988,7 @@
    "company": "ADSEARCH",
    "location": "Villeurbanne, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5984182977?se=lsK7WNju8RGGrIfKJujS2Q&utm_medium=api&utm_source=d81896fb&v=ED5ED8A2C85AA0985765374557146986D69F3346",
+   "url": "https://www.adzuna.fr/details/5984182977?utm_medium=api&utm_source=d81896fb",
    "description": "EN BREF : Consultant en Recrutement H/F - CDI - Lyon (Villeurbanne) L'ENTREPRISE Créé en 2011, Adsearch est un cabinet de recrutement multi-spécialisé comptant 130 collaborateurs dans 11 grandes villes françaises. Notre bureau de Lyon renforce aujourd'hui son pôle AEC et recrute un(e) Consultant(e) en Recrutement. VOS MISSIONS Tu rejoindra le pôle AEC composé d'une manager et des 4 consultants. -Développer et fidéliser un portefeuille client existant, identifier leurs besoins et les accompagner…",
    "contactEmail": null,
    "contract": "permanent",
@@ -2140,55 +2248,13 @@
    "contactEmailWhy": "cabinet de recrutement : l'adresse est lue par les recruteurs"
   },
   {
-   "id": "adzuna-5975769691",
-   "source": "Adzuna",
-   "title": "Directeur commercial industriel H/F",
-   "company": "Direct Emploi",
-   "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5975769691?utm_medium=api&utm_source=d81896fb",
-   "description": "Description du poste : Notre clientNotre client est un groupe industriel international de référence, spécialisé dans la conception et la fabrication de solutions technologiques à forte valeur ajoutée destinées aux industriels.Reconnu pour son expertise dans les domaines de l'automatisation industrielle, des capteurs, de l'instrumentation et des technologies de mesure, il accompagne ses clients dans l'optimisation de leurs processus de production, la performance de leurs équipements et la fiabil…",
-   "contactEmail": null,
-   "contract": "",
-   "salary": "",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-11-23T05:55:08Z",
-   "tags": [
-    "Unknown"
-   ],
-   "score": 88,
-   "reasons": [
-    "Compétences : Direction commerciale, Développement international",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Direction commerciale",
-    "Développement international"
-   ],
-   "status": "new",
-   "firstSeen": "2026-11-25T23:02:33.617Z",
-   "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
-   },
-   "viaAgency": true,
-   "viaPlatform": false,
-   "recruiterWhy": "l'annonce indique un recrutement pour un client",
-   "reference": null,
-   "summary": "Au sein d'un groupe industriel international, ce poste s'articule autour de la commercialisation de solutions technologiques en automatisation et instrumentation. Vous intervenez pour accompagner les industriels dans l'optimisation de leurs processus de production.",
-   "summaryAi": true
-  },
-  {
    "id": "adzuna-5981883464",
    "source": "Adzuna",
    "title": "Directeur Commercial h/f (CDI)",
    "company": "Co-Efficience",
    "location": "Ecully, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5981883464?se=OtH8Vdju8RGA27blSwMc3w&utm_medium=api&utm_source=d81896fb&v=46D05F128EBDE3CC8FB79F4434D21C6D8605B7E2",
+   "url": "https://www.adzuna.fr/land/ad/5981883464?se=JnYCwiDv8RGanYXFtxyIQQ&utm_medium=api&utm_source=d81896fb&v=46D05F128EBDE3CC8FB79F4434D21C6D8605B7E2",
    "description": "80 commerciaux, 4 managers, plusieurs Business Units et une ambition forte : franchir un nouveau cap de croissance. Je recherche un Directeur Commercial H/F pour accompagner le développement d'un éditeur français de logiciels SaaS, rentable, solidement implanté sur ses marchés et disposant d'un portefeuille conséquent de clients TPE. L'entreprise dispose de véritables atouts commerciaux. Elle souhaite aujourd'hui aller plus loin en créant une direction commerciale transverse, après plusieurs an…",
    "contactEmail": null,
    "contract": "permanent",
@@ -2318,7 +2384,7 @@
    "company": "Mercato de l'emploi",
    "location": "1er-Arrondissement, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5986428885?se=0KJxVtju8RGjmefEj8-k-A&utm_medium=api&utm_source=d81896fb&v=F34213858AB8ACFA8455BBDD1DD5997CF97D5944",
+   "url": "https://www.adzuna.fr/land/ad/5986428885?se=tIx2wiDv8RGanYXFtxyIQQ&utm_medium=api&utm_source=d81896fb&v=F34213858AB8ACFA8455BBDD1DD5997CF97D5944",
    "description": "Notre client est une entreprise à taille humaine, spécialisée dans la commercialisation de solutions, de machines et d'équipements techniques destinés aux professionnels des secteurs du recyclage des matériaux, des carrières, des travaux publics, de l'industrie minérale et des cimenteries. Forte d'une solide expertise technique et d'une connaissance approfondie de son marché, l'entreprise s'appuie sur une organisation opérationnelle expérimentée et une approche de proximité avec ses clients. El…",
    "contactEmail": null,
    "contract": "permanent",
@@ -2660,6 +2726,47 @@
    "summary": "Description du job * Prospection et sélection d'affaires * Pilotage des Offres avec le bureau Technique (coordination des équipes technique) * Synthèse de dossier et d'études pour présentation de lancements et de bo…"
   },
   {
+   "id": "adzuna-5987445272",
+   "source": "Adzuna",
+   "title": "Directeur Commercial Externalisé - Temps Partagé",
+   "company": "Bras Droit Des Dirigeants",
+   "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
+   "remote": false,
+   "url": "https://www.adzuna.fr/details/5987445272?utm_medium=api&utm_source=d81896fb",
+   "description": "Bras Droit des Dirigeants, premier réseau de cadres dirigeants externalisés à temps partagé, accompagne les dirigeants de TPE/PME et ETI dans leur développement. Vous interviendrez comme Directeur Commercial externalisé, pilotant l’activité commerciale, élaborant et conduisant des plans d’actions, et assurant le recrutement et l’animation de la force de vente. Ce poste privilégie l’esprit entrepreneurial et l’indépendance, tout en offrant un cadre collaboratif et un équilibre entre vie J-18808-…",
+   "contactEmail": null,
+   "contract": "permanent",
+   "salary": "",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-12-03T08:04:41Z",
+   "tags": [
+    "Emplois Vente"
+   ],
+   "score": 85,
+   "reasons": [
+    "Compétences : Direction commerciale, Recrutement",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Direction commerciale",
+    "Recrutement"
+   ],
+   "status": "new",
+   "firstSeen": "2026-12-03T13:52:11.088Z",
+   "salaryAnnual": {
+    "label": "Salaire annuel non indiqué",
+    "known": false
+   },
+   "viaAgency": false,
+   "viaPlatform": false,
+   "recruiterWhy": "employeur direct",
+   "reference": null,
+   "summary": "Bras Droit des Dirigeants, premier réseau de cadres dirigeants externalisés à temps partagé, accompagne les dirigeants de TPE/PME et ETI dans leur développement. Ce poste privilégie l’esprit entrepreneurial et l’indépendance, tout en offrant un cadre collaboratif et un équilibre entre vie J-18808-…"
+  },
+  {
    "id": "adzuna-5980338246",
    "source": "Adzuna",
    "title": "Consultant en recrutement sénior H/F",
@@ -2708,7 +2815,7 @@
    "company": "Talents Executive",
    "location": "1er-Arrondissement, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5977273719?se=0KJxVtju8RGjmefEj8-k-A&utm_medium=api&utm_source=d81896fb&v=67D675CB7771773C402C24791BE946903A2253D0",
+   "url": "https://www.adzuna.fr/land/ad/5977273719?se=tIx2wiDv8RGanYXFtxyIQQ&utm_medium=api&utm_source=d81896fb&v=67D675CB7771773C402C24791BE946903A2253D0",
    "description": "Talents Executive (Groupe Linking Talents) est un cabinet de recrutement qui a pour vocation d'accompagner les entreprises dans la recherche de leurs cadres sur l'ensemble des fonctions support : Finance, Ressources Humaines, Juridique, Paie, Marketing / Communication ou encore Achats / Supply. Notre client, leader national dans le secteur du bâtiment, recherche un(e) Responsable Commercial (H/F) basé dans le secteur Lyonnais (69) en CDI. En tant que Responsable Commercial, vous êtes chargé de …",
    "contactEmail": "contact@talentsexecutive.fr",
    "contract": "permanent",
@@ -2835,24 +2942,24 @@
    "summary": "Fort de plus de 30 ans d'expertise, le Groupe accompagne plus de 6 000 clients grâce à ses 11 agences réparties en France et dans les DOM. Dans le cadre de son organisation et de son développement commercial, notre client recherche un…"
   },
   {
-   "id": "adzuna-5983355487",
+   "id": "adzuna-5983333094",
    "source": "Adzuna",
    "title": "Responsable d'Agence – Développement Commercial & Conseil aux Entreprises H/F",
    "company": "VOLUNTAE",
    "location": "1er-Arrondissement, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/details/5983355487?utm_medium=api&utm_source=d81896fb",
-   "description": "VOLUNTAE, cabinet de recrutement spécialisé dans les fonctions comptables, financières et commerciales, accompagne un acteur reconnu du conseil aux entreprises, spécialisé dans l'optimisation de la performance financière, sociale et fiscale. Fort de plus de 30 ans d'expertise, le Groupe accompagne plus de 6 000 clients grâce à ses 11 agences réparties en France et dans les DOM. Dans le cadre de son organisation et de son développement commercial, notre client recherche un(e) Responsable d'Agenc…",
+   "url": "https://www.adzuna.fr/details/5983333094?utm_medium=api&utm_source=d81896fb",
+   "description": "Billancourt (près de Paris) a accompagné plus de 200 clients dans près de 800 recrutements dans des métiers très variés. POSTE / MISSIONS VOLUNTAE, cabinet de recrutement spécialisé dans les fonctions comptables, financières et commerciales, accompagne un acteur reconnu du conseil aux entreprises, spécialisé dans l'optimisation de la performance financière, sociale et fiscale. Fort de plus de 30 ans d'expertise, le Groupe accompagne plus de 6 000 clients grâce à ses 11 agences réparties en Fran…",
    "contactEmail": "contact@voluntae.fr",
-   "contract": "permanent, full_time",
-   "salary": "",
-   "salaryMin": null,
-   "salaryMax": null,
+   "contract": "contract",
+   "salary": "45000–50000 €",
+   "salaryMin": 45000,
+   "salaryMax": 50000,
    "salaryPredicted": false,
    "salaryCurrency": "EUR",
-   "postedAt": "2026-11-30T14:15:09Z",
+   "postedAt": "2026-11-30T13:47:08Z",
    "tags": [
-    "Emplois Vente"
+    "Unknown"
    ],
    "score": 85,
    "reasons": [
@@ -2864,16 +2971,21 @@
     "Recrutement"
    ],
    "status": "new",
-   "firstSeen": "2026-12-01T07:42:21.188Z",
+   "firstSeen": "2026-12-03T13:52:11.088Z",
    "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
+    "min": 45000,
+    "max": 50000,
+    "currency": "EUR",
+    "from": "year",
+    "estimated": false,
+    "known": true,
+    "label": "45 k–50 k € / an"
    },
    "viaAgency": true,
    "viaPlatform": false,
    "recruiterWhy": "l'annonce indique un recrutement pour un client",
    "reference": null,
-   "summary": "VOLUNTAE, cabinet de recrutement spécialisé dans les fonctions comptables, financières et commerciales, accompagne un acteur reconnu du conseil aux entreprises, spécialisé dans l'optimisation de la performance financière, sociale et fiscale.",
+   "summary": "POSTE / MISSIONS VOLUNTAE, cabinet de recrutement spécialisé dans les fonctions comptables, financières et commerciales, accompagne un acteur reconnu du conseil aux entreprises, spécialisé dans l'optimisation de la performance financière, sociale et fiscale.",
    "contactEmailSource": "https://voluntae.fr/contact/",
    "contactEmailWhy": "petite entreprise (6 à 9 salariés)"
   },
@@ -2917,6 +3029,49 @@
    "recruiterWhy": "le site de l'annonceur présente un cabinet de recrutement",
    "reference": null,
    "summary": "CDG Conseil est un cabinet leader dans le recrutement dans le secteur de la santé. Nous recherchons un(e) Responsable Développement Commercial. Le poste bénéficie d'une réelle autonomie et rattaché directement à la Direction Générale."
+  },
+  {
+   "id": "adzuna-5986285331",
+   "source": "Adzuna",
+   "title": "Ingénieur Commercial",
+   "company": "Red Hot Talents",
+   "location": "1er-Arrondissement, Lyon",
+   "remote": false,
+   "url": "https://www.adzuna.fr/details/5986285331?utm_medium=api&utm_source=d81896fb",
+   "description": "Business Developer - Énergie & IA (H/F) Rejoignez une entreprise innovante qui transforme la gestion de l'énergie grâce à l'intelligence artificielle. Notre client Dans un contexte de forte croissance, ils recherchent un(e) Ingénieur pour renforcer leur équipe commerciale. Vos missions En tant que Business Developer, vous êtes au cœur du développement commercial : Prospection & développement de portefeuille Identifier et cibler des prospects à fort potentiel (GMS, logistique, industrie) via d…",
+   "contactEmail": null,
+   "contract": "permanent, full_time",
+   "salary": "",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-12-02T14:17:47Z",
+   "tags": [
+    "Emplois Commerce détail"
+   ],
+   "score": 85,
+   "reasons": [
+    "Compétences : Business development, Prospection B2B, Gestion de portefeuille clients, Supply chain & logistique",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Business development",
+    "Prospection B2B",
+    "Gestion de portefeuille clients",
+    "Supply chain & logistique"
+   ],
+   "status": "new",
+   "firstSeen": "2026-12-03T13:52:11.088Z",
+   "salaryAnnual": {
+    "label": "Salaire annuel non indiqué",
+    "known": false
+   },
+   "viaAgency": true,
+   "viaPlatform": false,
+   "recruiterWhy": "l'annonce indique un recrutement pour un client",
+   "reference": null,
+   "summary": "Vos missions En tant que Business Developer, vous êtes au cœur du développement commercial : Prospection & développement de portefeuille Identifier et cibler des prospects à fort potentiel (GMS, logistique, industrie) via d…"
   },
   {
    "id": "adzuna-5979647047",
@@ -3007,48 +3162,6 @@
    "summary": "Entreprise : 'Fidérim Lyon Anvers, est un véritable acteur de l'emploi local : une équipe accueillante, experte et réactive qui est à votre écoute, nous avons pour objectif de vous accompagner dans votre parcours professionnel."
   },
   {
-   "id": "adzuna-5986285709",
-   "source": "Adzuna",
-   "title": "Ingénieur Commercial Modernisation (H/F) - Annecy",
-   "company": "Red Hot Talents",
-   "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5986285709?utm_medium=api&utm_source=d81896fb",
-   "description": "Rattaché(e) à la direction commerciale, vous êtes responsable du développement de votre activité sur votre secteur géographique. Vous définissez et déployez un plan d'action commercial en lien avec votre hiérarchie, avec pour objectif de développer le chiffre d'affaires et de fidéliser votre portefeuille clients. À ce titre, vos principales responsabilités sont les suivantes : - Développer les projets de modernisation : prendre en charge les projets de transformation et de remplacement complet …",
-   "contactEmail": null,
-   "contract": "permanent, full_time",
-   "salary": "",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-12-02T14:17:49Z",
-   "tags": [
-    "Emplois Vente"
-   ],
-   "score": 83,
-   "reasons": [
-    "Compétences : Direction commerciale, Gestion de portefeuille clients, Pilotage stratégique",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Direction commerciale",
-    "Gestion de portefeuille clients",
-    "Pilotage stratégique"
-   ],
-   "status": "new",
-   "firstSeen": "2026-12-02T14:25:42.923Z",
-   "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
-   },
-   "viaAgency": false,
-   "viaPlatform": false,
-   "recruiterWhy": "employeur direct",
-   "reference": null,
-   "summary": "Rattaché(e) à la direction commerciale, vous êtes responsable du développement de votre activité sur votre secteur géographique. À ce titre, vos principales responsabilités sont les suivantes : - Développer les projets de modernisation : prendre en charge les projets de transformation et de remplacement complet …"
-  },
-  {
    "id": "adzuna-5983361860",
    "source": "Adzuna",
    "title": "Ingénieur commercial IT F/H",
@@ -3089,6 +3202,48 @@
    "recruiterWhy": "employeur direct",
    "reference": null,
    "summary": "Description du poste : Rattaché(e) au Responsable du développement commercial, vous êtes amené à : - Viser la conquête de nouveaux clients au travers de différentes actions de prospection définies (approche directe, réseautage, communication, petit déjeuner, etc) - Participer à l'ouverture de nouveaux comptes suite au "
+  },
+  {
+   "id": "adzuna-5986285709",
+   "source": "Adzuna",
+   "title": "Ingénieur Commercial Modernisation (H/F) - Annecy",
+   "company": "Red Hot Talents",
+   "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
+   "remote": false,
+   "url": "https://www.adzuna.fr/details/5986285709?utm_medium=api&utm_source=d81896fb",
+   "description": "Rattaché(e) à la direction commerciale, vous êtes responsable du développement de votre activité sur votre secteur géographique. Vous définissez et déployez un plan d'action commercial en lien avec votre hiérarchie, avec pour objectif de développer le chiffre d'affaires et de fidéliser votre portefeuille clients. À ce titre, vos principales responsabilités sont les suivantes : - Développer les projets de modernisation : prendre en charge les projets de transformation et de remplacement complet …",
+   "contactEmail": null,
+   "contract": "permanent, full_time",
+   "salary": "",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-12-02T14:17:49Z",
+   "tags": [
+    "Emplois Vente"
+   ],
+   "score": 83,
+   "reasons": [
+    "Compétences : Direction commerciale, Gestion de portefeuille clients, Pilotage stratégique",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Direction commerciale",
+    "Gestion de portefeuille clients",
+    "Pilotage stratégique"
+   ],
+   "status": "new",
+   "firstSeen": "2026-12-02T14:25:42.923Z",
+   "salaryAnnual": {
+    "label": "Salaire annuel non indiqué",
+    "known": false
+   },
+   "viaAgency": false,
+   "viaPlatform": false,
+   "recruiterWhy": "employeur direct",
+   "reference": null,
+   "summary": "Rattaché(e) à la direction commerciale, vous êtes responsable du développement de votre activité sur votre secteur géographique. À ce titre, vos principales responsabilités sont les suivantes : - Développer les projets de modernisation : prendre en charge les projets de transformation et de remplacement complet …"
   },
   {
    "id": "adzuna-5979650358",
@@ -3323,6 +3478,49 @@
    "summary": "Description Scalers accompagne l’un de ses clients, un cabinet d’expertise comptable, dans le recrutement d’un Responsable d’Agence Comptable H/F dans le cadre de l’ouverture d’une nouvelle agence à Megève . Rattaché au Responsable du Développement, vous évolue…"
   },
   {
+   "id": "adzuna-5977273286",
+   "source": "Adzuna",
+   "title": "Business developer saas (h/f) - cdi (CDI)",
+   "company": "Les Colettes Sourcing",
+   "location": "Ecully, Lyon",
+   "remote": false,
+   "url": "https://www.adzuna.fr/land/ad/5977273286?se=RjPjwiDv8RGteZb5EiT1Gg&utm_medium=api&utm_source=d81896fb&v=73DD43CB5007F810F1BFCDFF2433AAF342DAC16A",
+   "description": "Rejoins une startup solidement installée et en forte croissance qui révolutionne le quotidien des commerçants grâce à des solutions digitales innovantes (encaissement, gestion des stocks, e-commerce). L'entreprise a pour objectif d'aider les commerces de proximité à pérenniser leur activité, en leur proposant une solution de caisse innovante : vente en ligne, gestion des stocks, carnet de commandes connecté, gestion d'une base de données clients, comptabilité, statistiques L'équipe est jeune e…",
+   "contactEmail": null,
+   "contract": "permanent",
+   "salary": "",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-11-24T16:14:05Z",
+   "tags": [
+    "Unknown"
+   ],
+   "score": 80,
+   "reasons": [
+    "Compétences : Business development, Supply chain & logistique, Création d'entreprise, E-commerce (Shopify)",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Business development",
+    "Supply chain & logistique",
+    "Création d'entreprise",
+    "E-commerce (Shopify)"
+   ],
+   "status": "new",
+   "firstSeen": "2026-11-25T23:02:33.617Z",
+   "salaryAnnual": {
+    "label": "Salaire annuel non indiqué",
+    "known": false
+   },
+   "viaAgency": false,
+   "viaPlatform": false,
+   "recruiterWhy": "employeur direct",
+   "reference": null,
+   "summary": "Rejoins une startup solidement installée et en forte croissance qui révolutionne le quotidien des commerçants grâce à des solutions digitales innovantes (encaissement, gestion des stocks, e-commerce)."
+  },
+  {
    "id": "adzuna-5984693170",
    "source": "Adzuna",
    "title": "Business Developer H/F",
@@ -3373,91 +3571,6 @@
    "contactEmailWhy": "cabinet de recrutement : l'adresse est lue par les recruteurs"
   },
   {
-   "id": "adzuna-5975769426",
-   "source": "Adzuna",
-   "title": "Business developer manager H/F",
-   "company": "Direct Emploi",
-   "location": "Villeurbanne, Lyon",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5975769426?utm_medium=api&utm_source=d81896fb",
-   "description": "Description du poste : Rattaché(e) au Directeur Partnerships & Business Development, vous contribuez activement au développement commercial de l'entreprise, à l'interface entre les enjeux business, les équipes techniques et les activités de recherche.Vos principales missions :Participer à la définition et à l'évolution de la stratégie commerciale en lien avec l'équipe Business Development ;Identifier de nouveaux marchés, clients et partenaires et contribuer à la structuration d'offres adaptées …",
-   "contactEmail": null,
-   "contract": "",
-   "salary": "",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-11-23T05:55:05Z",
-   "tags": [
-    "Unknown"
-   ],
-   "score": 80,
-   "reasons": [
-    "Compétences : Business development, Management d'équipe, Pilotage stratégique",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Business development",
-    "Management d'équipe",
-    "Pilotage stratégique"
-   ],
-   "status": "new",
-   "firstSeen": "2026-11-25T23:02:33.617Z",
-   "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
-   },
-   "viaAgency": false,
-   "viaPlatform": true,
-   "recruiterWhy": "publiée sur un site d'annonces, employeur non nommé",
-   "reference": null,
-   "summary": "Description du poste : Rattaché(e) au Directeur Partnerships & Business Development, vous contribuez activement au développement commercial de l'entreprise, à l'interface entre les enjeux business, les équipes techniques et les activités de recherche.Vos principales missions :Participer à la définition et à l'évolution"
-  },
-  {
-   "id": "adzuna-5977273286",
-   "source": "Adzuna",
-   "title": "Business developer saas (h/f) - cdi (CDI)",
-   "company": "Les Colettes Sourcing",
-   "location": "Ecully, Lyon",
-   "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5977273286?se=boTiVtju8RGGrIfKJujS2Q&utm_medium=api&utm_source=d81896fb&v=73DD43CB5007F810F1BFCDFF2433AAF342DAC16A",
-   "description": "Rejoins une startup solidement installée et en forte croissance qui révolutionne le quotidien des commerçants grâce à des solutions digitales innovantes (encaissement, gestion des stocks, e-commerce). L'entreprise a pour objectif d'aider les commerces de proximité à pérenniser leur activité, en leur proposant une solution de caisse innovante : vente en ligne, gestion des stocks, carnet de commandes connecté, gestion d'une base de données clients, comptabilité, statistiques L'équipe est jeune e…",
-   "contactEmail": null,
-   "contract": "permanent",
-   "salary": "",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-11-24T16:14:05Z",
-   "tags": [
-    "Unknown"
-   ],
-   "score": 80,
-   "reasons": [
-    "Compétences : Business development, Supply chain & logistique, Création d'entreprise, E-commerce (Shopify)",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Business development",
-    "Supply chain & logistique",
-    "Création d'entreprise",
-    "E-commerce (Shopify)"
-   ],
-   "status": "new",
-   "firstSeen": "2026-11-25T23:02:33.617Z",
-   "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
-   },
-   "viaAgency": false,
-   "viaPlatform": false,
-   "recruiterWhy": "employeur direct",
-   "reference": null,
-   "summary": "Rejoins une startup solidement installée et en forte croissance qui révolutionne le quotidien des commerçants grâce à des solutions digitales innovantes (encaissement, gestion des stocks, e-commerce)."
-  },
-  {
    "id": "adzuna-5976745198",
    "source": "Adzuna",
    "title": "Business Developer SAAS (H/F) - CDI",
@@ -3501,49 +3614,47 @@
    "summary": "Entreprise : Rejoins une startup solidement installée et en forte croissance qui révolutionne le quotidien des commerçants grâce à des solutions digitales innovantes (encaissement, gestion des stocks, e-commerce…)."
   },
   {
-   "id": "adzuna-5978350413",
+   "id": "adzuna-5980338703",
    "source": "Adzuna",
-   "title": "BUSINESS MANAGER LYON",
-   "company": "Red Hot Talents",
+   "title": "Sales Manager France – Évolutif vers la Direction (H/F)",
+   "company": "Direct Emploi",
    "location": "1er-Arrondissement, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/details/5978350413?utm_medium=api&utm_source=d81896fb",
-   "description": "Business Manager (H/F) - LyonVos missions En véritable entrepreneur, vous prenez la responsabilité de votre Business Unit et intervenez sur l'ensemble de la chaîne de valeur. Développement commercial - Développer et fidéliser un portefeuille de clients autour des métiers des Achats, de la Performance Durable et de la Formation. - Identifier de nouvelles opportunités et construire une stratégie de conquête. - Négocier et conclure des contrats à forte valeur ajoutée. Management & Recrutement - Re…",
+   "url": "https://www.adzuna.fr/details/5980338703?utm_medium=api&utm_source=d81896fb",
+   "description": "Description du poste : Vos missions : - Construire et mettre en œuvre le plan de développement commercial en France. - Identifier les prospects, rencontrer les décideurs et négocier de nouvelles affaires. - Développer les comptes stratégiques en identifiant les besoins en pièces de rechange, en réparation et en modernisation des équipements. - Travailler avec les équipes commerciales et techniques pour proposer des solutions adaptées aux besoins des sites industriels. - Piloter le portefeuille …",
    "contactEmail": null,
-   "contract": "permanent, full_time",
+   "contract": "",
    "salary": "",
    "salaryMin": null,
    "salaryMax": null,
    "salaryPredicted": false,
    "salaryCurrency": "EUR",
-   "postedAt": "2026-11-25T14:16:06Z",
+   "postedAt": "2026-11-27T05:54:09Z",
    "tags": [
-    "Emplois Vente"
+    "Unknown"
    ],
    "score": 80,
    "reasons": [
-    "Compétences : Business development, Management d'équipe, Gestion de portefeuille clients, Pilotage stratégique, Création d'entreprise, Recrutement",
+    "Compétences : Business development, Management d'équipe, Négociation grands comptes, Gestion de portefeuille clients",
     "Intitulé proche de ton profil"
    ],
    "matchedSkills": [
     "Business development",
     "Management d'équipe",
-    "Gestion de portefeuille clients",
-    "Pilotage stratégique",
-    "Création d'entreprise",
-    "Recrutement"
+    "Négociation grands comptes",
+    "Gestion de portefeuille clients"
    ],
    "status": "new",
-   "firstSeen": "2026-11-26T15:27:04.050Z",
+   "firstSeen": "2026-12-03T13:52:11.088Z",
    "salaryAnnual": {
     "label": "Salaire annuel non indiqué",
     "known": false
    },
    "viaAgency": false,
-   "viaPlatform": false,
-   "recruiterWhy": "employeur direct",
+   "viaPlatform": true,
+   "recruiterWhy": "publiée sur un site d'annonces, employeur non nommé",
    "reference": null,
-   "summary": "Business Manager (H/F) - LyonVos missions En véritable entrepreneur, vous prenez la responsabilité de votre Business Unit et intervenez sur l'ensemble de la chaîne de valeur."
+   "summary": "Description du poste : Vos missions : - Construire et mettre en œuvre le plan de développement commercial en France. - Identifier les prospects, rencontrer les décideurs et négocier de nouvelles affaires. - Développer les comptes stratégiques en identifiant les besoins en pièces de rechange, en réparation et en moderni"
   },
   {
    "id": "adzuna-5985722074",
@@ -3729,7 +3840,7 @@
    "company": "LHH Recruitment Solutions",
    "location": "Lyon, Rhône",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5984206649?se=4qGlV9ju8RGjmefEj8-k-A&utm_medium=api&utm_source=d81896fb&v=766B8D8E1C64339090FAA6B6D297B19417EEE80A",
+   "url": "https://www.adzuna.fr/details/5984206649?utm_medium=api&utm_source=d81896fb",
    "description": "A la recherche de nouvelles opportunités ? LHH Recruitment Solutions, cabinet de conseil en recrutement, intérim spécialisé, management de transition, et évaluation d'expert.e.s, cadres et dirigeant.e.s, recrute pour son client, un Key Account Manager National H/F basé à Lyon ou Paris. Notre client est un acteur français historique reconnu pour son expertise dans l'univers du vêtement professionnel premium à destination des secteurs de la restauration, des métiers de bouche, de l'hôtellerie, de…",
    "contactEmail": null,
    "contract": "permanent",
@@ -3912,7 +4023,7 @@
    "company": "Emile Maurin Fixation",
    "location": "1er-Arrondissement, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5980339059?se=0KJxVtju8RGjmefEj8-k-A&utm_medium=api&utm_source=d81896fb&v=2E402ACF15E0C56F8998AB7AA9EBF2E1C3032260",
+   "url": "https://www.adzuna.fr/land/ad/5980339059?se=tIx2wiDv8RGanYXFtxyIQQ&utm_medium=api&utm_source=d81896fb&v=2E402ACF15E0C56F8998AB7AA9EBF2E1C3032260",
    "description": "Entreprise : Acteur majeur de la fourniture de produits techniques pour l'industrie, le Groupe MAURIN (690 collaborateurs, 250M€ de CA) s'appuie sur 5 filiales spécialisées et propose une offre globale à sa clientèle BtoB. Emile Maurin Fixation, filiale du groupe, est spécialisée dans la visserie et la boulonnerie depuis 1871. Nous accompagnons les professionnels de l'industrie, du bâtiment, du ferroviaire et de la défense avec une large gamme de produits et des solutions sur mesure. Nous rejoi…",
    "contactEmail": null,
    "contract": "",
@@ -3986,53 +4097,6 @@
    "summary": "VOTRE MISSION Véritable ambassadeur(rice) de l'entreprise sur votre secteur, vous aurez pour mission de développer la prescription et de transformer les opportunités commerciales en ventes concrètes."
   },
   {
-   "id": "adzuna-5986315253",
-   "source": "Adzuna",
-   "title": "Responsable commercial Infogérance F/H",
-   "company": "AquisIT",
-   "location": "Villeurbanne, Lyon",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5986315253?utm_medium=api&utm_source=d81896fb",
-   "description": "Notre client, société spécialisée dans les services informatiques basée à Villeurbanne, recherche un Ingénieur Commercial IT pour renforcer son équipe commerciale et accompagner sa croissance. Le Commercial IT sera l'interface privilégiée entre les clients (DSI, RSSI, directions métiers) et les équipes techniques internes. Sous la responsabilité hiérarchique du dirigeant, en étroite collaboration avec les managers de BU, le titulaire du poste évoluera dans un environnement stimulant où l'innova…",
-   "contactEmail": "contact@aquisit.fr",
-   "contract": "permanent",
-   "salary": "38000–65000 €",
-   "salaryMin": 38000,
-   "salaryMax": 65000,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-12-02T14:23:54Z",
-   "tags": [
-    "Unknown"
-   ],
-   "score": 78,
-   "reasons": [
-    "Compétences : Direction commerciale",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Direction commerciale"
-   ],
-   "status": "new",
-   "firstSeen": "2026-12-02T14:25:42.923Z",
-   "salaryAnnual": {
-    "min": 38000,
-    "max": 65000,
-    "currency": "EUR",
-    "from": "year",
-    "estimated": false,
-    "known": true,
-    "label": "38 k–65 k € / an"
-   },
-   "viaAgency": true,
-   "viaPlatform": false,
-   "recruiterWhy": "l'annonce indique un recrutement pour un client",
-   "reference": null,
-   "summary": "Notre client, société spécialisée dans les services informatiques basée à Villeurbanne, recherche un Ingénieur Commercial IT pour renforcer son équipe commerciale et accompagner sa croissance.",
-   "contactEmailSource": "https://www.aquisit.fr/mentions-legales",
-   "contactEmailWhy": "cabinet de recrutement : l'adresse est lue par les recruteurs"
-  },
-  {
    "id": "adzuna-5979097009",
    "source": "Adzuna",
    "title": "Responsable du développement commercial BtoB (H/F)",
@@ -4071,53 +4135,6 @@
    "recruiterWhy": "publiée sur un site d'annonces, employeur non nommé",
    "reference": null,
    "summary": "Description du poste : Responsable du développement commercial BtoB - Informatique & Logiciels (H/F) Poste basé à Lyon ou dans le Grand Lyon 69 / 42 / 38 / 63 - Démarrage le 4 janvier 2027 Qui sommes-nous ? Également organisme de formation certifié QUALIOPI, nous accompagnons les entreprises dans …"
-  },
-  {
-   "id": "adzuna-5985694512",
-   "source": "Adzuna",
-   "title": "Business Developer IT – Cabinet de conseil tech – Lyon - CDI",
-   "company": "Collective.work",
-   "location": "1er-Arrondissement, Lyon",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5985694512?utm_medium=api&utm_source=d81896fb",
-   "description": "Description du poste Salaire: 90k (package) Un cabinet de conseil tech indépendant, créé par des ingénieurs pour des ingénieurs. Le Software Craftsmanship est au cœur de sa culture : qualité de code, tests, architecture propre et partage. On y vend de l'expertise et des projets à forte valeur, pas du volume. Le poste L'agence lyonnaise, à taille humaine, renforce son équipe commerciale. Vous êtes rattaché au directeur d'agence et vous développez le business du cabinet en Auvergne-Rhône-Alpes. U…",
-   "contactEmail": "candidaturepgo@espace-freelance.com",
-   "contract": "permanent, full_time",
-   "salary": "90000–90000 €",
-   "salaryMin": 90000,
-   "salaryMax": 90000,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-12-02T05:17:03Z",
-   "tags": [
-    "Unknown"
-   ],
-   "score": 78,
-   "reasons": [
-    "Compétences : Business development",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Business development"
-   ],
-   "status": "new",
-   "firstSeen": "2026-12-02T09:26:58.657Z",
-   "salaryAnnual": {
-    "min": 90000,
-    "max": 90000,
-    "currency": "EUR",
-    "from": "year",
-    "estimated": false,
-    "known": true,
-    "label": "90 k€ / an"
-   },
-   "viaAgency": false,
-   "viaPlatform": false,
-   "recruiterWhy": "employeur direct",
-   "reference": null,
-   "summary": "Description du poste Salaire: 90k (package) Un cabinet de conseil tech indépendant, créé par des ingénieurs pour des ingénieurs. On y vend de l'expertise et des projets à forte valeur, pas du volume. Vous êtes rattaché au directeur d'agence et vous développez le business du cabinet en Auvergne-Rhône-Alpes.",
-   "contactEmailSource": "https://www.collective.work/jobs/fr",
-   "contactEmailWhy": "adresse de recrutement"
   },
   {
    "id": "adzuna-5981346646",
