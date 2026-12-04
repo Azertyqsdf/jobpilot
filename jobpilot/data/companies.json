@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T12:32:18.103Z",
+ "updatedAt": "2026-12-04T12:39:43.333Z",
  "companies": [
   {
    "id": "lbb-83059066700028",
@@ -2791,11 +2791,13 @@
    "sector": "Construction de maisons individuelles",
    "headcount": "",
    "score": 2.8548839604999996,
-   "email": "",
+   "email": "contact@chalets-lambersens.com",
    "phone": "",
-   "website": "",
+   "website": "https://www.lambersens.com/",
    "distance": null,
-   "rome": "M1302"
+   "rome": "M1302",
+   "emailSource": "https://www.lambersens.com/contact",
+   "emailWhy": "petite entreprise (10 à 19 salariés)"
   },
   {
    "id": "lbb-42480547100036",

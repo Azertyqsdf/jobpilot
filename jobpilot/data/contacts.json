@@ -434,8 +434,9 @@
     "name": "HAPPY CURL",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T19:39:08.668Z",
-    "aiTried": true
+    "aiTried": false,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-04T12:41:45.652Z"
   },
   "babolat vs": {
     "name": "BABOLAT VS",
@@ -608,8 +609,9 @@
     "name": "COMPTOIR ELECTRIQUE FRANCAIS",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T20:10:24.402Z",
-    "aiTried": true
+    "aiTried": false,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-04T12:43:07.705Z"
   },
   "bmra": {
     "name": "BMRA",
@@ -768,8 +770,9 @@
     "name": "PILOT CORPORATION OF EUROPE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T19:38:40.139Z",
-    "aiTried": true
+    "aiTried": false,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-04T12:41:16.674Z"
   },
   "roch": {
     "name": "ROCH",
@@ -830,10 +833,17 @@
   },
   "afb france": {
     "name": "AFB FRANCE",
-    "reason": "site officiel introuvable",
+    "website": "https://www.afbshop.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
     "v": 3,
-    "checkedAt": "2026-11-23T19:39:40.528Z",
-    "aiTried": true
+    "isRecruiter": false,
+    "sirens": [
+      "539926246"
+    ],
+    "generic": null,
+    "aiTried": false,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-04T12:42:07.204Z"
   },
   "rexel france": {
     "name": "REXEL FRANCE",
@@ -941,7 +951,7 @@
     "v": 3,
     "aiTried": false,
     "aliasesTried": true,
-    "checkedAt": "2026-12-04T12:35:00.631Z"
+    "checkedAt": "2026-12-04T12:42:35.244Z"
   },
   "scott sports sa": {
     "name": "SCOTT SPORTS SA",
@@ -966,7 +976,9 @@
     "name": "CAISSE D'EPARGNE ET DE PREVOYANCE DE RHO",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T20:10:18.282Z"
+    "aiTried": false,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-04T12:43:24.779Z"
   },
   "patagonia europe cooperatief u a succ": {
     "name": "PATAGONIA EUROPE COOPERATIEF U.A. - SUCC",
@@ -2342,8 +2354,9 @@
     "name": "ALPES ENTRETIEN DISTRIBUTION",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:30:06.611Z",
-    "aiTried": true
+    "aiTried": false,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-04T12:40:26.716Z"
   },
   "magasins galeries lafayette": {
     "name": "MAGASINS GALERIES LAFAYETTE",
@@ -2373,8 +2386,9 @@
     "name": "LSA FRANCHISE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:30:29.636Z",
-    "aiTried": true
+    "aiTried": false,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-04T12:40:41.898Z"
   },
   "gie seynod": {
     "name": "GIE SEYNOD",
@@ -2388,7 +2402,7 @@
     "generic": null,
     "aiTried": false,
     "aliasesTried": true,
-    "checkedAt": "2026-12-04T12:34:33.672Z"
+    "checkedAt": "2026-12-04T12:40:49.898Z"
   },
   "les 2 marmottes": {
     "name": "LES 2 MARMOTTES",
@@ -2512,7 +2526,7 @@
     "v": 3,
     "aiTried": false,
     "aliasesTried": true,
-    "checkedAt": "2026-12-04T12:34:53.798Z"
+    "checkedAt": "2026-12-04T12:42:34.651Z"
   },
   "s a l a c": {
     "name": "S.A.L.A.C.",
@@ -2626,14 +2640,30 @@
     "name": "SOCIETE D'IMPORTATION ET DE VENTE DE MAT",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:33:05.841Z"
+    "aiTried": false,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-04T12:42:49.337Z"
   },
   "sarl lambersens freres": {
     "name": "SARL LAMBERSENS FRERES",
-    "reason": "site officiel introuvable",
+    "website": "https://www.lambersens.com/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
     "v": 3,
-    "checkedAt": "2026-11-26T15:33:06.778Z",
-    "aiTried": true
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": {
+      "email": "contact@chalets-lambersens.com",
+      "source": "https://www.lambersens.com/contact"
+    },
+    "genericVerdict": "petite entreprise (10 à 19 salariés)",
+    "email": "contact@chalets-lambersens.com",
+    "source": "https://www.lambersens.com/contact",
+    "kind": "contact-pertinent",
+    "why": "petite entreprise (10 à 19 salariés)",
+    "verified": "nom",
+    "aiTried": false,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-04T12:42:41.614Z"
   },
   "syndicat esf argentiere": {
     "name": "SYNDICAT ESF ARGENTIERE",
@@ -2681,15 +2711,25 @@
   },
   "m2s": {
     "name": "M2S",
-    "reason": "site officiel introuvable",
+    "website": "https://www.mikit.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
     "v": 3,
-    "checkedAt": "2026-11-26T20:35:03.748Z"
+    "isRecruiter": false,
+    "sirens": [
+      "382116457"
+    ],
+    "generic": null,
+    "aiTried": false,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-04T12:43:29.820Z"
   },
   "synd loc moniteurs ecole ski fr clusaz": {
     "name": "SYND LOC MONITEURS ECOLE SKI FR CLUSAZ",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T20:35:08.578Z"
+    "aiTried": false,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-04T12:43:21.618Z"
   },
   "chrillaume": {
     "name": "CHRILLAUME",
@@ -5043,5 +5083,11 @@
     "reason": "site officiel introuvable",
     "v": 3,
     "checkedAt": "2026-12-04T06:08:17.452Z"
+  },
+  "opus recruitment solutions": {
+    "name": "Opus Recruitment Solutions",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-04T12:40:05.182Z"
   }
 }
