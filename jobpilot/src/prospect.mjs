@@ -4,6 +4,7 @@
 // de nouvelles entreprises, et une entreprise sans adresse est revérifiée au bout de 30 jours.
 import { readFile, writeFile } from 'node:fs/promises';
 import { findContact } from './lib/find-contact.mjs';
+import { suggestWebsites } from './lib/find-website.mjs';
 import { companyInfo, genericContactVerdict } from './lib/company-size.mjs';
 import { normalize, isEmail } from './lib/text.mjs';
 
@@ -41,6 +42,7 @@ const due = ordered.filter(([k]) => {
   const c = cache[k];
   if (!c) return true;
   if (c.v !== 3) return true; // résultat obtenu avec une ancienne règle : on revérifie
+  if (/site officiel introuvable/.test(c.reason || '') && !c.aiTried) return true; // nouvelle tentative avec la recherche de site par l'IA
   if (c.email) return false;
   return (Date.now() - new Date(c.checkedAt)) / 864e5 > RECHECK_DAYS;
 }).slice(0, PER_RUN);
@@ -49,6 +51,7 @@ let found = 0;
 // 4 entreprises en parallèle, chacune avec un budget de temps limité.
 for (let i = 0; i < due.length; i += 4) {
   await Promise.all(due.slice(i, i + 4).map(async ([k, t]) => {
+    if (/site officiel introuvable/.test(cache[k]?.reason || '') && !cache[k]?.aiTried) return; // traité plus bas, avec la recherche de site par l'IA
     const r = await findContact(t).catch(e => ({ reason: e.message }));
     // Pas d'adresse de recrutement mais une adresse générale : on juge si elle est pertinente
     // (taille et activité d'après l'annuaire public, cabinet de recrutement ou non).
@@ -65,6 +68,30 @@ for (let i = 0; i < due.length; i += 4) {
     if (r.email) found++;
     console.log(`${t.name.padEnd(34).slice(0, 34)} ${r.email ? `✉️  ${r.email} (${r.kind === 'contact-pertinent' ? r.why : 'recrutement'})` : `— ${r.genericVerdict || r.reason}`}`);
   }));
+}
+
+// Sites introuvables en devinant à partir du nom : l'IA propose le site, puis on revérifie comme d'habitude.
+const lost = due.filter(([k]) => /site officiel introuvable/.test(cache[k]?.reason || '') && !cache[k]?.aiTried).map(([k, t]) => ({ key: k, ...t }));
+if (lost.length) {
+  const sites = await suggestWebsites(lost, process.env).catch(() => ({}));
+  console.log(`Sites proposés par l'IA : ${Object.keys(sites).length} / ${lost.length}`);
+  for (let i = 0; i < lost.length; i += 4) {
+    await Promise.all(lost.slice(i, i + 4).map(async t => {
+      cache[t.key].aiTried = true;
+      if (!sites[t.key]) return;
+      const r = await findContact({ ...t, website: sites[t.key] }).catch(e => ({ reason: e.message }));
+      if (!r.email && r.generic?.email) {
+        let info = await companyInfo({ name: t.name, siret: t.siret, postcode: t.postcode });
+        const confirmed = info && ((t.siret && String(t.siret).startsWith(info.siren)) || (r.sirens || []).includes(info.siren));
+        const verdict = genericContactVerdict({ info: confirmed ? info : null, isRecruiter: r.isRecruiter, lbbHeadcount: t.headcount });
+        r.genericVerdict = verdict.why;
+        if (verdict.ok) Object.assign(r, { email: r.generic.email, source: r.generic.source, kind: 'contact-pertinent', why: verdict.why, verified: r.verified || 'nom' });
+      }
+      cache[t.key] = { name: t.name, ...r, v: 3, aiTried: true, checkedAt: new Date().toISOString() };
+      if (r.email) found++;
+      console.log(`${t.name.padEnd(34).slice(0, 34)} (site via IA) ${r.email ? `✉️  ${r.email}` : `— ${r.genericVerdict || r.reason}`}`);
+    }));
+  }
 }
 
 // Seule une adresse de recrutement est utilisée (jamais contact@ / service client).

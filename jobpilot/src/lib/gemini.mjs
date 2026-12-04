@@ -18,7 +18,7 @@ async function availableModels(key) {
   return cached;
 }
 
-export async function gemini(prompt, env, { json = false, temperature = 0.3, fast = false } = {}) {
+export async function gemini(prompt, env, { json = false, temperature = 0.3, fast = false, search = false } = {}) {
   const key = env.GEMINI_API_KEY;
   if (!key) return null;
   const models = [...new Set([env.GEMINI_MODEL, ...(await availableModels(key)), 'gemini-flash-latest', 'gemini-flash-lite-latest'].filter(Boolean))].slice(0, fast ? 3 : 5);
@@ -30,7 +30,8 @@ export async function gemini(prompt, env, { json = false, temperature = 0.3, fas
       const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${key}`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { temperature, ...(json ? { responseMimeType: 'application/json' } : {}) } }),
+        // search : l'IA peut consulter la recherche Google (réponse en texte, le JSON imposé n'est pas compatible).
+        body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], ...(search ? { tools: [{ google_search: {} }] } : {}), generationConfig: { temperature, ...(json && !search ? { responseMimeType: 'application/json' } : {}) } }),
         signal: AbortSignal.timeout(fast ? 25000 : 90000),
       }).catch(e => ({ ok: false, status: 0, text: async () => e.message }));
       if (res.ok) {

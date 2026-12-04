@@ -32,6 +32,8 @@ export function templateLetter(profile, job, cv) {
     skills.length && !job.spontaneous ? `Vous recherchez notamment des compétences en ${skills.join(', ')} ; voici ce que j'ai concrètement réalisé :` : 'Voici quelques réalisations concrètes :',
     ...proofs.map(p => `• ${p.text.replace(/\.$/, '')} (${p.company}).`),
     '',
+    ...(profile.pitch || []).filter(x => x.always).map(x => x.text),
+    ...((profile.pitch || []).some(x => x.always) ? [''] : []),
     job.viaAgency
       ? (motivation ? `Ce qui me motive avant tout : ${motivation}. C'est ce que je recherche dans ce poste, et je serais ravi d'en savoir plus sur l'entreprise que vous accompagnez.` : `Je serais ravi d'en savoir plus sur l'entreprise que vous accompagnez.`)
       : job.viaPlatform
@@ -71,7 +73,7 @@ export async function aiLetter(profile, job, cv, lang, env) {
   const facts = {
     identite: profile.identity, titre: cv.title, resume: cv.summary,
     experiences: cv.experiences, competences: cv.skills.map(s => s.name), formation: cv.education,
-    langues: profile.languages, motivations: (profile.motivations || []).map(m => m.text),
+    langues: profile.languages, motivations: (profile.motivations || []).map(m => m.text), atout_a_mentionner: (profile.pitch || []).map(x => x.text),
   };
   const prompt = `Tu rédiges une lettre de motivation en ${langName}, 180 à 250 mots, ton sincère et direct, sans formules creuses.
 RÈGLE ABSOLUE : n'utilise QUE les faits du JSON ci-dessous. N'invente aucun chiffre, aucune entreprise, aucune compétence, aucune expérience, aucun diplôme.

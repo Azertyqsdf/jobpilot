@@ -43,14 +43,25 @@ export function tailorCv(profile, job, opts = {}) {
     bullets: scored.filter(s => s.ei === ei && keep.has(`${ei}:${s.bi}`)).sort((a, b) => b.r - a.r || a.bi - b.bi)
       .map(s => ({ text: s.text, relevant: s.r > 0, score: s.r })),
   }))
-    // Les expériences sans date (projets, activités annexes) ne figurent que si elles servent l'offre.
-    .filter(e => e.start || Math.max(0, ...e.bullets.map(b => b.score)) >= 3);
+    // Les expériences sans date (projets, activités annexes) ne figurent que si elles servent l'offre,
+    // sauf celles marquées « toujours visibles » dans le profil (ex. projets de développement web).
+    .map((e, ei) => {
+      const src = profile.experiences[ei];
+      if (!src.alwaysShow || e.bullets.length >= 2) return e;
+      const have = new Set(e.bullets.map(b => b.text));
+      const extra = src.bullets.filter(b => !have.has(b.text)).slice(0, 2 - e.bullets.length).map(b => ({ text: b.text, relevant: false, score: 0 }));
+      return { ...e, bullets: [...e.bullets, ...extra] };
+    })
+    .filter((e, i) => e.start || profile.experiences.find(x => x.company === e.company && x.role === e.role)?.alwaysShow || Math.max(0, ...e.bullets.map(b => b.score)) >= 3);
 
   // Compétences : celles demandées par l'offre en premier (et mises en valeur), puis par niveau.
   const asked = new Set(matchedSkills(profile, normJob).map(s => s.name));
-  const skills = [...profile.skills]
+  // Compétences demandées par l'offre d'abord, puis celles marquées « toujours visibles » (ex. développement web).
+  const always = profile.skills.filter(s => s.alwaysShow && !asked.has(s.name));
+  const main = [...profile.skills].filter(s => !always.includes(s))
     .sort((a, b) => asked.has(b.name) - asked.has(a.name) || b.level - a.level)
-    .slice(0, 14)
+    .slice(0, Math.max(8, 16 - always.length));
+  const skills = [...main, ...always]
     .map(s => ({ name: s.name, level: s.level, matched: asked.has(s.name) }));
 
   // Transparence : compétences de l'offre que tu n'as PAS déclarées (jamais ajoutées au CV).

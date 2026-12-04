@@ -650,7 +650,8 @@
             "marketing digital"
           ]
         }
-      ]
+      ],
+      "alwaysShow": true
     }
   ],
   "education": [
@@ -840,7 +841,8 @@
     {
       "name": "PHP",
       "level": 4,
-      "aliases": []
+      "aliases": [],
+      "alwaysShow": true
     },
     {
       "name": "MySQL / MariaDB",
@@ -849,14 +851,16 @@
         "mysql",
         "mariadb",
         "sql"
-      ]
+      ],
+      "alwaysShow": true
     },
     {
       "name": "JavaScript",
       "level": 4,
       "aliases": [
         "js"
-      ]
+      ],
+      "alwaysShow": true
     },
     {
       "name": "HTML / CSS",
@@ -864,12 +868,14 @@
       "aliases": [
         "html",
         "css"
-      ]
+      ],
+      "alwaysShow": true
     },
     {
       "name": "Python",
       "level": 3,
-      "aliases": []
+      "aliases": [],
+      "alwaysShow": true
     },
     {
       "name": "API REST / GraphQL",
@@ -879,7 +885,8 @@
         "rest api",
         "graphql",
         "api"
-      ]
+      ],
+      "alwaysShow": true
     },
     {
       "name": "CRM",
@@ -938,6 +945,12 @@
         "product",
         "polyvalent"
       ]
+    }
+  ],
+  "pitch": [
+    {
+      "text": "Au-delà du commercial, je conçois et développe moi-même des outils web (PHP, JavaScript, Python, API REST / GraphQL) : plateformes, CRM sur mesure et automatisations e-commerce.",
+      "always": true
     }
   ]
 }
