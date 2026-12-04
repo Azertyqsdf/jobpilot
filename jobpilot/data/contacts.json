@@ -941,7 +941,7 @@
     "v": 3,
     "aiTried": false,
     "aliasesTried": true,
-    "checkedAt": "2026-12-04T12:26:26.719Z"
+    "checkedAt": "2026-12-04T12:35:00.631Z"
   },
   "scott sports sa": {
     "name": "SCOTT SPORTS SA",
@@ -2349,9 +2349,9 @@
     "name": "MAGASINS GALERIES LAFAYETTE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "aiTried": true,
+    "aiTried": false,
     "aliasesTried": true,
-    "checkedAt": "2026-12-04T12:25:20.373Z"
+    "checkedAt": "2026-12-04T12:34:18.237Z"
   },
   "entremont synergies": {
     "name": "ENTREMONT SYNERGIES",
@@ -2378,10 +2378,17 @@
   },
   "gie seynod": {
     "name": "GIE SEYNOD",
-    "reason": "site officiel introuvable",
+    "website": "https://www.grandfrais.com/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
     "v": 3,
-    "checkedAt": "2026-11-26T15:30:32.505Z",
-    "aiTried": true
+    "isRecruiter": false,
+    "sirens": [
+      "387806722"
+    ],
+    "generic": null,
+    "aiTried": false,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-04T12:34:33.672Z"
   },
   "les 2 marmottes": {
     "name": "LES 2 MARMOTTES",
@@ -2505,7 +2512,7 @@
     "v": 3,
     "aiTried": false,
     "aliasesTried": true,
-    "checkedAt": "2026-12-04T12:26:00.212Z"
+    "checkedAt": "2026-12-04T12:34:53.798Z"
   },
   "s a l a c": {
     "name": "S.A.L.A.C.",
