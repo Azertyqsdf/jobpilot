@@ -436,7 +436,7 @@
     "v": 3,
     "aiTried": false,
     "aliasesTried": true,
-    "checkedAt": "2026-12-04T12:41:45.652Z"
+    "checkedAt": "2026-12-04T20:04:24.770Z"
   },
   "babolat vs": {
     "name": "BABOLAT VS",
@@ -611,7 +611,7 @@
     "v": 3,
     "aiTried": false,
     "aliasesTried": true,
-    "checkedAt": "2026-12-04T12:43:07.705Z"
+    "checkedAt": "2026-12-04T20:05:24.490Z"
   },
   "bmra": {
     "name": "BMRA",
@@ -768,11 +768,15 @@
   },
   "pilot corporation of europe": {
     "name": "PILOT CORPORATION OF EUROPE",
-    "reason": "site officiel introuvable",
+    "website": "https://www.pilotpen.eu/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
     "v": 3,
-    "aiTried": false,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": null,
+    "aiTried": true,
     "aliasesTried": true,
-    "checkedAt": "2026-12-04T12:41:16.674Z"
+    "checkedAt": "2026-12-04T20:03:33.628Z"
   },
   "roch": {
     "name": "ROCH",
@@ -947,11 +951,15 @@
   },
   "mont blanc roasting company": {
     "name": "MONT BLANC ROASTING COMPANY",
-    "reason": "site officiel introuvable",
+    "website": "https://www.mbrc.com/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
     "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": null,
     "aiTried": false,
     "aliasesTried": true,
-    "checkedAt": "2026-12-04T12:42:35.244Z"
+    "checkedAt": "2026-12-04T20:05:03.331Z"
   },
   "scott sports sa": {
     "name": "SCOTT SPORTS SA",
@@ -978,7 +986,7 @@
     "v": 3,
     "aiTried": false,
     "aliasesTried": true,
-    "checkedAt": "2026-12-04T12:43:24.779Z"
+    "checkedAt": "2026-12-04T20:05:35.162Z"
   },
   "patagonia europe cooperatief u a succ": {
     "name": "PATAGONIA EUROPE COOPERATIEF U.A. - SUCC",
@@ -2354,17 +2362,17 @@
     "name": "ALPES ENTRETIEN DISTRIBUTION",
     "reason": "site officiel introuvable",
     "v": 3,
-    "aiTried": false,
+    "aiTried": true,
     "aliasesTried": true,
-    "checkedAt": "2026-12-04T12:40:26.716Z"
+    "checkedAt": "2026-12-04T20:03:01.268Z"
   },
   "magasins galeries lafayette": {
     "name": "MAGASINS GALERIES LAFAYETTE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "aiTried": false,
+    "aiTried": true,
     "aliasesTried": true,
-    "checkedAt": "2026-12-04T12:34:18.237Z"
+    "checkedAt": "2026-12-04T20:03:19.179Z"
   },
   "entremont synergies": {
     "name": "ENTREMONT SYNERGIES",
@@ -2386,9 +2394,9 @@
     "name": "LSA FRANCHISE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "aiTried": false,
+    "aiTried": true,
     "aliasesTried": true,
-    "checkedAt": "2026-12-04T12:40:41.898Z"
+    "checkedAt": "2026-12-04T20:03:29.616Z"
   },
   "gie seynod": {
     "name": "GIE SEYNOD",
@@ -2406,10 +2414,17 @@
   },
   "les 2 marmottes": {
     "name": "LES 2 MARMOTTES",
-    "reason": "site officiel introuvable",
+    "website": "https://www.les2marmottes.com/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
     "v": 3,
-    "checkedAt": "2026-11-26T15:30:34.612Z",
-    "aiTried": true
+    "isRecruiter": false,
+    "sirens": [
+      "899938161"
+    ],
+    "generic": null,
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-04T20:03:22.040Z"
   },
   "steb": {
     "name": "STEB",
@@ -2438,8 +2453,9 @@
     "name": "LABORATOIRES PROVENDI",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:30:58.448Z",
-    "aiTried": true
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-04T20:03:57.399Z"
   },
   "maped": {
     "name": "MAPED",
@@ -2460,8 +2476,9 @@
     "name": "SOCIETE COOPERATIVE JURA MONT-BLANC",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:31:09.069Z",
-    "aiTried": true
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-04T20:03:38.373Z"
   },
   "smile energy": {
     "name": "SMILE ENERGY",
@@ -2526,7 +2543,7 @@
     "v": 3,
     "aiTried": false,
     "aliasesTried": true,
-    "checkedAt": "2026-12-04T12:42:34.651Z"
+    "checkedAt": "2026-12-04T20:04:43.215Z"
   },
   "s a l a c": {
     "name": "S.A.L.A.C.",
@@ -2642,7 +2659,7 @@
     "v": 3,
     "aiTried": false,
     "aliasesTried": true,
-    "checkedAt": "2026-12-04T12:42:49.337Z"
+    "checkedAt": "2026-12-04T20:05:05.943Z"
   },
   "sarl lambersens freres": {
     "name": "SARL LAMBERSENS FRERES",
@@ -2729,13 +2746,21 @@
     "v": 3,
     "aiTried": false,
     "aliasesTried": true,
-    "checkedAt": "2026-12-04T12:43:21.618Z"
+    "checkedAt": "2026-12-04T20:05:32.206Z"
   },
   "chrillaume": {
     "name": "CHRILLAUME",
-    "reason": "site officiel introuvable",
+    "website": "https://www.joueclub.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
     "v": 3,
-    "checkedAt": "2026-11-26T20:35:09.913Z"
+    "isRecruiter": false,
+    "sirens": [
+      "457207249"
+    ],
+    "generic": null,
+    "aiTried": false,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-04T20:05:37.767Z"
   },
   "bnp paribas": {
     "name": "BNP PARIBAS",
@@ -5088,6 +5113,8 @@
     "name": "Opus Recruitment Solutions",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-12-04T12:40:05.182Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-04T20:02:48.004Z"
   }
 }
