@@ -12,7 +12,12 @@
     "responsable d'agence",
     "consultant en recrutement",
     "responsable e-commerce",
-    "export manager"
+    "export manager",
+    "chef de projet web",
+    "chef de projet digital",
+    "product owner",
+    "développeur PHP",
+    "développeur full stack"
   ],
   "mustHave": [
     "commercial",
@@ -37,7 +42,18 @@
     "e-commerce",
     "ecommerce",
     "comptes clés",
-    "développement"
+    "développement",
+    "projet web",
+    "chef de projet",
+    "product owner",
+    "product manager",
+    "digital",
+    "développeu",
+    "developer",
+    "web",
+    "php",
+    "javascript",
+    "crm"
   ],
   "exclude": [
     "stage",
@@ -276,7 +292,7 @@
     "onlyWithEmail": true,
     "spontaneous": true
   },
-  "_familles": "Familles de postes ciblées : direction et développement commercial, business management / ingénieur d'affaires (dont IT/ESN), grands comptes, direction des opérations, direction d'agence, recrutement, e-commerce, export.",
+  "_familles": "Familles de postes ciblées : direction et développement commercial, business management / ingénieur d'affaires (dont IT/ESN), grands comptes, direction des opérations, direction d'agence, recrutement, e-commerce, export. Ajout : développement de projets web (chef de projet web/digital, product owner, développeur PHP / full-stack).",
   "blocked": [
     "Alan",
     "CEGEDIM SANTE",
