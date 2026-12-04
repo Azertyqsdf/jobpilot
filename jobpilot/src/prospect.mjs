@@ -42,7 +42,7 @@ const due = ordered.filter(([k]) => {
   const c = cache[k];
   if (!c) return true;
   if (c.v !== 3) return true; // résultat obtenu avec une ancienne règle : on revérifie
-  if (/site officiel introuvable/.test(c.reason || '') && !c.aiTried) return true; // nouvelle tentative avec la recherche de site par l'IA
+  if (/site officiel introuvable/.test(c.reason || '') && (!c.aiTried || !c.aliasesTried)) return true; // nouvelle tentative (IA, noms commerciaux)
   if (c.email) return false;
   return (Date.now() - new Date(c.checkedAt)) / 864e5 > RECHECK_DAYS;
 }).slice(0, PER_RUN);
@@ -51,7 +51,7 @@ let found = 0;
 // 4 entreprises en parallèle, chacune avec un budget de temps limité.
 for (let i = 0; i < due.length; i += 4) {
   await Promise.all(due.slice(i, i + 4).map(async ([k, t]) => {
-    if (/site officiel introuvable/.test(cache[k]?.reason || '') && !cache[k]?.aiTried) return; // traité plus bas, avec la recherche de site par l'IA
+    if (/site officiel introuvable/.test(cache[k]?.reason || '') && (!cache[k]?.aiTried || !cache[k]?.aliasesTried)) return; // traité plus bas (IA, noms commerciaux)
     const r = await findContact(t).catch(e => ({ reason: e.message }));
     // Pas d'adresse de recrutement mais une adresse générale : on juge si elle est pertinente
     // (taille et activité d'après l'annuaire public, cabinet de recrutement ou non).
@@ -71,15 +71,18 @@ for (let i = 0; i < due.length; i += 4) {
 }
 
 // Sites introuvables en devinant à partir du nom : l'IA propose le site, puis on revérifie comme d'habitude.
-const lost = due.filter(([k]) => /site officiel introuvable/.test(cache[k]?.reason || '') && !cache[k]?.aiTried).map(([k, t]) => ({ key: k, ...t }));
+const lost = due.filter(([k]) => /site officiel introuvable/.test(cache[k]?.reason || '') && (!cache[k]?.aiTried || !cache[k]?.aliasesTried)).map(([k, t]) => ({ key: k, ...t }));
 if (lost.length) {
-  const sites = await suggestWebsites(lost, process.env).catch(() => ({}));
+  const sites = await suggestWebsites(lost, process.env).catch(() => ({ asked: new Set() }));
+  const asked = sites.asked || new Set(); delete sites.asked;
   console.log(`Sites proposés par l'IA : ${Object.keys(sites).length} / ${lost.length}`);
   for (let i = 0; i < lost.length; i += 4) {
     await Promise.all(lost.slice(i, i + 4).map(async t => {
-      cache[t.key].aiTried = true;
-      if (!sites[t.key]) return;
-      const r = await findContact({ ...t, website: sites[t.key] }).catch(e => ({ reason: e.message }));
+      // Noms commerciaux et enseignes de l'annuaire officiel (identité sûre grâce au SIRET de La Bonne Boîte).
+      const reg = t.siret ? await companyInfo({ name: t.name, siret: t.siret }) : null;
+      const aliases = reg?.aliases?.filter(a => a.toLowerCase() !== t.name.toLowerCase()) || [];
+      if (!sites[t.key] && !aliases.length) { if (asked.has(t.key)) cache[t.key].aiTried = true; return; }
+      const r = await findContact({ ...t, aliases, website: sites[t.key] }).catch(e => ({ reason: e.message }));
       if (!r.email && r.generic?.email) {
         let info = await companyInfo({ name: t.name, siret: t.siret, postcode: t.postcode });
         const confirmed = info && ((t.siret && String(t.siret).startsWith(info.siren)) || (r.sirens || []).includes(info.siren));
@@ -87,9 +90,9 @@ if (lost.length) {
         r.genericVerdict = verdict.why;
         if (verdict.ok) Object.assign(r, { email: r.generic.email, source: r.generic.source, kind: 'contact-pertinent', why: verdict.why, verified: r.verified || 'nom' });
       }
-      cache[t.key] = { name: t.name, ...r, v: 3, aiTried: true, checkedAt: new Date().toISOString() };
+      cache[t.key] = { name: t.name, ...r, v: 3, aiTried: asked.has(t.key) || !!sites[t.key], aliasesTried: true, checkedAt: new Date().toISOString() };
       if (r.email) found++;
-      console.log(`${t.name.padEnd(34).slice(0, 34)} (site via IA) ${r.email ? `✉️  ${r.email}` : `— ${r.genericVerdict || r.reason}`}`);
+      console.log(`${t.name.padEnd(34).slice(0, 34)} (${sites[t.key] ? 'site via IA' : `nom commercial : ${aliases[0]}`}) ${r.email ? `✉️  ${r.email}` : `— ${r.genericVerdict || r.reason}`}`);
     }));
   }
 }

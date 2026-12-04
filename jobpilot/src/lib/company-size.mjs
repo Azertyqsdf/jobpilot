@@ -23,8 +23,11 @@ export async function companyInfo({ name, siret, postcode }) {
       });
     if (!hit) return null;
     const code = hit.tranche_effectif_salarie;
+    // Autres noms sous lesquels l'entreprise est connue (sigle, enseignes) : servent à retrouver son site.
+    const aliases = [...new Set([hit.nom_raison_sociale, hit.sigle, ...(hit.siege?.liste_enseignes || []), ...(hit.matching_etablissements || []).flatMap(e => e.liste_enseignes || [])]
+      .filter(Boolean).map(x => String(x).trim()))].slice(0, 4);
     return {
-      siren: hit.siren, name: hit.nom_complet, naf: hit.activite_principale || '',
+      siren: hit.siren, name: hit.nom_complet, naf: hit.activite_principale || '', aliases,
       employeesMin: code && code in TRANCHE_MIN ? TRANCHE_MIN[code] : null, // null = non renseigné (fréquent pour les petites structures)
     };
   } catch { return null; }

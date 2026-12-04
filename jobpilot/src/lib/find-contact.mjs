@@ -87,13 +87,22 @@ export async function findContact(c, budgetMs = 25000) {
   // 1) Site officiel : celui fourni par la source, sinon on teste les noms de domaine évidents.
   const candidates = [];
   if (c.website) candidates.push(c.website.startsWith('http') ? c.website : `https://${c.website}`);
-  for (const s of slugs(c.name)) for (const tld of ['fr', 'com', 'ch', 'eu']) candidates.push(`https://www.${s}.${tld}/`, `https://${s}.${tld}/`);
+  for (const n of [c.name, ...(c.aliases || [])]) for (const s of slugs(n)) for (const tld of ['fr', 'com', 'ch', 'eu', 'net']) candidates.push(`https://www.${s}.${tld}/`, `https://${s}.${tld}/`);
   let site = null, proof = 0;
-  for (const url of [...new Set(candidates)].slice(0, 40)) {
+  for (const url of [...new Set(candidates)].slice(0, 60)) {
     if (Date.now() > deadline) break;
     const page = await get(url, 6000);
     if (!page) continue;
-    const b = belongs(page.html, c.name, siren);
+    let b = Math.max(...[c.name, ...(c.aliases || [])].map(n => belongs(page.html, n, siren)));
+    if (!b) {
+      // Nom court (sans « France », « Groupe », forme juridique…) accepté seulement s'il est aussi le nom de domaine
+      // du site et figure dans la page : double correspondance, pour éviter les homonymes.
+      const host = new URL(page.url).hostname.replace(/^www\./, '').split('.')[0].replace(/-/g, '');
+      for (const n of [c.name, ...(c.aliases || [])]) {
+        const core = normalize(n).replace(/[^a-z0-9 ]/g, ' ').replace(FORMS, ' ').replace(/\s+(france|fr)\s*$/, ' ').replace(/\s+/g, ' ').trim();
+        if (core.length >= 5 && core.replace(/ /g, '') === host && belongs(page.html, core, null)) { b = 1; break; }
+      }
+    }
     if (b) { site = page; proof = b; break; }
   }
   if (!site) return { reason: 'site officiel introuvable' };

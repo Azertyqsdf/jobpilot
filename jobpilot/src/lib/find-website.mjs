@@ -4,8 +4,8 @@
 import { gemini } from './gemini.mjs';
 
 export async function suggestWebsites(companies, env) {
-  if (!env.GEMINI_API_KEY || !companies.length) return {};
-  const out = {};
+  const out = {}; out.asked = new Set();
+  if (!env.GEMINI_API_KEY || !companies.length) return out;
   for (let i = 0; i < companies.length; i += 15) {
     if (i) await new Promise(r => setTimeout(r, 6000));
     const batch = companies.slice(i, i + 15);
@@ -19,6 +19,7 @@ ${batch.map((c, k) => `${k + 1}. ${c.name}${c.city ? ` — ${c.city}` : ''}${c.p
     catch { try { text = await gemini(prompt, env, { json: true, temperature: 0 }); } catch (e) { console.log(`Recherche des sites : ${e.message}`); break; } }
     const json = (text || '').match(/\[[\s\S]*\]/)?.[0];
     if (!json) continue;
+    batch.forEach(c => out.asked.add(c.key)); // ce lot a obtenu une réponse : inutile de le redemander
     try {
       for (const r of JSON.parse(json)) {
         const c = batch[(r.n || 0) - 1];
