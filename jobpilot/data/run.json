@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-04T12:04:52.190Z",
+  "startedAt": "2026-12-04T12:17:41.045Z",
   "sources": {
     "arbeitnow": "900 offres",
     "remotive": "96 offres",
@@ -8,19 +8,19 @@
     "manuel": "1 offre(s)",
     "laBonneBoite": "314 entreprises"
   },
-  "summaries": "résumés automatiques (IA indisponible : Gemini indisponible (gemini-omni-1.1-flash: 429, gemini-flash-latest: 503, gemini-3.8-flash: 0))",
-  "finishedAt": "2026-12-04T12:07:25.530Z",
+  "summaries": "résumés automatiques (IA indisponible : Gemini indisponible (gemini-omni-1.2-flash: 429, gemini-omni-1.1-flash: 429, gemini-flash-latest: 503))",
+  "finishedAt": "2026-12-04T12:21:08.525Z",
   "fetched": 1757,
-  "unique": 1489,
-  "kept": 134,
+  "unique": 1472,
+  "kept": 135,
   "zones": {
     "autres": {
-      "trouvees": 870,
+      "trouvees": 854,
       "retenues": 0,
       "exclues": {
-        "mot exclu dans le titre": 113,
-        "lieu hors zone": 571,
-        "aucun mot obligatoire": 186
+        "mot exclu dans le titre": 112,
+        "lieu hors zone": 559,
+        "aucun mot obligatoire": 183
       }
     },
     "Genève": {
@@ -34,27 +34,27 @@
     },
     "Lyon": {
       "trouvees": 347,
-      "retenues": 94,
+      "retenues": 95,
       "exclues": {
         "lieu hors zone": 64,
-        "note < 75": 123,
+        "note < 75": 122,
         "aucun mot obligatoire": 21,
         "mot exclu dans le titre": 38,
         "offre trop ancienne": 7
       }
     },
     "Haute-Savoie": {
-      "trouvees": 245,
+      "trouvees": 244,
       "retenues": 19,
       "exclues": {
         "mot exclu dans le titre": 40,
-        "note < 75": 146,
+        "note < 75": 145,
         "lieu hors zone": 4,
         "aucun mot obligatoire": 26,
         "offre trop ancienne": 10
       }
     }
   },
-  "prospection": "40 entreprises examinées, 0 nouvelles adresses ; 45 offres et 44 entreprises joignables par e-mail",
+  "prospection": "40 entreprises examinées, 0 nouvelles adresses ; 46 offres et 44 entreprises joignables par e-mail",
   "reponses": "7 réponse(s) suivie(s)"
 }

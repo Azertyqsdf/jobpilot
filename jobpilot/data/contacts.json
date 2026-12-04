@@ -939,8 +939,9 @@
     "name": "MONT BLANC ROASTING COMPANY",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T20:10:07.097Z",
-    "aiTried": true
+    "aiTried": false,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-04T12:26:26.719Z"
   },
   "scott sports sa": {
     "name": "SCOTT SPORTS SA",
@@ -1192,7 +1193,8 @@
     "reason": "site officiel introuvable",
     "v": 3,
     "aiTried": true,
-    "checkedAt": "2026-12-04T12:11:06.318Z"
+    "aliasesTried": true,
+    "checkedAt": "2026-12-04T12:24:54.467Z"
   },
   "world economic forum": {
     "name": "World Economic Forum",
@@ -2320,10 +2322,21 @@
   },
   "la diffusion commerciale": {
     "name": "LA DIFFUSION COMMERCIALE",
-    "reason": "site officiel introuvable",
+    "website": "https://www.difco.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
     "v": 3,
-    "checkedAt": "2026-11-26T15:30:06.114Z",
-    "aiTried": true
+    "isRecruiter": false,
+    "sirens": [
+      "327020178"
+    ],
+    "generic": {
+      "email": "info@difco.fr",
+      "source": "https://www.difco.fr/mentions-legales/"
+    },
+    "genericVerdict": "taille inconnue et activité hors recrutement : on préfère ne pas écrire à l'adresse générale",
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-04T12:25:06.175Z"
   },
   "alpes entretien distribution": {
     "name": "ALPES ENTRETIEN DISTRIBUTION",
@@ -2337,21 +2350,24 @@
     "reason": "site officiel introuvable",
     "v": 3,
     "aiTried": true,
-    "checkedAt": "2026-12-04T12:11:23.184Z"
+    "aliasesTried": true,
+    "checkedAt": "2026-12-04T12:25:20.373Z"
   },
   "entremont synergies": {
     "name": "ENTREMONT SYNERGIES",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:30:25.757Z",
-    "aiTried": true
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-04T12:25:02.951Z"
   },
   "office de tourisme vallee de l aulps": {
     "name": "OFFICE DE TOURISME VALLEE DE L AULPS",
     "reason": "site officiel introuvable",
     "v": 3,
     "aiTried": true,
-    "checkedAt": "2026-12-04T12:11:32.142Z"
+    "aliasesTried": true,
+    "checkedAt": "2026-12-04T12:25:32.309Z"
   },
   "lsa franchise": {
     "name": "LSA FRANCHISE",
@@ -2487,15 +2503,21 @@
     "name": "CHAMBRE INTERDEP AGRICULT SAVOIE MT BL",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:32:13.578Z",
-    "aiTried": true
+    "aiTried": false,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-04T12:26:00.212Z"
   },
   "s a l a c": {
     "name": "S.A.L.A.C.",
-    "reason": "site officiel introuvable",
+    "website": "https://www.salac.eu/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
     "v": 3,
-    "checkedAt": "2026-11-26T15:32:19.628Z",
-    "aiTried": true
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": null,
+    "aiTried": false,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-04T12:25:57.597Z"
   },
   "staubli technology and services": {
     "name": "STAUBLI TECHNOLOGY AND SERVICES",
@@ -4719,7 +4741,8 @@
     "reason": "site officiel introuvable",
     "v": 3,
     "aiTried": true,
-    "checkedAt": "2026-12-04T12:10:40.304Z"
+    "aliasesTried": true,
+    "checkedAt": "2026-12-04T12:24:23.675Z"
   },
   "dicma": {
     "name": "DICMA",
