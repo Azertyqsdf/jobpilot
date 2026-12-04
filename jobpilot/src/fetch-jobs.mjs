@@ -51,11 +51,13 @@ const kept = [];
 const zoneOf = j => /(haute-savoie|annecy|annemasse|thonon|evian|cluses|sallanches|bonneville|roche-sur-foron|saint-julien|marignier|marnaz|scionzier|rumilly|passy|chamonix|\(74\)|^74)/i.test(j.location) ? 'Haute-Savoie'
   : /(gen[eè]ve|geneva|genf|carouge|lancy|vernier|meyrin)/i.test(j.location) ? 'Genève' : /lyon|villeurbanne|rh[oô]ne/i.test(j.location) ? 'Lyon' : 'autres';
 const zones = {};
+const rejected = []; // offres de ta zone écartées, avec la raison (pour comprendre et ajuster les réglages)
 const tally = (z, k) => { zones[z] ||= { trouvees: 0, retenues: 0, exclues: {} }; if (k === 'trouvees' || k === 'retenues') zones[z][k]++; else zones[z].exclues[k] = (zones[z].exclues[k] || 0) + 1; };
 for (const job of unique) {
   const s = scoreJob(job, profile, prefs);
   const z = zoneOf(job); tally(z, 'trouvees');
   if (s.excluded) tally(z, s.excluded.replace(/ \(.*$/, ''));
+  if ((s.excluded || s.score < prefs.minScore) && z !== 'autres') rejected.push({ title: job.title, company: job.company, location: job.location, score: s.score, why: s.excluded || `note ${s.score} < ${prefs.minScore}` });
   else if (s.score < prefs.minScore) tally(z, `note < ${prefs.minScore}`);
   else tally(z, 'retenues');
   if (!job.manual && (s.excluded || s.score < prefs.minScore)) continue;
@@ -123,4 +125,5 @@ run.zones = zones;
 await mkdir(new URL('data/', root), { recursive: true });
 await writeFile(new URL('data/jobs.json', root), JSON.stringify({ updatedAt: run.finishedAt, jobs }, null, 1));
 await writeFile(new URL('data/run.json', root), JSON.stringify(run, null, 2));
+await writeFile(new URL('data/rejected.json', root), JSON.stringify(rejected.slice(0, 400), null, 1));
 console.log(`\n${raw.length} offres récupérées, ${unique.length} uniques, ${jobs.length} retenues (note ≥ ${prefs.minScore}).`);
