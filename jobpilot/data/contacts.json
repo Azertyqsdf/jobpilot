@@ -434,7 +434,8 @@
     "name": "HAPPY CURL",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T19:39:08.668Z"
+    "checkedAt": "2026-11-23T19:39:08.668Z",
+    "aiTried": true
   },
   "babolat vs": {
     "name": "BABOLAT VS",
@@ -607,7 +608,8 @@
     "name": "COMPTOIR ELECTRIQUE FRANCAIS",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T20:10:24.402Z"
+    "checkedAt": "2026-11-23T20:10:24.402Z",
+    "aiTried": true
   },
   "bmra": {
     "name": "BMRA",
@@ -746,13 +748,15 @@
     "name": "CRISTAL HYGIENE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T19:37:43.031Z"
+    "checkedAt": "2026-11-23T19:37:43.031Z",
+    "aiTried": true
   },
   "smg": {
     "name": "SMG",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T19:37:54.777Z"
+    "checkedAt": "2026-11-23T19:37:54.777Z",
+    "aiTried": true
   },
   "imprimerie du messager sa": {
     "name": "IMPRIMERIE DU MESSAGER SA",
@@ -764,7 +768,8 @@
     "name": "PILOT CORPORATION OF EUROPE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T19:38:40.139Z"
+    "checkedAt": "2026-11-23T19:38:40.139Z",
+    "aiTried": true
   },
   "roch": {
     "name": "ROCH",
@@ -827,7 +832,8 @@
     "name": "AFB FRANCE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T19:39:40.528Z"
+    "checkedAt": "2026-11-23T19:39:40.528Z",
+    "aiTried": true
   },
   "rexel france": {
     "name": "REXEL FRANCE",
@@ -853,7 +859,8 @@
     "name": "EURL JURA MONT BLANC",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T19:40:04.705Z"
+    "checkedAt": "2026-11-23T19:40:04.705Z",
+    "aiTried": true
   },
   "ansys france": {
     "name": "ANSYS FRANCE",
@@ -865,7 +872,8 @@
     "name": "BU INVEST",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T20:09:44.580Z"
+    "checkedAt": "2026-11-23T20:09:44.580Z",
+    "aiTried": true
   },
   "onika": {
     "name": "ONIKA",
@@ -931,13 +939,15 @@
     "name": "MONT BLANC ROASTING COMPANY",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T20:10:07.097Z"
+    "checkedAt": "2026-11-23T20:10:07.097Z",
+    "aiTried": true
   },
   "scott sports sa": {
     "name": "SCOTT SPORTS SA",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T20:10:10.293Z"
+    "checkedAt": "2026-11-23T20:10:10.293Z",
+    "aiTried": true
   },
   "normal france": {
     "name": "NORMAL FRANCE",
@@ -973,7 +983,8 @@
     "name": "PICARD SURGELES",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T20:10:54.757Z"
+    "checkedAt": "2026-11-23T20:10:54.757Z",
+    "aiTried": true
   },
   "lalliard": {
     "name": "LALLIARD",
@@ -1161,7 +1172,8 @@
     "name": "INTERACTION EXPERT",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T20:16:28.733Z"
+    "checkedAt": "2026-11-23T20:16:28.733Z",
+    "aiTried": true
   },
   "michael page": {
     "name": "Michael Page",
@@ -1179,7 +1191,8 @@
     "name": "Expert & Manager Levallois",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T20:16:50.944Z"
+    "aiTried": true,
+    "checkedAt": "2026-12-04T12:11:06.318Z"
   },
   "world economic forum": {
     "name": "World Economic Forum",
@@ -2114,7 +2127,8 @@
     "name": "Scalers France",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-25T21:20:29.917Z"
+    "checkedAt": "2026-11-25T21:20:29.917Z",
+    "aiTried": true
   },
   "swissbit": {
     "name": "Swissbit",
@@ -2308,55 +2322,64 @@
     "name": "LA DIFFUSION COMMERCIALE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:30:06.114Z"
+    "checkedAt": "2026-11-26T15:30:06.114Z",
+    "aiTried": true
   },
   "alpes entretien distribution": {
     "name": "ALPES ENTRETIEN DISTRIBUTION",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:30:06.611Z"
+    "checkedAt": "2026-11-26T15:30:06.611Z",
+    "aiTried": true
   },
   "magasins galeries lafayette": {
     "name": "MAGASINS GALERIES LAFAYETTE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:30:16.945Z"
+    "aiTried": true,
+    "checkedAt": "2026-12-04T12:11:23.184Z"
   },
   "entremont synergies": {
     "name": "ENTREMONT SYNERGIES",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:30:25.757Z"
+    "checkedAt": "2026-11-26T15:30:25.757Z",
+    "aiTried": true
   },
   "office de tourisme vallee de l aulps": {
     "name": "OFFICE DE TOURISME VALLEE DE L AULPS",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:30:28.332Z"
+    "aiTried": true,
+    "checkedAt": "2026-12-04T12:11:32.142Z"
   },
   "lsa franchise": {
     "name": "LSA FRANCHISE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:30:29.636Z"
+    "checkedAt": "2026-11-26T15:30:29.636Z",
+    "aiTried": true
   },
   "gie seynod": {
     "name": "GIE SEYNOD",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:30:32.505Z"
+    "checkedAt": "2026-11-26T15:30:32.505Z",
+    "aiTried": true
   },
   "les 2 marmottes": {
     "name": "LES 2 MARMOTTES",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:30:34.612Z"
+    "checkedAt": "2026-11-26T15:30:34.612Z",
+    "aiTried": true
   },
   "steb": {
     "name": "STEB",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:30:37.537Z"
+    "checkedAt": "2026-11-26T15:30:37.537Z",
+    "aiTried": true
   },
   "keri medical france": {
     "name": "KERI MEDICAL FRANCE",
@@ -2378,7 +2401,8 @@
     "name": "LABORATOIRES PROVENDI",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:30:58.448Z"
+    "checkedAt": "2026-11-26T15:30:58.448Z",
+    "aiTried": true
   },
   "maped": {
     "name": "MAPED",
@@ -2399,19 +2423,22 @@
     "name": "SOCIETE COOPERATIVE JURA MONT-BLANC",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:31:09.069Z"
+    "checkedAt": "2026-11-26T15:31:09.069Z",
+    "aiTried": true
   },
   "smile energy": {
     "name": "SMILE ENERGY",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:31:16.579Z"
+    "checkedAt": "2026-11-26T15:31:16.579Z",
+    "aiTried": true
   },
   "millet mountain group sas": {
     "name": "MILLET MOUNTAIN GROUP SAS",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:31:28.452Z"
+    "checkedAt": "2026-11-26T15:31:28.452Z",
+    "aiTried": true
   },
   "editions tissot": {
     "name": "EDITIONS TISSOT",
@@ -2429,19 +2456,22 @@
     "name": "DANFOSS POWER SOLUTIONS II",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:31:41.818Z"
+    "checkedAt": "2026-11-26T15:31:41.818Z",
+    "aiTried": true
   },
   "bofrost france": {
     "name": "BOFROST*FRANCE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:31:46.411Z"
+    "checkedAt": "2026-11-26T15:31:46.411Z",
+    "aiTried": true
   },
   "parker hannifin manufacturing france": {
     "name": "PARKER HANNIFIN MANUFACTURING FRANCE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:31:54.499Z"
+    "checkedAt": "2026-11-26T15:31:54.499Z",
+    "aiTried": true
   },
   "vacances eden": {
     "name": "VACANCES EDEN",
@@ -2457,19 +2487,22 @@
     "name": "CHAMBRE INTERDEP AGRICULT SAVOIE MT BL",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:32:13.578Z"
+    "checkedAt": "2026-11-26T15:32:13.578Z",
+    "aiTried": true
   },
   "s a l a c": {
     "name": "S.A.L.A.C.",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:32:19.628Z"
+    "checkedAt": "2026-11-26T15:32:19.628Z",
+    "aiTried": true
   },
   "staubli technology and services": {
     "name": "STAUBLI TECHNOLOGY AND SERVICES",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:32:21.752Z"
+    "checkedAt": "2026-11-26T15:32:21.752Z",
+    "aiTried": true
   },
   "sigma net sante": {
     "name": "SIGMA NET SANTE",
@@ -2527,7 +2560,8 @@
     "name": "JYPY JOUETS",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:32:41.671Z"
+    "checkedAt": "2026-11-26T15:32:41.671Z",
+    "aiTried": true
   },
   "ivoclar vivadent": {
     "name": "IVOCLAR VIVADENT",
@@ -2556,7 +2590,8 @@
     "name": "SYNDICAT E S F CHAMONIX",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:33:01.589Z"
+    "checkedAt": "2026-11-26T15:33:01.589Z",
+    "aiTried": true
   },
   "societe d importation et de vente de mat": {
     "name": "SOCIETE D'IMPORTATION ET DE VENTE DE MAT",
@@ -2568,7 +2603,8 @@
     "name": "SARL LAMBERSENS FRERES",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:33:06.778Z"
+    "checkedAt": "2026-11-26T15:33:06.778Z",
+    "aiTried": true
   },
   "syndicat esf argentiere": {
     "name": "SYNDICAT ESF ARGENTIERE",
@@ -2580,7 +2616,8 @@
     "name": "PROTECHNOLOGIES SYSTEMS",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:33:24.065Z"
+    "checkedAt": "2026-11-26T15:33:24.065Z",
+    "aiTried": true
   },
   "sunset": {
     "name": "SUNSET",
@@ -3366,7 +3403,8 @@
     "name": "Elodie Sumeire",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T15:17:25.712Z"
+    "checkedAt": "2026-11-27T15:17:25.712Z",
+    "aiTried": true
   },
   "temporis experts et cadres": {
     "name": "Temporis Experts et Cadres",
@@ -4680,7 +4718,8 @@
     "name": "MAAF",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-28T14:21:38.959Z"
+    "aiTried": true,
+    "checkedAt": "2026-12-04T12:10:40.304Z"
   },
   "dicma": {
     "name": "DICMA",
@@ -4891,7 +4930,8 @@
     "name": "ASTRA X RH",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-12-03T05:16:37.090Z"
+    "checkedAt": "2026-12-03T05:16:37.090Z",
+    "aiTried": true
   },
   "julius baer": {
     "name": "Julius Baer",
