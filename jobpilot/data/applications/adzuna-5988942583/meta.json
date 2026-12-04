@@ -1,0 +1,22 @@
+{
+  "id": "adzuna-5988942583",
+  "folder": "adzuna-5988942583",
+  "auto": true,
+  "title": "Responsable Commercial H/F",
+  "company": "Samsic Emploi",
+  "url": "https://www.adzuna.fr/details/5988942583?utm_medium=api&utm_source=d81896fb",
+  "contactEmail": "contact@samsic-emploi.fr",
+  "contactEmailSource": "https://www.samsic-emploi.fr/cgu",
+  "lang": "fr",
+  "letterSource": "modèle — IA indisponible (Gemini indisponible (gemini-omni-1.2-flash: 429, gemini-omni-1.1-flash: 429, gem)",
+  "pdf": true,
+  "sent": "envoyé",
+  "matched": [
+    "Direction commerciale",
+    "Pilotage stratégique"
+  ],
+  "missing": [
+    "Unknown"
+  ],
+  "createdAt": "2026-12-04T06:08:55.015Z"
+}

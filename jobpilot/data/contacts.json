@@ -4925,5 +4925,53 @@
     "why": "petite entreprise (20 à 49 salariés)",
     "verified": "nom",
     "checkedAt": "2026-12-03T18:49:50.729Z"
+  },
+  "ipac": {
+    "name": "IPAC",
+    "website": "https://www.ipac.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [
+      "901737312"
+    ],
+    "generic": null,
+    "checkedAt": "2026-12-04T06:07:56.724Z"
+  },
+  "international sos france": {
+    "name": "International SOS France",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-04T06:07:59.068Z"
+  },
+  "samsic emploi": {
+    "name": "Samsic Emploi",
+    "website": "https://www.samsic-emploi.fr/",
+    "email": "contact@samsic-emploi.fr",
+    "source": "https://www.samsic-emploi.fr/cgu",
+    "verified": "nom",
+    "kind": "recrutement",
+    "v": 3,
+    "isRecruiter": true,
+    "sirens": [
+      "385052618"
+    ],
+    "generic": {
+      "email": "contact@samsic-emploi.fr",
+      "source": "https://www.samsic-emploi.fr/cgu"
+    },
+    "checkedAt": "2026-12-04T06:07:59.656Z"
+  },
+  "jiliti": {
+    "name": "Jiliti",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-04T06:08:10.187Z"
+  },
+  "work you": {
+    "name": "Work & You",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-04T06:08:17.452Z"
   }
 }
