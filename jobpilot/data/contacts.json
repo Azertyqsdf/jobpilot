@@ -434,9 +434,9 @@
     "name": "HAPPY CURL",
     "reason": "site officiel introuvable",
     "v": 3,
-    "aiTried": false,
+    "aiTried": true,
     "aliasesTried": true,
-    "checkedAt": "2026-12-04T20:04:24.770Z"
+    "checkedAt": "2026-12-05T00:00:53.748Z"
   },
   "babolat vs": {
     "name": "BABOLAT VS",
@@ -611,7 +611,7 @@
     "v": 3,
     "aiTried": false,
     "aliasesTried": true,
-    "checkedAt": "2026-12-04T20:05:24.490Z"
+    "checkedAt": "2026-12-05T00:01:42.681Z"
   },
   "bmra": {
     "name": "BMRA",
@@ -750,8 +750,9 @@
     "name": "CRISTAL HYGIENE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T19:37:43.031Z",
-    "aiTried": true
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T00:00:06.769Z"
   },
   "smg": {
     "name": "SMG",
@@ -986,7 +987,7 @@
     "v": 3,
     "aiTried": false,
     "aliasesTried": true,
-    "checkedAt": "2026-12-04T20:05:35.162Z"
+    "checkedAt": "2026-12-05T00:01:55.089Z"
   },
   "patagonia europe cooperatief u a succ": {
     "name": "PATAGONIA EUROPE COOPERATIEF U.A. - SUCC",
@@ -1021,9 +1022,15 @@
   },
   "setam e2": {
     "name": "SETAM E2",
-    "reason": "site officiel introuvable",
+    "website": "https://setam.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
     "v": 3,
-    "checkedAt": "2026-11-23T20:10:59.421Z"
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": null,
+    "aiTried": false,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T00:02:00.289Z"
   },
   "favre d anne": {
     "name": "FAVRE D'ANNE",
@@ -1190,11 +1197,12 @@
     "checkedAt": "2026-11-23T20:16:27.204Z"
   },
   "interaction expert": {
-    "name": "INTERACTION EXPERT",
+    "name": "Interaction Expert",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T20:16:28.733Z",
-    "aiTried": true
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-04T23:59:48.194Z"
   },
   "michael page": {
     "name": "Michael Page",
@@ -2484,15 +2492,17 @@
     "name": "SMILE ENERGY",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:31:16.579Z",
-    "aiTried": true
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T00:00:26.470Z"
   },
   "millet mountain group sas": {
     "name": "MILLET MOUNTAIN GROUP SAS",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:31:28.452Z",
-    "aiTried": true
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T00:00:57.692Z"
   },
   "editions tissot": {
     "name": "EDITIONS TISSOT",
@@ -2510,22 +2520,29 @@
     "name": "DANFOSS POWER SOLUTIONS II",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:31:41.818Z",
-    "aiTried": true
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T00:01:14.257Z"
   },
   "bofrost france": {
     "name": "BOFROST*FRANCE",
-    "reason": "site officiel introuvable",
+    "website": "https://www.bofrost.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
     "v": 3,
-    "checkedAt": "2026-11-26T15:31:46.411Z",
-    "aiTried": true
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": null,
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T00:00:30.338Z"
   },
   "parker hannifin manufacturing france": {
     "name": "PARKER HANNIFIN MANUFACTURING FRANCE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:31:54.499Z",
-    "aiTried": true
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T00:00:52.922Z"
   },
   "vacances eden": {
     "name": "VACANCES EDEN",
@@ -2541,9 +2558,9 @@
     "name": "CHAMBRE INTERDEP AGRICULT SAVOIE MT BL",
     "reason": "site officiel introuvable",
     "v": 3,
-    "aiTried": false,
+    "aiTried": true,
     "aliasesTried": true,
-    "checkedAt": "2026-12-04T20:04:43.215Z"
+    "checkedAt": "2026-12-05T00:01:24.920Z"
   },
   "s a l a c": {
     "name": "S.A.L.A.C.",
@@ -2561,8 +2578,9 @@
     "name": "STAUBLI TECHNOLOGY AND SERVICES",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:32:21.752Z",
-    "aiTried": true
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T00:01:17.186Z"
   },
   "sigma net sante": {
     "name": "SIGMA NET SANTE",
@@ -2659,7 +2677,7 @@
     "v": 3,
     "aiTried": false,
     "aliasesTried": true,
-    "checkedAt": "2026-12-04T20:05:05.943Z"
+    "checkedAt": "2026-12-05T00:01:30.824Z"
   },
   "sarl lambersens freres": {
     "name": "SARL LAMBERSENS FRERES",
@@ -2746,7 +2764,7 @@
     "v": 3,
     "aiTried": false,
     "aliasesTried": true,
-    "checkedAt": "2026-12-04T20:05:32.206Z"
+    "checkedAt": "2026-12-05T00:01:52.868Z"
   },
   "chrillaume": {
     "name": "CHRILLAUME",
@@ -2833,7 +2851,9 @@
     "name": "MARTEA JOUETS",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T20:35:48.013Z"
+    "aiTried": false,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T00:02:24.751Z"
   },
   "syndicat esf de flaine": {
     "name": "SYNDICAT ESF DE FLAINE",

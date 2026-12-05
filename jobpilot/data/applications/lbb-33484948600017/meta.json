@@ -1,0 +1,21 @@
+{
+  "id": "lbb-33484948600017",
+  "folder": "lbb-33484948600017",
+  "auto": true,
+  "title": "Direction d'entreprise / Directeur des opérations",
+  "company": "SARL LAMBERSENS FRERES",
+  "url": "https://www.lambersens.com/",
+  "contactEmail": "contact@chalets-lambersens.com",
+  "contactEmailSource": null,
+  "lang": "fr",
+  "letterSource": "modèle — IA indisponible (Gemini indisponible (gemini-omni-1.2-flash: 429, gemini-omni-1.1-flash: 429, gem)",
+  "pdf": true,
+  "sent": "envoyé",
+  "matched": [
+    "Direction commerciale",
+    "Business development",
+    "Management d'équipe"
+  ],
+  "missing": [],
+  "createdAt": "2026-12-05T00:02:58.681Z"
+}
