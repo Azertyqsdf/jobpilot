@@ -609,9 +609,9 @@
     "name": "COMPTOIR ELECTRIQUE FRANCAIS",
     "reason": "site officiel introuvable",
     "v": 3,
-    "aiTried": false,
+    "aiTried": true,
     "aliasesTried": true,
-    "checkedAt": "2026-12-05T00:01:42.681Z"
+    "checkedAt": "2026-12-05T14:38:18.613Z"
   },
   "bmra": {
     "name": "BMRA",
@@ -964,10 +964,15 @@
   },
   "scott sports sa": {
     "name": "SCOTT SPORTS SA",
-    "reason": "site officiel introuvable",
+    "website": "https://www.scott-sports.com/us/en",
+    "reason": "aucune adresse de recrutement publiée sur le site",
     "v": 3,
-    "checkedAt": "2026-11-23T20:10:10.293Z",
-    "aiTried": true
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": null,
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T14:37:36.634Z"
   },
   "normal france": {
     "name": "NORMAL FRANCE",
@@ -987,7 +992,7 @@
     "v": 3,
     "aiTried": false,
     "aliasesTried": true,
-    "checkedAt": "2026-12-05T00:01:55.089Z"
+    "checkedAt": "2026-12-05T14:38:10.157Z"
   },
   "patagonia europe cooperatief u a succ": {
     "name": "PATAGONIA EUROPE COOPERATIEF U.A. - SUCC",
@@ -1003,10 +1008,18 @@
   },
   "picard surgeles": {
     "name": "PICARD SURGELES",
-    "reason": "site officiel introuvable",
+    "website": "https://www.picard.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
     "v": 3,
-    "checkedAt": "2026-11-23T20:10:54.757Z",
-    "aiTried": true
+    "isRecruiter": false,
+    "sirens": [
+      "483993226",
+      "429621311"
+    ],
+    "generic": null,
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T14:37:35.164Z"
   },
   "lalliard": {
     "name": "LALLIARD",
@@ -1118,9 +1131,15 @@
   },
   "bucci industries france": {
     "name": "BUCCI INDUSTRIES FRANCE",
-    "reason": "site officiel introuvable",
+    "website": "https://www.bucci-industries.com/fr/fr",
+    "reason": "aucune adresse de recrutement publiée sur le site",
     "v": 3,
-    "checkedAt": "2026-11-23T20:12:08.764Z"
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": null,
+    "aiTried": false,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T14:39:39.533Z"
   },
   "cydis": {
     "name": "CYDIS",
@@ -2668,16 +2687,17 @@
     "name": "SYNDICAT E S F CHAMONIX",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:33:01.589Z",
-    "aiTried": true
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T14:37:33.150Z"
   },
   "societe d importation et de vente de mat": {
     "name": "SOCIETE D'IMPORTATION ET DE VENTE DE MAT",
     "reason": "site officiel introuvable",
     "v": 3,
-    "aiTried": false,
+    "aiTried": true,
     "aliasesTried": true,
-    "checkedAt": "2026-12-05T00:01:30.824Z"
+    "checkedAt": "2026-12-05T14:38:03.417Z"
   },
   "sarl lambersens freres": {
     "name": "SARL LAMBERSENS FRERES",
@@ -2704,14 +2724,17 @@
     "name": "SYNDICAT ESF ARGENTIERE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:33:12.422Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T14:38:18.162Z"
   },
   "protechnologies systems": {
     "name": "PROTECHNOLOGIES SYSTEMS",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T15:33:24.065Z",
-    "aiTried": true
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T14:37:55.670Z"
   },
   "sunset": {
     "name": "SUNSET",
@@ -2764,7 +2787,7 @@
     "v": 3,
     "aiTried": false,
     "aliasesTried": true,
-    "checkedAt": "2026-12-05T00:01:52.868Z"
+    "checkedAt": "2026-12-05T14:38:27.224Z"
   },
   "chrillaume": {
     "name": "CHRILLAUME",
@@ -2853,7 +2876,7 @@
     "v": 3,
     "aiTried": false,
     "aliasesTried": true,
-    "checkedAt": "2026-12-05T00:02:24.751Z"
+    "checkedAt": "2026-12-05T14:38:55.777Z"
   },
   "syndicat esf de flaine": {
     "name": "SYNDICAT ESF DE FLAINE",
@@ -3033,7 +3056,9 @@
     "name": "CENTRE D'ELEVAGE DE POISY LUCIEN BISET",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T20:37:36.338Z"
+    "aiTried": false,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T14:39:39.535Z"
   },
   "mnstr": {
     "name": "MNSTR.",
@@ -5136,5 +5161,19 @@
     "aiTried": true,
     "aliasesTried": true,
     "checkedAt": "2026-12-04T20:02:48.004Z"
+  },
+  "bureau des talents": {
+    "name": "Bureau des Talents",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-05T14:33:29.107Z",
+    "aiTried": true
+  },
+  "krome rh": {
+    "name": "Krome RH",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-05T14:33:35.974Z",
+    "aiTried": true
   }
 }
