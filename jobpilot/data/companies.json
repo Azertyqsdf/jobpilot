@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T14:33:22.964Z",
+ "updatedAt": "2026-12-05T19:36:40.980Z",
  "companies": [
   {
    "id": "lbb-83059066700028",
@@ -3431,11 +3431,13 @@
    "sector": "Commerce de gros (commerce interentreprises) de machines-outils",
    "headcount": "",
    "score": 2.284678198,
-   "email": "",
+   "email": "info@celadagroup.com",
    "phone": "",
-   "website": "",
+   "website": "https://www.celadagroup.com/fr/",
    "distance": null,
-   "rome": "N1301"
+   "rome": "N1301",
+   "emailSource": "https://www.celadagroup.com/en/contact-us/",
+   "emailWhy": "petite entreprise (20 à 49 salariés)"
   },
   {
    "id": "lbb-32886125700017",
@@ -4705,11 +4707,13 @@
    "sector": "Commerce de gros (commerce interentreprises) d'autres biens domestiques",
    "headcount": "",
    "score": 1.1759419599999998,
-   "email": "",
+   "email": "contact@savoie-energie.fr",
    "phone": "",
-   "website": "",
+   "website": "https://www.savoie-energie.fr/",
    "distance": null,
-   "rome": "D1402"
+   "rome": "D1402",
+   "emailSource": "https://www.savoie-energie.fr/nous-contacter",
+   "emailWhy": "petite entreprise (10 à 19 salariés)"
   },
   {
    "id": "lbb-05750274200661",

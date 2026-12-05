@@ -212,7 +212,10 @@
   "doctolib": {
     "name": "Doctolib",
     "reason": "site officiel introuvable",
-    "checkedAt": "2026-11-23T17:58:06.965Z"
+    "v": 3,
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T19:38:47.245Z"
   },
   "voluntae": {
     "name": "VOLUNTAE",
@@ -868,7 +871,8 @@
     "name": "B&C ASSOCIES",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T19:39:57.850Z"
+    "checkedAt": "2026-11-23T19:39:57.850Z",
+    "aiTried": true
   },
   "eurl jura mont blanc": {
     "name": "EURL JURA MONT BLANC",
@@ -990,9 +994,9 @@
     "name": "CAISSE D'EPARGNE ET DE PREVOYANCE DE RHO",
     "reason": "site officiel introuvable",
     "v": 3,
-    "aiTried": false,
+    "aiTried": true,
     "aliasesTried": true,
-    "checkedAt": "2026-12-05T14:38:10.157Z"
+    "checkedAt": "2026-12-05T19:39:01.791Z"
   },
   "patagonia europe cooperatief u a succ": {
     "name": "PATAGONIA EUROPE COOPERATIEF U.A. - SUCC",
@@ -1055,7 +1059,9 @@
     "name": "SYNDICAT E S F GRAND BORNAND",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T20:11:20.191Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T19:39:45.427Z"
   },
   "chausson materiaux": {
     "name": "CHAUSSON MATERIAUX",
@@ -1078,7 +1084,9 @@
     "name": "BLUE SARK",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T20:11:34.288Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T19:40:01.653Z"
   },
   "oad thonon": {
     "name": "OAD THONON",
@@ -1109,7 +1117,9 @@
     "name": "SYNDICAT ESF LES HOUCHES",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T20:11:51.241Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T19:40:54.186Z"
   },
   "metral passy": {
     "name": "METRAL PASSY",
@@ -1125,9 +1135,18 @@
   },
   "le dauphine libere": {
     "name": "LE DAUPHINE LIBERE",
-    "reason": "site officiel introuvable",
+    "website": "https://www.ledauphine.com/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
     "v": 3,
-    "checkedAt": "2026-11-23T20:11:56.954Z"
+    "isRecruiter": false,
+    "sirens": [
+      "179648967",
+      "169935649"
+    ],
+    "generic": null,
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T19:42:10.285Z"
   },
   "bucci industries france": {
     "name": "BUCCI INDUSTRIES FRANCE",
@@ -2783,11 +2802,17 @@
   },
   "synd loc moniteurs ecole ski fr clusaz": {
     "name": "SYND LOC MONITEURS ECOLE SKI FR CLUSAZ",
-    "reason": "site officiel introuvable",
+    "website": "https://www.esf-laclusaz.com/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
     "v": 3,
-    "aiTried": false,
+    "isRecruiter": false,
+    "sirens": [
+      "329188494"
+    ],
+    "generic": null,
+    "aiTried": true,
     "aliasesTried": true,
-    "checkedAt": "2026-12-05T14:38:27.224Z"
+    "checkedAt": "2026-12-05T19:38:49.730Z"
   },
   "chrillaume": {
     "name": "CHRILLAUME",
@@ -2819,13 +2844,17 @@
     "name": "LE SPHINX DEVELOPPEMENT",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T20:35:17.925Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T19:39:28.467Z"
   },
   "syndicat e s f avoriaz 1800": {
     "name": "SYNDICAT E S F AVORIAZ 1800",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T20:35:33.734Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T19:39:18.984Z"
   },
   "hello travel": {
     "name": "HELLO TRAVEL",
@@ -2860,29 +2889,47 @@
   },
   "celada france": {
     "name": "CELADA FRANCE",
-    "reason": "site officiel introuvable",
+    "website": "https://www.celadagroup.com/fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
     "v": 3,
-    "checkedAt": "2026-11-26T20:35:44.594Z"
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": {
+      "email": "info@celadagroup.com",
+      "source": "https://www.celadagroup.com/en/contact-us/"
+    },
+    "genericVerdict": "petite entreprise (20 à 49 salariés)",
+    "email": "info@celadagroup.com",
+    "source": "https://www.celadagroup.com/en/contact-us/",
+    "kind": "contact-pertinent",
+    "why": "petite entreprise (20 à 49 salariés)",
+    "verified": "nom",
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T19:39:28.963Z"
   },
   "quincaillerie jacquard": {
     "name": "QUINCAILLERIE JACQUARD",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T20:35:44.614Z"
+    "checkedAt": "2026-11-26T20:35:44.614Z",
+    "aiTried": true
   },
   "martea jouets": {
     "name": "MARTEA JOUETS",
     "reason": "site officiel introuvable",
     "v": 3,
-    "aiTried": false,
+    "aiTried": true,
     "aliasesTried": true,
-    "checkedAt": "2026-12-05T14:38:55.777Z"
+    "checkedAt": "2026-12-05T19:40:11.213Z"
   },
   "syndicat esf de flaine": {
     "name": "SYNDICAT ESF DE FLAINE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T20:35:53.597Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T19:40:07.051Z"
   },
   "disano illuminazione france sa": {
     "name": "DISANO ILLUMINAZIONE FRANCE SA",
@@ -2907,13 +2954,15 @@
     "name": "SPORT EXPERIENCE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T20:36:07.323Z"
+    "checkedAt": "2026-11-26T20:36:07.323Z",
+    "aiTried": true
   },
   "4g": {
     "name": "4G",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T20:36:07.325Z"
+    "checkedAt": "2026-11-26T20:36:07.325Z",
+    "aiTried": true
   },
   "alpes deis": {
     "name": "ALPES DEIS",
@@ -2940,19 +2989,23 @@
     "name": "ISI",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T20:36:18.728Z"
+    "checkedAt": "2026-11-26T20:36:18.728Z",
+    "aiTried": true
   },
   "location francophone": {
     "name": "LOCATION-FRANCOPHONE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T20:36:23.667Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T19:40:31.628Z"
   },
   "sarl puerijouets": {
     "name": "SARL PUERIJOUETS",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T20:36:28.281Z"
+    "checkedAt": "2026-11-26T20:36:28.281Z",
+    "aiTried": true
   },
   "loisirs nautiques 74": {
     "name": "LOISIRS NAUTIQUES 74",
@@ -2977,13 +3030,16 @@
     "name": "ETS DEPERY DUFOUR",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T20:36:44.267Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T19:40:30.591Z"
   },
   "tournier machines a bois": {
     "name": "TOURNIER MACHINES A BOIS",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T20:36:49.313Z"
+    "checkedAt": "2026-11-26T20:36:49.313Z",
+    "aiTried": true
   },
   "loisiralp": {
     "name": "LOISIRALP",
@@ -3008,19 +3064,23 @@
     "name": "IFI INFORMATIQUE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T20:36:59.849Z"
+    "checkedAt": "2026-11-26T20:36:59.849Z",
+    "aiTried": true
   },
   "le fil de l arve": {
     "name": "LE FIL DE L'ARVE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T20:37:01.991Z"
+    "checkedAt": "2026-11-26T20:37:01.991Z",
+    "aiTried": true
   },
   "syndicat e s f les gets": {
     "name": "SYNDICAT E S F LES GETS",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T20:37:14.323Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T19:41:00.723Z"
   },
   "webmecanik": {
     "name": "WEBMECANIK",
@@ -3044,21 +3104,25 @@
     "name": "CAISSE REG DU CREDIT MUT SAVOIE MONT BLA",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T20:37:25.380Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T19:41:43.352Z"
   },
   "syndicat e s f morzine": {
     "name": "SYNDICAT E S F MORZINE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T20:37:35.824Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T19:41:29.084Z"
   },
   "centre d elevage de poisy lucien biset": {
     "name": "CENTRE D'ELEVAGE DE POISY LUCIEN BISET",
     "reason": "site officiel introuvable",
     "v": 3,
-    "aiTried": false,
+    "aiTried": true,
     "aliasesTried": true,
-    "checkedAt": "2026-12-05T14:39:39.535Z"
+    "checkedAt": "2026-12-05T19:42:00.758Z"
   },
   "mnstr": {
     "name": "MNSTR.",
@@ -3080,19 +3144,24 @@
     "name": "LOCAL MONITEURS ESF DE ST GERV",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T20:37:46.634Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T19:42:16.680Z"
   },
   "mille et un cadeaux": {
     "name": "MILLE ET UN CADEAUX",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T20:37:50.249Z"
+    "checkedAt": "2026-11-26T20:37:50.249Z",
+    "aiTried": true
   },
   "audit conseil impression a c i": {
     "name": "AUDIT CONSEIL IMPRESSION A.C.I.",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T20:38:04.330Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T19:41:55.240Z"
   },
   "mojo technologies": {
     "name": "MOJO TECHNOLOGIES",
@@ -3134,15 +3203,34 @@
   },
   "savoie palettes": {
     "name": "SAVOIE PALETTES",
-    "reason": "site officiel introuvable",
+    "website": "https://www.savoie-energie.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
     "v": 3,
-    "checkedAt": "2026-11-26T20:38:24.415Z"
+    "isRecruiter": false,
+    "sirens": [
+      "444336614"
+    ],
+    "generic": {
+      "email": "contact@savoie-energie.fr",
+      "source": "https://www.savoie-energie.fr/nous-contacter"
+    },
+    "genericVerdict": "petite entreprise (10 à 19 salariés)",
+    "email": "contact@savoie-energie.fr",
+    "source": "https://www.savoie-energie.fr/nous-contacter",
+    "kind": "contact-pertinent",
+    "why": "petite entreprise (10 à 19 salariés)",
+    "verified": "nom",
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T19:42:27.104Z"
   },
   "pures sensations mer montagne": {
     "name": "PURES SENSATIONS MER & MONTAGNE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T20:38:34.610Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T19:42:30.604Z"
   },
   "tercio": {
     "name": "Tercio",
@@ -5173,7 +5261,8 @@
     "name": "Krome RH",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-12-05T14:33:35.974Z",
-    "aiTried": true
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T19:38:34.310Z"
   }
 }
