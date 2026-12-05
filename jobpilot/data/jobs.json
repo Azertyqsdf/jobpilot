@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T19:36:40.982Z",
+ "updatedAt": "2026-12-05T23:15:37.299Z",
  "jobs": [
   {
    "tags": [
@@ -1638,7 +1638,7 @@
    "company": "Talents Executive",
    "location": "1er-Arrondissement, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5991273712?se=PJrQguLw8RGnjNoDb3nwNA&utm_medium=api&utm_source=d81896fb&v=9E314CE6F96C9019A771FA376D357EB1A780C50E",
+   "url": "https://www.adzuna.fr/land/ad/5991273712?se=YNopVgHx8RGerP4NKJJuFw&utm_medium=api&utm_source=d81896fb&v=9E314CE6F96C9019A771FA376D357EB1A780C50E",
    "description": "Talents Executive est le cabinet de recrutement du Top Management et du Middle Management. Nous avons pour vocation d'accompagner les entreprises dans la recherche de leurs collaborateurs clés (cadres, cadres dirigeants et experts) sur l'ensemble de leurs fonctions support?: Finance, Ressources Humaines, Juridique, Paie, Marketing / Communication, Achats / Supply Chain. Notre client est un groupe français intervenant dans un environnement technique et BtoB, présent en France et à l'internationa…",
    "contactEmail": "contact@talentsexecutive.fr",
    "contract": "permanent",
@@ -2277,7 +2277,7 @@
    "company": "Talents Commerciaux",
    "location": "1er-Arrondissement, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5987176227?se=PJrQguLw8RGnjNoDb3nwNA&utm_medium=api&utm_source=d81896fb&v=65D2C65BDC02865DFB19B024CFB55882D682AF9F",
+   "url": "https://www.adzuna.fr/land/ad/5987176227?se=YNopVgHx8RGerP4NKJJuFw&utm_medium=api&utm_source=d81896fb&v=65D2C65BDC02865DFB19B024CFB55882D682AF9F",
    "description": "Talents Commerciaux s'appuie sur l'expertise, le dynamisme et l'expérience professionnelle de son équipe pour accompagner chaque entreprise dans la recherche de son futur collaborateur commercial, et chaque candidat dans la concrétisation de ses projets professionnels. Talents Commerciaux, cabinet de recrutement spécialisé en Commerce et Marketing, vous propose régulièrement des offres d'emploi ciblées sur ces métiers. Dans le cadre d'un remplacement, notre client, distributeur de matières prem…",
    "contactEmail": "contact@talentscommerciaux.fr",
    "contract": "permanent",
@@ -2642,51 +2642,6 @@
    "reference": null,
    "summary": "Ce poste en CDI de Consultant en Recrutement consiste à rejoindre le pôle AEC pour développer et fidéliser un portefeuille de clients. Le profil recherché ainsi que d'éventuels avantages ne sont pas mentionnés.",
    "summaryAi": true
-  },
-  {
-   "id": "adzuna-5984181817",
-   "source": "Adzuna",
-   "title": "Consultant en recrutement Life Science",
-   "company": "KARPOS RH",
-   "location": "Lyon, Rhône",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5984181817?utm_medium=api&utm_source=d81896fb",
-   "description": "Votre double mission Vous développez votre portefeuille clients et vous pilotez vos mandats de recrutement, sur les fonctions commerciales et marketing en Life Sciences. 1 · Développer • Prospecter et développer votre portefeuille de clients (PME, ETI, grands comptes) : identification de cibles, rendez-vous de découverte • Cadrer le besoin, construire la proposition commerciale et conclure les mandats • Fidéliser dans la durée : suivi de l’intégration, satisfaction, mandats récurrents • Représe…",
-   "contactEmail": "contact@karpos-rh.com",
-   "contract": "permanent",
-   "salary": "",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-12-01T08:49:53Z",
-   "tags": [
-    "Unknown"
-   ],
-   "score": 95,
-   "reasons": [
-    "Compétences : Négociation grands comptes, Gestion de portefeuille clients, Recrutement",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Négociation grands comptes",
-    "Gestion de portefeuille clients",
-    "Recrutement"
-   ],
-   "status": "new",
-   "firstSeen": "2026-12-05T14:28:58.654Z",
-   "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
-   },
-   "viaAgency": true,
-   "viaPlatform": false,
-   "recruiterWhy": "cabinet / agence de recrutement connu",
-   "reference": null,
-   "summary": "Ce poste de Consultant en recrutement consiste à développer un portefeuille clients et à piloter des mandats commerciaux et marketing en Life Sciences. Le profil attendu et les avantages ne sont pas précisés dans l'offre.",
-   "summaryAi": true,
-   "contactEmailSource": "https://karpos-rh.com/contacter-notre-equipe/",
-   "contactEmailWhy": "petite entreprise (10 à 19 salariés)"
   },
   {
    "id": "adzuna-5988002649",
@@ -3085,10 +3040,10 @@
    "id": "adzuna-5981883464",
    "source": "Adzuna",
    "title": "Directeur Commercial h/f (CDI)",
-   "company": "CO-EFFICIENCE",
+   "company": "Co-Efficience",
    "location": "Ecully, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5981883464?se=rnvFgOLw8RGfDcSSeTxIcg&utm_medium=api&utm_source=d81896fb&v=46D05F128EBDE3CC8FB79F4434D21C6D8605B7E2",
+   "url": "https://www.adzuna.fr/land/ad/5981883464?se=vgVDVAHx8RGerP4NKJJuFw&utm_medium=api&utm_source=d81896fb&v=46D05F128EBDE3CC8FB79F4434D21C6D8605B7E2",
    "description": "80 commerciaux, 4 managers, plusieurs Business Units et une ambition forte : franchir un nouveau cap de croissance. Je recherche un Directeur Commercial H/F pour accompagner le développement d'un éditeur français de logiciels SaaS, rentable, solidement implanté sur ses marchés et disposant d'un portefeuille conséquent de clients TPE. L'entreprise dispose de véritables atouts commerciaux. Elle souhaite aujourd'hui aller plus loin en créant une direction commerciale transverse, après plusieurs an…",
    "contactEmail": null,
    "contract": "permanent",
@@ -3251,7 +3206,8 @@
    "viaPlatform": false,
    "recruiterWhy": "cabinet / agence de recrutement connu",
    "reference": null,
-   "summary": "Veragrow est une entreprise agro-industrielle innovante qui développe des biostimulants liquides 100 % issus de lombricompost grâce à un procédé breveté unique au monde. Pour accompagner cette croissance, l'entreprise recrute un…"
+   "summary": "Ce poste vise à accompagner la croissance de Veragrow, spécialiste des biostimulants liquides issus de lombricompost. Les missions précises et le profil attendu ne sont pas détaillés dans l'extrait.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5990427055",
@@ -3292,7 +3248,8 @@
    "viaPlatform": false,
    "recruiterWhy": "employeur direct",
    "reference": null,
-   "summary": "En tant que Responsable Commercial, vous êtes chargé de développer la prise d'affaires en mettant en oeuvre la stratégie commerciale mise en place au sein de l'agence. Rattaché hiérarchiquement au Chef d'agence et fonctionnellement au Directeur Co…"
+   "summary": "Ce poste consiste à développer la prise d'affaires de l'agence. En lien avec le Chef d'agence, vous établissez et appliquez le plan d'action commercial local sur des segments stratégiques. Le profil attendu n'est pas renseigné.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5990424498",
@@ -3333,7 +3290,8 @@
    "viaPlatform": false,
    "recruiterWhy": "employeur direct",
    "reference": null,
-   "summary": "Vous avez pour mission le développement (80%) et la fidélisation (20%) de votre portefeuille composé en grand partie par des industriels et dans une moindre mesure par des clients tertiaires."
+   "summary": "Rattaché au Directeur d'Agence, vous vendez des contrats de fourniture d'électricité et de gaz aux entreprises régionales. Votre mission combine 80 % de prospection et 20 % de fidélisation, principalement auprès d'industriels. Le profil n'est pas précisé.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5984370393",
@@ -3374,7 +3332,8 @@
    "viaPlatform": false,
    "recruiterWhy": "employeur direct",
    "reference": null,
-   "summary": "DHL FREIGHT est une filiale de DHL Group (600 000 collaborateurs dans le monde) l'un des leaders sur le marché mondial du transport."
+   "summary": "Ce poste de Responsable Commercial s'exerce au sein d'une filiale internationale spécialisée dans le transport et la logistique. Les missions précises et le profil recherché ne sont pas mentionnés dans l'extrait.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5990424770",
@@ -3415,7 +3374,8 @@
    "viaPlatform": false,
    "recruiterWhy": "l'annonce indique un recrutement pour un client",
    "reference": null,
-   "summary": "Description de l'emploi: Savez-vous que chez Equans Process Solutions, nous accompagnons nos clients sur l'intégralité du cycle de vie de leurs projets industriels, de la conception à la maintenance ? Nous recrutons un(e) Responsable commercial H/F Poste en CDI, basé à Lyon, Paris, Lille ou Rouen."
+   "summary": "Ce poste en CDI, basé notamment à Lyon, consiste à accompagner des clients industriels sur l'intégralité du cycle de vie de leurs projets. Le profil recherché n'est pas détaillé dans l'extrait.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5980779946",
@@ -3503,7 +3463,8 @@
    "viaPlatform": false,
    "recruiterWhy": "employeur direct",
    "reference": null,
-   "summary": "Au sein d'une équipe de commerciaux, votre rôle est d'alimenter le portefeuille d'affaires de l'agence en analysant le marché et en identifiant nos futurs projets. Vous pilotez les projets depuis la sélection des affaires, en passant par la remise des …"
+   "summary": "Ce poste s'adresse à un profil commercial expérimenté. Vous prospectez les clients, développez le marché industriel en région lyonnaise et pilotez les projets de la sélection jusqu'à la remise des offres.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5990425937",
@@ -3549,16 +3510,17 @@
    "viaPlatform": false,
    "recruiterWhy": "employeur direct",
    "reference": null,
-   "summary": "Nous recherchons un(e) Responsable Commercial & Développement pour structurer la croissance, accélérer le développement des ventes en France et à l'international et accompagner la montée en puissance de nos équipes et de nos réseaux de distribution."
+   "summary": "Pour la marque BONCOEURS, vous accélérez les ventes en France et à l'international tout en structurant la croissance. Vous accompagnez également la montée en puissance des équipes et des réseaux de distribution. Le profil n'est pas précisé.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5988195263",
    "source": "Adzuna",
    "title": "Responsable developpement commercial b2b h/f (CDI)",
-   "company": "Mercato de l'emploi",
+   "company": "Mercato de l'Emploi",
    "location": "1er-Arrondissement, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5988195263?se=PJrQguLw8RGnjNoDb3nwNA&utm_medium=api&utm_source=d81896fb&v=B5A55904B9956DCEFD7B137A9B9A083FE4474965",
+   "url": "https://www.adzuna.fr/land/ad/5988195263?se=YNopVgHx8RGerP4NKJJuFw&utm_medium=api&utm_source=d81896fb&v=B5A55904B9956DCEFD7B137A9B9A083FE4474965",
    "description": "Notre client est une entreprise à taille humaine, spécialisée dans la commercialisation de solutions, de machines et d'équipements techniques destinés aux professionnels des secteurs du recyclage des matériaux, des carrières, des travaux publics, de l'industrie minérale et des cimenteries. Forte d'une solide expertise technique et d'une connaissance approfondie de son marché, l'entreprise s'appuie sur une organisation opérationnelle expérimentée et une approche de proximité avec ses clients. El…",
    "contactEmail": null,
    "contract": "permanent",
@@ -3590,7 +3552,8 @@
    "viaPlatform": false,
    "recruiterWhy": "l'annonce indique un recrutement pour un client",
    "reference": null,
-   "summary": "Forte d'une solide expertise technique et d'une connaissance approfondie de son marché, l'entreprise s'appuie sur une organisation opérationnelle expérimentée et une approche de proximité avec ses clients."
+   "summary": "Ce poste en CDI concerne la commercialisation de machines et équipements techniques pour les carrières, le recyclage et les cimenteries. Les missions exactes et le profil recherché ne sont pas décrits dans l'extrait.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5990687054",
@@ -3631,7 +3594,8 @@
    "viaPlatform": false,
    "recruiterWhy": "l'annonce indique un recrutement pour un client",
    "reference": null,
-   "summary": "Dans le cadre de son développement, il renforce son organisation commerciale et recherche son/sa futur.e Responsable Commercial.e Sédentaire en CDI. Vos missions : Rattaché.e à la Direction commerciale, vous pilotez l'activité commerciale sédentaire et l'ensemble du processus d'avant-vente.",
+   "summary": "Rattaché à la Direction commerciale, vous pilotez l'activité sédentaire et le processus d'avant-vente dans un environnement BtoB. Vous encadrez également une équipe. Le profil attendu n'est pas précisé dans l'extrait.",
+   "summaryAi": true,
    "contactEmailSource": "https://www.talentsexecutive.fr/",
    "contactEmailWhy": "cabinet de recrutement : l'adresse est lue par les recruteurs"
   },
@@ -3763,7 +3727,8 @@
    "viaPlatform": false,
    "recruiterWhy": "employeur direct",
    "reference": null,
-   "summary": "Rattaché(e) à la Directrice Générale, vous êtes chargé(e) de définir et de déployer la stratégie commerciale de l'entreprise. Pour cela, vous assurez les missions suivantes : 1."
+   "summary": "Membre du Codir rattaché à la Directrice Générale, vous définissez et déployez la stratégie commerciale. Vous analysez le marché puis ciblez compagnies d'assurance et cabinets d'experts. Le profil recherché n'est pas indiqué.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5990426657",
@@ -3804,7 +3769,8 @@
    "viaPlatform": false,
    "recruiterWhy": "employeur direct",
    "reference": null,
-   "summary": "Venez donner vie à la qualité et la sécurité, durablement. Par son expertise et son réseau international d'auditeurs qualifiés, l'activité Audits contribue à l'amélio…"
+   "summary": "Au sein de la Business Line Pharma, vous développez l'activité commerciale des audits qualité auprès d'entreprises pharmaceutiques et cosmétiques à l'international. Vous aidez à la qualification de leurs fournisseurs et sous-traitants. Le profil attendu et les avantages ne sont pas mentionnés.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5990424423",
@@ -3845,7 +3811,8 @@
    "viaPlatform": false,
    "recruiterWhy": "employeur direct",
    "reference": null,
-   "summary": "Les missions : Commercial(e) dans l'âme ? - Mets à profit tout ton réseau professionnel, - Contribue au développement commercial du cabinet en participant à des événements, salons, forums à destination d'entrepreneurs, ou bien en engageant des actions de recommandation, des partenariats, - Accompagne les porteurs de pr"
+   "summary": "Ce poste d'Account Executive consiste à développer le cabinet via des partenariats et à accompagner les créateurs de TPE dans leurs démarches juridiques. Le candidat recherché doit être un commercial dans l'âme sachant mobiliser son réseau. Aucun avantage n'est mentionné.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5990404915",
@@ -3891,7 +3858,8 @@
    "viaPlatform": false,
    "recruiterWhy": "l'annonce indique un recrutement pour un client",
    "reference": null,
-   "summary": ": En tant qu'Ingénieur(e) d'affaires IT en CDI, votre rôle consistera à analyser les besoins de nos clients et prospects et proposer une offre technique et commerciale adaptée. Vous développerez votre propre portefeuille business et deviendrez l'interlocuteur privilégié de l'entreprise avec nos clients."
+   "summary": "Ce poste en CDI consiste à analyser les besoins des clients, proposer des offres techniques adaptées et développer un portefeuille d'affaires IT. Vous rejoindrez une équipe commerciale dynamique après une période d'intégration. Le profil recherché n'est pas précisé dans l'offre.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5983365136",
@@ -3937,7 +3905,8 @@
    "viaPlatform": false,
    "recruiterWhy": "cabinet / agence de recrutement connu",
    "reference": null,
-   "summary": "Vos missions Piloter et réaliser les objectifs de chiffre d'affaires en développant de nouveaux comptes par une prospection active et une vente conseil structurée. Définir et mettre en oeuvre le plan de conquête commerciale sur un périmètre géographique stratégique auprès d'une clientèle multi-secteurs."
+   "summary": "Vous pilotez les objectifs de chiffre d'affaires par une prospection active et la vente conseil auprès d'une clientèle multi-secteurs. La mission demande de s'appuyer sur une expertise Data et Digital pour concevoir des solutions. Le profil et les avantages ne sont pas détaillés.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5983916793",
@@ -3978,7 +3947,8 @@
    "viaPlatform": true,
    "recruiterWhy": "publiée sur un site d'annonces, employeur non nommé",
    "reference": null,
-   "summary": "Description du poste : Vos missionsPiloter et réaliser les objectifs de chiffre d'affaires en développant de nouveaux comptes par une prospection active et une vente conseil structurée.Définir et mettre en oeuvre le plan de conquête commerciale sur un périmètre géographique stratégique auprès d'une clientèle multi-sect"
+   "summary": "Ce rôle implique de déployer un plan de conquête commerciale et de prospecter de nouveaux comptes multi-secteurs. Vous co-construisez des solutions innovantes en vous appuyant sur votre expertise Data et Digital. Le profil recherché et les avantages ne sont pas spécifiés.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5980779725",
@@ -4068,7 +4038,8 @@
    "viaPlatform": true,
    "recruiterWhy": "publiée sur un site d'annonces, employeur non nommé",
    "reference": null,
-   "summary": "Description du poste : Maison française de lingerie de Luxe Recherche un(e) RESPONSABLE DE ZONES EXPORT H/F CDI - Temps plein - Basé à Lyon 9e Qui sommes- nous ? Une Maison imprégnée de la haute couture, devenue dans le monde entier synonyme de la lingerie Corsetterie française de luxe."
+   "summary": "Ce poste en CDI à temps plein consiste à piloter des zones export pour une maison de lingerie de luxe. Vous participez au rayonnement mondial de marques haut de gamme. Le profil attendu et d'éventuels avantages ne sont pas mentionnés dans l'extrait.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5985009125",
@@ -4109,7 +4080,8 @@
    "viaPlatform": true,
    "recruiterWhy": "publiée sur un site d'annonces, employeur non nommé",
    "reference": "43989",
-   "summary": "Description du job * Prospection et sélection d'affaires * Pilotage des Offres avec le bureau Technique (coordination des équipes technique) * Synthèse de dossier et d'études pour présentation de lancements et de bo…"
+   "summary": "Ce poste fixe en entreprise générale consiste à développer les affaires en Suisse romande par la prospection. Vous pilotez également les offres avec le bureau technique et réalisez la synthèse d'études. Le profil attendu et les avantages ne sont pas indiqués.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5980338246",
@@ -4198,7 +4170,8 @@
    "viaPlatform": false,
    "recruiterWhy": "cabinet / agence de recrutement connu",
    "reference": null,
-   "summary": "Rattaché(e) au Directeur Commercial, vous pilotez l'intégralité du cycle de vente (6 à 9 mois en moyenne) sur des projets sur-mesure (panier moyen 230 K€, de 150 K€ à 300 K€), avec un portefeuille existant à dynamiser : - Conquête & Développement terrain : Prospecter et fidéliser sites industriels et grands comptes sur",
+   "summary": "Rattaché au Directeur Commercial, vous pilotez la vente d'équipements industriels sur-mesure auprès de sites industriels et grands comptes. La mission requiert des déplacements réguliers et l'audit d'installations en tenue EPI. Le profil recherché et les avantages ne sont pas précisés.",
+   "summaryAi": true,
    "contactEmailSource": "https://uptoo.fr/contact/",
    "contactEmailWhy": "cabinet de recrutement : l'adresse est lue par les recruteurs"
   },
@@ -4242,7 +4215,8 @@
    "viaPlatform": false,
    "recruiterWhy": "employeur direct",
    "reference": null,
-   "summary": "Rattaché au Directeur Commercial, vous prenez en charge un périmètre dédié et intervenez sur l'ensemble des offres Novahé."
+   "summary": "Rattaché au Directeur Commercial, vous prospectez des ETI et grands comptes pour développer le portefeuille d'infrastructures IT. Vous transformez également les opportunités détectées par les équipes internes et partenaires. Le profil attendu et les avantages ne sont pas détaillés.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5987176226",
@@ -4251,7 +4225,7 @@
    "company": "Talents Executive",
    "location": "1er-Arrondissement, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5987176226?se=PJrQguLw8RGnjNoDb3nwNA&utm_medium=api&utm_source=d81896fb&v=E623869E38D72814F2588C22248813230AC70C24",
+   "url": "https://www.adzuna.fr/land/ad/5987176226?se=YNopVgHx8RGerP4NKJJuFw&utm_medium=api&utm_source=d81896fb&v=E623869E38D72814F2588C22248813230AC70C24",
    "description": "Talents Executive (Groupe Linking Talents) est un cabinet de recrutement qui a pour vocation d'accompagner les entreprises dans la recherche de leurs cadres sur l'ensemble des fonctions support : Finance, Ressources Humaines, Juridique, Paie, Marketing / Communication ou encore Achats / Supply. Notre client, leader national dans le secteur du bâtiment, recherche un(e) Responsable Commercial (H/F) basé dans le secteur Lyonnais (69) en CDI. En tant que Responsable Commercial, vous êtes chargé de …",
    "contactEmail": "contact@talentsexecutive.fr",
    "contract": "permanent",
@@ -4283,7 +4257,8 @@
    "viaPlatform": false,
    "recruiterWhy": "l'annonce indique un recrutement pour un client",
    "reference": null,
-   "summary": "Notre client, leader national dans le secteur du bâtiment, recherche un(e) Responsable Commercial (H/F) basé dans le secteur Lyonnais (69) en CDI. En tant que Responsable Commercial, vous êtes chargé de …",
+   "summary": "Ce poste en CDI consiste à exercer comme Responsable Commercial dans le secteur du bâtiment sur la région lyonnaise. La mission s'inscrit au sein d'une entreprise leader national. Les détails sur le profil requis et les avantages ne sont pas précisés.",
+   "summaryAi": true,
    "contactEmailSource": "https://www.talentsexecutive.fr/",
    "contactEmailWhy": "cabinet de recrutement : l'adresse est lue par les recruteurs"
   },
@@ -4294,7 +4269,7 @@
    "company": "Talents Commerciaux",
    "location": "Villeurbanne, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5987176189?se=PJrQguLw8RGnjNoDb3nwNA&utm_medium=api&utm_source=d81896fb&v=090C439E6AA14635CACDA363A68F2281FF0BEB61",
+   "url": "https://www.adzuna.fr/land/ad/5987176189?se=YNopVgHx8RGerP4NKJJuFw&utm_medium=api&utm_source=d81896fb&v=090C439E6AA14635CACDA363A68F2281FF0BEB61",
    "description": "Talents Commerciaux s'appuie sur l'expertise, le dynamisme et l'expérience professionnelle de son équipe pour accompagner chaque entreprise dans la recherche de son futur collaborateur commercial, et chaque candidat dans la concrétisation de ses projets professionnels. Talents Commerciaux, cabinet de recrutement spécialisé en Commerce et Marketing, vous propose régulièrement des offres d'emploi ciblées sur ces métiers. Notre client, acteur spécialisé dans la vente de services en assurance santé…",
    "contactEmail": "contact@talentscommerciaux.fr",
    "contract": "permanent",
@@ -4326,7 +4301,8 @@
    "viaPlatform": false,
    "recruiterWhy": "l'annonce indique un recrutement pour un client",
    "reference": null,
-   "summary": "Talents Commerciaux, cabinet de recrutement spécialisé en Commerce et Marketing, vous propose régulièrement des offres d'emploi ciblées sur ces métiers. Notre client, acteur spécialisé dans la vente de services en assurance santé…",
+   "summary": "Ce poste en CDI de Responsable Commercial et Performance s'exerce auprès d'un spécialiste des services en assurance santé. Les missions détaillées et le profil requis ne sont pas mentionnés dans l'extrait.",
+   "summaryAi": true,
    "contactEmailSource": "https://www.talentscommerciaux.fr/",
    "contactEmailWhy": "cabinet de recrutement : l'adresse est lue par les recruteurs"
   },
@@ -4369,7 +4345,8 @@
    "viaPlatform": false,
    "recruiterWhy": "cabinet / agence de recrutement connu",
    "reference": null,
-   "summary": "Entreprise : Manpower répond aux besoins de flexibilité et de recrutement permanent des entreprises, tout en développant les compétences et les parcours professionnels des individus."
+   "summary": "Manpower recherche un Responsable commercial à Lyon. L'extrait présente uniquement le réseau de recrutement de l'entreprise sans détailler les missions du poste ni le profil attendu.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5984705361",
@@ -4415,7 +4392,8 @@
    "viaPlatform": false,
    "recruiterWhy": "l'annonce indique un recrutement pour un client",
    "reference": null,
-   "summary": "VOLUNTAE, cabinet de recrutement spécialisé dans les fonctions comptables, financières et commerciales, accompagne un acteur reconnu du conseil aux entreprises, spécialisé dans l'optimisation de la performance financière, sociale et fiscale.",
+   "summary": "Ce poste de Responsable d'Agence s'inscrit dans le cadre du développement commercial d'un cabinet de conseil aux entreprises. La structure est spécialisée dans l'optimisation financière, sociale et fiscale. Le profil recherché n'est pas précisé.",
+   "summaryAi": true,
    "contactEmailSource": "https://voluntae.fr/contact/",
    "contactEmailWhy": "petite entreprise (6 à 9 salariés)"
   },
@@ -4458,7 +4436,8 @@
    "viaPlatform": false,
    "recruiterWhy": "l'annonce indique un recrutement pour un client",
    "reference": null,
-   "summary": "Fort de plus de 30 ans d'expertise, le Groupe accompagne plus de 6 000 clients grâce à ses 11 agences réparties en France et dans les DOM. Dans le cadre de son organisation et de son développement commercial, notre client recherche un…"
+   "summary": "Ce poste de Responsable d'Agence vise à accompagner le développement commercial d'un acteur du conseil aux entreprises. L'activité porte sur l'optimisation de la performance financière, fiscale et sociale. Le profil attendu n'est pas détaillé.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5983361201",
@@ -4499,7 +4478,8 @@
    "viaPlatform": false,
    "recruiterWhy": "le site de l'annonceur présente un cabinet de recrutement",
    "reference": null,
-   "summary": "CDG Conseil est un cabinet leader dans le recrutement dans le secteur de la santé. Nous recherchons un(e) Responsable Développement Commercial. Le poste bénéficie d'une réelle autonomie et rattaché directement à la Direction Générale."
+   "summary": "Le Responsable Développement Commercial accélère et structure le développement d'une école du secteur de la santé. Rattaché à la Direction Générale, le poste offre une réelle autonomie. Le profil attendu n'est pas mentionné.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5990424741",
@@ -4545,7 +4525,8 @@
    "viaPlatform": false,
    "recruiterWhy": "employeur direct",
    "reference": null,
-   "summary": "N4Group est le leader sur le marché de la nutrition sportive et de la santé. Dans le cadre du développement de son enseigne Fitnessboutique, le groupe souhaite développer sa présence en Espagne."
+   "summary": "Ce poste consiste à lancer les plateformes e-commerce pour développer la présence de l'enseigne en Espagne. Le profil recherché est un expert du digital passionné par la conversion. Aucun avantage spécifique n'est mentionné.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5990424422",
@@ -4587,7 +4568,8 @@
    "viaPlatform": false,
    "recruiterWhy": "employeur direct",
    "reference": null,
-   "summary": "Sa mission est de contribuer à l'atteinte des objectifs Bâtiment France par les actions suivantes : 1.GESTION DE LA RELATION CLIENT ET ANIMATION DU PORTEFEUILLE CLIENTS Administration et qualité de la base CRM - Être garant de …"
+   "summary": "Rattaché au Pôle Support Ventes, le candidat accompagne les clients et chargés d'affaires du secteur retail. La mission comprend notamment la gestion de la relation client et la tenue de la base CRM. Le profil n'est pas décrit.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5979647047",
@@ -4675,7 +4657,8 @@
    "viaPlatform": false,
    "recruiterWhy": "employeur direct",
    "reference": null,
-   "summary": "Entreprise : 'Fidérim Lyon Anvers, est un véritable acteur de l'emploi local : une équipe accueillante, experte et réactive qui est à votre écoute, nous avons pour objectif de vous accompagner dans votre parcours professionnel."
+   "summary": "Ce poste de Consultant en recrutement chez Fidérim allie recrutement et développement commercial. Il s'adresse à une personne aimant le contact humain. L'entreprise indique étudier toutes les candidatures dans le cadre de sa politique diversité.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5990505301",
@@ -4716,7 +4699,8 @@
    "viaPlatform": false,
    "recruiterWhy": "l'annonce indique un recrutement pour un client",
    "reference": null,
-   "summary": "Entreprise : Agixis - Société de conseil et d'expertise IT, spécialisée dans la santé, l'IoT et l'industrie 4.0 ainsi que la transformation digitale. Chez Agixis, nous sommes des Agicien·nes passionné·e·s qui accompagnons nos clients dans la création de services numériques à fort impact."
+   "summary": "Ce poste s'adresse à un développeur fullstack maîtrisant PHP, Laravel et Vue.js chez Agixis. La mission implique de concevoir des solutions numériques performantes et robustes pour divers secteurs. Le profil complet n'est pas précisé.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5989859027",
@@ -4753,11 +4737,12 @@
     "label": "Salaire annuel non indiqué",
     "known": false
    },
-   "viaAgency": false,
+   "viaAgency": true,
    "viaPlatform": false,
-   "recruiterWhy": "employeur direct",
+   "recruiterWhy": "le site de l'annonceur présente un cabinet de recrutement",
    "reference": "2594439",
-   "summary": "Ref 2594439 | Date: 4 Déc 2026 ALBEDIS est un partenaire de recrutement suisse de premier plan, spécialisé dans la mise en relation entre talents et entreprises à travers un large éventail de secteurs, des postes de support jusqu'aux fonctions de direction."
+   "summary": "Albedis recrute un NGP Program & Business Operations Manager basé dans le canton de Genève. L'extrait présente uniquement l'activité du cabinet de recrutement sans préciser les missions ni le profil attendu.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5990505460",
@@ -4799,7 +4784,8 @@
    "viaPlatform": true,
    "recruiterWhy": "publiée sur un site d'annonces, employeur non nommé",
    "reference": null,
-   "summary": "Description du poste : Rattaché(e) à la direction commerciale, vous êtes responsable du développement de votre activité sur votre secteur géographique."
+   "summary": "Ce poste d'ingénieur commercial consiste à développer l'activité et le chiffre d'affaires sur un secteur géographique dédié. Vous déployez un plan d'action commercial, fidélisez le portefeuille clients et prenez en charge des projets de modernisation.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5986285709",
@@ -4841,7 +4827,8 @@
    "viaPlatform": false,
    "recruiterWhy": "employeur direct",
    "reference": null,
-   "summary": "Rattaché(e) à la direction commerciale, vous êtes responsable du développement de votre activité sur votre secteur géographique. À ce titre, vos principales responsabilités sont les suivantes : - Développer les projets de modernisation : prendre en charge les projets de transformation et de remplacement complet …"
+   "summary": "En tant qu'ingénieur commercial, vous assurez le développement du chiffre d'affaires et la fidélisation de votre portefeuille clients. Vos missions consistent à déployer un plan d'action commercial et à piloter les projets de modernisation et de transformation.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5979650358",
@@ -4887,7 +4874,8 @@
    "viaPlatform": false,
    "recruiterWhy": "l'annonce indique un recrutement pour un client",
    "reference": null,
-   "summary": "Domino RH recrute son futur Chargé de Recrutement passionné et dynamique pour rejoindre notre équipe en pleine expansion au sein de notre agence Domino Missions (logistique). Vous serez en relation permanente avec les intérimaires."
+   "summary": "Ce poste de chargé de recrutement consiste à accueillir les clients, identifier leurs besoins et être en relation permanente avec les intérimaires. L'entreprise recherche une personne passionnée et dynamique pour intégrer l'équipe en pleine expansion de l'agence.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5984705538",
@@ -4934,7 +4922,8 @@
    "viaPlatform": false,
    "recruiterWhy": "employeur direct",
    "reference": null,
-   "summary": "Rattaché·e au Responsable de Secteur et avec le support d'un·e chargé·e de recrutement, vous assurez la création et le pilotage global de votre agence, en vous appuyant sur les outils et les fonctions support du groupe. Dans ce contexte, vos missions consistent notamment à : Management Encadrer, anime…"
+   "summary": "Le poste consiste à créer, piloter et développer une agence d'intérim tout en garantissant sa performance financière. Vous encadrez votre équipe, assurez le développement commercial et veillez à la qualité de service avec l'appui des fonctions support.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5990187776",
@@ -4980,7 +4969,8 @@
    "viaPlatform": false,
    "recruiterWhy": "l'annonce indique un recrutement pour un client",
    "reference": null,
-   "summary": "A propos de notre client Notre client, société, basée à Lyon , recherche un Consultant en Recrutement F/H pour un poste en intérim de 3 mois."
+   "summary": "Ce poste de consultant en recrutement en intérim de 3 mois implique l'analyse des besoins, le sourcing et la sélection des candidats. Le profil recherché possède un niveau Bac+2, fait preuve de rigueur et compte 5 ans d'expérience en recrutement technique.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5989968200",
@@ -5021,7 +5011,8 @@
    "viaPlatform": false,
    "recruiterWhy": "cabinet / agence de recrutement connu",
    "reference": null,
-   "summary": "Rattaché(e) à l'équipe Recrutement Techniciens, vous prenez en charge un portefeuille de recrutements en autonomie et intervenez sur l'ensemble du processus, de l'analyse du besoin jusqu'à l'intégration des candidats."
+   "summary": "Ce poste de consultant en recrutement consiste à piloter un portefeuille de recrutements de techniciens en autonomie, du besoin jusqu'à l'intégration. Vous définissez une stratégie de recherche et accompagnez les managers opérationnels dans leurs embauches.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5991132901",
@@ -5067,7 +5058,8 @@
    "viaPlatform": false,
    "recruiterWhy": "cabinet / agence de recrutement connu",
    "reference": null,
-   "summary": "Rattaché(e) à l'équipe Recrutement Techniciens, vous prenez en charge un portefeuille de recrutements en autonomie et intervenez sur l'ensemble du processus, de l'analyse du besoin jusqu'à l'intégration des candidats."
+   "summary": "Rattaché à l'équipe Recrutement Techniciens, vous gérez les recrutements en autonomie de l'analyse du besoin jusqu'à l'intégration des candidats. Vous accompagnez les managers opérationnels tout en respectant les délais et la qualité des embauches.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5989223833",
@@ -5108,7 +5100,8 @@
    "viaPlatform": false,
    "recruiterWhy": "cabinet / agence de recrutement connu",
    "reference": null,
-   "summary": "Nous recherchons pour notre cabinet situé à Lyon 9ème, Un Consultant en recrutement Comptabilité/Audit/Finance H/F. Rattaché(e) au dirigeant, vous aurez à la fois pour responsabilité, le développement et le suivi de votre portefeuille client, ainsi que le recrutement / entretiens des candidats."
+   "summary": "Ce poste de consultant en recrutement consiste à gérer vos processus de A à Z au sein d'une équipe à taille humaine. Vous assurez le développement et le suivi d'un portefeuille clients ainsi que la sélection et l'entretien des candidats.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5983365383",
@@ -5155,7 +5148,8 @@
    "viaPlatform": false,
    "recruiterWhy": "l'annonce indique un recrutement pour un client",
    "reference": null,
-   "summary": "Notre client est un grand groupe international spécialisé dans la vente d’équipements à destination des professionnels du bâtiment et de l’industrie. Composé de plus de 14 000 collaborateurs et réalisant un chiffre d’affaires de 4 milliards d’euros, il s’impose comme un acteur solide et incontournable de son marché."
+   "summary": "Ce poste de développeur back-end s'inscrit dans le développement et l'amélioration continue d'une plateforme e-commerce B2B internationale. L'opportunité est proposée au sein d'un grand groupe solide spécialisé dans la vente d'équipements pour l'industrie et le bâtiment.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5983191130",
@@ -5201,7 +5195,8 @@
    "viaPlatform": false,
    "recruiterWhy": "l'annonce indique un recrutement pour un client",
    "reference": null,
-   "summary": "Les responsabilités incluent : - Développer et maintenir des applications web basées sur le …"
+   "summary": "Ce poste de développeur PHP Symfony, à pourvoir immédiatement, consiste principalement à développer et maintenir des applications web. La mission s'exerce pour le compte d'un client intervenant sur de multiples secteurs d'activité.",
+   "summaryAi": true
   },
   {
    "id": "adzuna-5983191129",
@@ -5257,7 +5252,7 @@
    "location": "Genf, Genf, Schweiz",
    "remote": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/angeheuert-gmbh/senior-sales-manager-tech-scale-up-mwd-genf-391093",
-   "description": "Du willst Sales mit Impact & eine Mission mit Mehrwert? \n Dann werde zur Speerspitze unserer Expansion in der Schweiz. \n Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. \n Bereits heute ist das digitale Parksystem an über 500 Standorten im DACH-Raum etabliert . Jetzt soll die Expansion in der Schweiz gezielt vorangetrieben werden. \n Als (Senior) Sales Manager (m|w|d) identifizierst du Geschäftspotenziale in der Deutschschweiz, gewinnst neue Kunden & steuerst den gesamten Sales Cycle von Erstkontakt bis Abschluss. \n Schranken, Tickets & Parkscheiben waren gestern. Jetzt kommt Parken 2.0. 🚗📲 \n\n 🏅 DEINE BENEFITS:\n\n • 100 % Remote: Flexible Arbeit von überall innerhalb der Schweiz \n\n • Gestaltungsfreiheit: Eigene Vertriebsstrategie, flexible Tagesplanung & Raum für deine Ideen \n\n • Zusätzliche Mobilitätspauschale: Monatlich 1.000 CHF Autospesen \n\n • 28 Urlaubstage: Zeit für Reisen, Erholung & alles, was dir wichtig ist \n\n • EU Workation: Arbeiten, wo andere Urlaub machen \n\n • Moderner Arbeitsplatz: Hochwertiges Apple Equipment & Handy \n\n • Weiterentwicklung: Umfangreiche interne Trainings & individuelle Entwicklung \n\n • Zusatzleistungen: Essenszuschuss & exklusive Corporate Benefits \n\n • Sicherer Arbeitsplatz: Etablierte Kundenbasis, stabiles Wachstum & langfristige Perspektive \n\n • Nachhaltige Mission: Dein Beitrag für smartere Mobilität & effizient genutzten Parkraum \n\n • Attraktive Vergütung: \n\n - Midlevel: Fixgehalt ab 70.000 CHF \n- Seniorlevel: Fixgehalt ab 80.000 CHF \n • Ungedeckelte Provision: Bei Zielerreichung ca. 40.000 bis 60.000 CHF jährlich mit Potenzial nach oben \n\n 🧩 DEINE AUFGABEN: \n\n Als (Senior) Sales Executive Schweiz verantwortest du den weiteren Aufbau des Schweizer Marktes & gewinnst eigenständig neue Kunden für eine digitale SaaS Full Service Lösung im Mobilitätsumfeld. \nZu deiner Zielgruppe zählen z.B. Einzelhandel, Kliniken, Kommunen & Tourismusbetriebe . \n Das bedeutet konkret: \n\n • Marktentwicklung: Identifikation neuer Geschäftspotenziale, Aufbau deines Kunden- & Partnernetzwerks \n\n • Business Development: Aktive Mitgestaltung der Vertriebsstrategie für die Schweiz \n\n • Akquise: Eigenständige Ansprache potenzieller Kunden sowie Bearbeitung qualifizierter Leads aus dem SDR Team \n\n • Full Cycle Sales: Verantwortung für Beratung, Angebot, Verhandlung & Vertragsabschluss über den gesamten Sales Prozess hinweg \n\n • Consultative Selling: Beratung zu digitalen Lösungen, technischen Konzepten, Vertragsmodellen, Ausschreibungen & individuellen Kundenanforderungen \n\n • Außendienst: Persönliche Kundentermine in der gesamten Schweiz mit rund 30% selbst planbarer Reisetätigkeit \n\n • Zusammenarbeit: Enge Abstimmung mit SDR, Sales & Strategy für eine optimale Umsetzung gewonnener Projekte \n\n • Vertriebserfahrung: Mind. 2 Jahre Erfahrung im aktiven B2B Vertrieb, für Senior Profile mind. 5 Jahre - gerne im SaaS Bereich \n\n • Hunter Mentalität: Nachweisbare Erfahrung in der aktiven Neukundengewinnung & Freude daran, neue Geschäftsmöglichkeiten selbst zu erschließen \n\n • Sprachen: Französisch auf C2 Niveau & mind. B2 Deutsch ODER Schweizerdeutsch auf C2 Niveau \n\n • Digitalaffinität: Begeisterung für digitale Produkte & erklärungsbedürftige Lösungen \n\n • Reisebereitschaft: Lust auf regelmäßige Kundentermine in der gesamten Schweiz \n\n • Bestehende Arbeitsberechtigung für die Schweiz \n\n Digitales, innovatives Produkt. Echte Nachfrage. Viel Freiheit im Sales. \n Interessiert? Dann schick uns deinen Lebenslauf & erfahre in einem kurzen, unverbindlichen Telefonat mehr zu Gehalt, Arbeitgeber & Team \n\n Find Jobs in Switzerland on Arbeitnow",
+   "description": "Du willst Sales mit Impact & eine Mission mit Mehrwert? \n Dann werde zur Speerspitze unserer Expansion in der Schweiz. \n Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. \n Bereits heute ist das digitale Parksystem an über 500 Standorten im DACH-Raum etabliert . Jetzt soll die Expansion in der Schweiz gezielt vorangetrieben werden. \n Als (Senior) Sales Manager (m|w|d) identifizierst du Geschäftspotenziale in der Deutschschweiz, gewinnst neue Kunden & steuerst den gesamten Sales Cycle von Erstkontakt bis Abschluss. \n Schranken, Tickets & Parkscheiben waren gestern. Jetzt kommt Parken 2.0. 🚗📲 \n\n 🏅 DEINE BENEFITS:\n\n • 100 % Remote: Flexible Arbeit von überall innerhalb der Schweiz \n\n • Gestaltungsfreiheit: Eigene Vertriebsstrategie, flexible Tagesplanung & Raum für deine Ideen \n\n • Zusätzliche Mobilitätspauschale: Monatlich 1.000 CHF Autospesen \n\n • 28 Urlaubstage: Zeit für Reisen, Erholung & alles, was dir wichtig ist \n\n • EU Workation: Arbeiten, wo andere Urlaub machen \n\n • Moderner Arbeitsplatz: Hochwertiges Apple Equipment & Handy \n\n • Weiterentwicklung: Umfangreiche interne Trainings & individuelle Entwicklung \n\n • Zusatzleistungen: Essenszuschuss & exklusive Corporate Benefits \n\n • Sicherer Arbeitsplatz: Etablierte Kundenbasis, stabiles Wachstum & langfristige Perspektive \n\n • Nachhaltige Mission: Dein Beitrag für smartere Mobilität & effizient genutzten Parkraum \n\n • Attraktive Vergütung: \n\n - Midlevel: Fixgehalt ab 70.000 CHF \n- Seniorlevel: Fixgehalt ab 80.000 CHF \n • Ungedeckelte Provision: Bei Zielerreichung ca. 40.000 bis 60.000 CHF jährlich mit Potenzial nach oben \n\n 🧩 DEINE AUFGABEN: \n\n Als (Senior) Sales Executive Schweiz verantwortest du den weiteren Aufbau des Schweizer Marktes & gewinnst eigenständig neue Kunden für eine digitale SaaS Full Service Lösung im Mobilitätsumfeld. \nZu deiner Zielgruppe zählen z.B. Einzelhandel, Kliniken, Kommunen & Tourismusbetriebe . \n Das bedeutet konkret: \n\n • Marktentwicklung: Identifikation neuer Geschäftspotenziale, Aufbau deines Kunden- & Partnernetzwerks \n\n • Business Development: Aktive Mitgestaltung der Vertriebsstrategie für die Schweiz \n\n • Akquise: Eigenständige Ansprache potenzieller Kunden sowie Bearbeitung qualifizierter Leads aus dem SDR Team \n\n • Full Cycle Sales: Verantwortung für Beratung, Angebot, Verhandlung & Vertragsabschluss über den gesamten Sales Prozess hinweg \n\n • Consultative Selling: Beratung zu digitalen Lösungen, technischen Konzepten, Vertragsmodellen, Ausschreibungen & individuellen Kundenanforderungen \n\n • Außendienst: Persönliche Kundentermine in der gesamten Schweiz mit rund 30% selbst planbarer Reisetätigkeit \n\n • Zusammenarbeit: Enge Abstimmung mit SDR, Sales & Strategy für eine optimale Umsetzung gewonnener Projekte \n\n • Vertriebserfahrung: Mind. 2 Jahre Erfahrung im aktiven B2B Vertrieb, für Senior Profile mind. 5 Jahre - gerne im SaaS Bereich \n\n • Hunter Mentalität: Nachweisbare Erfahrung in der aktiven Neukundengewinnung & Freude daran, neue Geschäftsmöglichkeiten selbst zu erschließen \n\n • Sprachen: Französisch auf C2 Niveau & mind. B2 Deutsch ODER Schweizerdeutsch auf C2 Niveau \n\n • Digitalaffinität: Begeisterung für digitale Produkte & erklärungsbedürftige Lösungen \n\n • Reisebereitschaft: Lust auf regelmäßige Kundentermine in der gesamten Schweiz \n\n • Bestehende Arbeitsberechtigung für die Schweiz \n\n Digitales, innovatives Produkt. Echte Nachfrage. Viel Freiheit im Sales. \n Interessiert? Dann schick uns deinen Lebenslauf & erfahre in einem kurzen, unverbindlichen Telefonat mehr zu Gehalt, Arbeitgeber & Team \n\n Find more English Speaking Jobs in Switzerland on Arbeitnow",
    "contactEmail": null,
    "contract": "Mid, fulltime permanent",
    "salary": "",

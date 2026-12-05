@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-05T19:30:48.108Z",
+  "startedAt": "2026-12-05T23:11:28.919Z",
   "sources": {
     "arbeitnow": "900 offres",
     "remotive": "90 offres",
@@ -9,29 +9,29 @@
     "laBonneBoite": "314 entreprises"
   },
   "summaries": "40 résumés IA",
-  "finishedAt": "2026-12-05T19:36:40.982Z",
+  "finishedAt": "2026-12-05T23:15:37.299Z",
   "fetched": 1871,
-  "unique": 1544,
-  "kept": 155,
+  "unique": 1594,
+  "kept": 154,
   "zones": {
     "autres": {
-      "trouvees": 817,
+      "trouvees": 863,
       "retenues": 0,
       "exclues": {
-        "aucun mot obligatoire": 118,
-        "note < 75": 817,
-        "lieu hors zone": 628,
-        "mot exclu dans le titre": 71
+        "lieu hors zone": 672,
+        "note < 75": 863,
+        "mot exclu dans le titre": 75,
+        "aucun mot obligatoire": 116
       }
     },
     "Lyon": {
       "trouvees": 440,
-      "retenues": 110,
+      "retenues": 109,
       "exclues": {
         "lieu hors zone": 74,
-        "mot exclu dans le titre": 38,
+        "mot exclu dans le titre": 39,
         "offre trop ancienne": 10,
-        "aucun mot obligatoire": 23
+        "aucun mot obligatoire": 22
       }
     },
     "Genève": {
@@ -44,16 +44,16 @@
       }
     },
     "Haute-Savoie": {
-      "trouvees": 250,
+      "trouvees": 254,
       "retenues": 19,
       "exclues": {
         "mot exclu dans le titre": 41,
         "lieu hors zone": 3,
-        "aucun mot obligatoire": 31,
+        "aucun mot obligatoire": 33,
         "offre trop ancienne": 15
       }
     }
   },
-  "prospection": "40 entreprises examinées, 2 nouvelles adresses ; 34 offres et 47 entreprises joignables par e-mail",
+  "prospection": "40 entreprises examinées, 0 nouvelles adresses ; 33 offres et 47 entreprises joignables par e-mail",
   "reponses": "7 réponse(s) suivie(s)"
 }

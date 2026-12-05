@@ -1,5 +1,12 @@
 [
  {
+  "title": "VP Infrastructure",
+  "company": "Arkane Cloud",
+  "location": "Lyon",
+  "score": 18,
+  "why": "note 18 < 75"
+ },
+ {
   "title": "CENTRALE LYON - Doctorat : « stabilité dans les conditions d'Interaction Rotor-Stator (IRS)»",
   "company": "CENTRALE LYON",
   "location": "Ecully, Auvergne-Rhône-Alpes, France",
@@ -50,7 +57,7 @@
  },
  {
   "title": "Ingénieur Commercial Industrie (H/F) (CDI)",
-  "company": "UPTOO",
+  "company": "Uptoo",
   "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
   "score": 50,
   "why": "note 50 < 75"
@@ -78,7 +85,7 @@
  },
  {
   "title": "Ingénieur commercial F/H (CDI)",
-  "company": "ACTUAL TALENT",
+  "company": "Actual Talent",
   "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
   "score": 60,
   "why": "note 60 < 75"
@@ -1400,13 +1407,6 @@
   "why": "offre trop ancienne"
  },
  {
-  "title": "AIDE SOIGNANT (F/H)",
-  "company": "Agence Appel Médical Annecy",
-  "location": "Archamps, Saint-Julien-en-Genevois",
-  "score": 4,
-  "why": "note 4 < 75"
- },
- {
   "title": "Consultant(e) Confirmé(e) Semarchy xDI H/F (IT)",
   "company": "Free-Work",
   "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
@@ -1414,25 +1414,11 @@
   "why": "aucun mot obligatoire"
  },
  {
-  "title": "CDD AIDE SOIGNANT DECEMBRE 2026 H/F",
+  "title": "ACCOMPAGNANT EDUCATIF ET SOCIAL (F/H)",
   "company": "Agence Appel Médical Annecy",
-  "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
-  "score": 0,
-  "why": "aucun mot obligatoire"
- },
- {
-  "title": "INFIRMIER DE (F/H)",
-  "company": "Agence Appel Médical Annecy",
-  "location": "Sallanches, Bonneville",
-  "score": 0,
-  "why": "aucun mot obligatoire"
- },
- {
-  "title": "MÉDECIN GÉNÉRALISTE (F/H)",
-  "company": "Conseil et Recrut Loire Auvergne",
-  "location": "Cruseilles, Saint-Julien-en-Genevois",
-  "score": 18,
-  "why": "note 18 < 75"
+  "location": "Argonay, Annecy",
+  "score": 4,
+  "why": "note 4 < 75"
  },
  {
   "title": "Charpentier H/F/X",
@@ -1514,7 +1500,7 @@
  {
   "title": "Agent Commercial en Immobilier F/H (Indépendant / Freelance)",
   "company": "Efficity",
-  "location": "Thyez, Bonneville",
+  "location": "Evian-les-Bains, Thonon-les-Bains",
   "score": 0,
   "why": "mot exclu dans le titre"
  },
@@ -1538,6 +1524,55 @@
   "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
   "score": 0,
   "why": "aucun mot obligatoire"
+ },
+ {
+  "title": "Électricien bâtiment tertiaire H/F/X",
+  "company": "Fidérim",
+  "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
+  "score": 0,
+  "why": "aucun mot obligatoire"
+ },
+ {
+  "title": "AIDE PLOMBIER CHAUFFAGISTE (F/H)",
+  "company": "RANDSTAD",
+  "location": "Argonay, Annecy",
+  "score": 0,
+  "why": "aucun mot obligatoire"
+ },
+ {
+  "title": "Maçon bancheur H/F/X",
+  "company": "Fidérim",
+  "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
+  "score": 0,
+  "why": "note 0 < 75"
+ },
+ {
+  "title": "APPROVISIONNEUR (F/H)",
+  "company": "Expectra",
+  "location": "Faverges, Annecy",
+  "score": 18,
+  "why": "note 18 < 75"
+ },
+ {
+  "title": "Peintre d'intérieur (H/F)",
+  "company": "France Travail",
+  "location": "Annemasse, Saint-Julien-en-Genevois",
+  "score": 0,
+  "why": "aucun mot obligatoire"
+ },
+ {
+  "title": "Comptable Copropriété H/F",
+  "company": "FIDERIM CONSULTING",
+  "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
+  "score": 0,
+  "why": "aucun mot obligatoire"
+ },
+ {
+  "title": "Comptable Copropriété H/F",
+  "company": "Fidérim",
+  "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
+  "score": 4,
+  "why": "note 4 < 75"
  },
  {
   "title": "Responsable d'affaires eclairage publics",
@@ -1596,13 +1631,6 @@
   "why": "mot exclu dans le titre"
  },
  {
-  "title": "Ingénieur Développement .NET / Cloud F/H (CDI)",
-  "company": "FRONIUS FRANCE",
-  "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
-  "score": 10,
-  "why": "note 10 < 75"
- },
- {
   "title": "Tech Lead .NET (H/F) - Haute-Savoie (74)",
   "company": "Ikigaï",
   "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
@@ -1641,6 +1669,13 @@
   "title": "Ingénieur Développement .NET / Cloud F/H",
   "company": "FRONIUS FRANCE",
   "location": "Annecy, Haute-Savoie",
+  "score": 10,
+  "why": "note 10 < 75"
+ },
+ {
+  "title": "Ingénieur Développement .NET / Cloud F/H (CDI)",
+  "company": "FRONIUS FRANCE",
+  "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
   "score": 10,
   "why": "note 10 < 75"
  },
@@ -2486,7 +2521,7 @@
  },
  {
   "title": "Délégué Pharmaceutique (H/F) Lyon (CDI)",
-  "company": "Michael Page",
+  "company": "MICHAEL PAGE",
   "location": "1er-Arrondissement, Lyon",
   "score": 0,
   "why": "note 0 < 75"
@@ -2633,7 +2668,7 @@
  },
  {
   "title": "Directeur Etablissement F/H (CDI)",
-  "company": "Mercato de l'emploi",
+  "company": "Mercato de l'Emploi",
   "location": "Villeurbanne, Lyon",
   "score": 0,
   "why": "note 0 < 75"
@@ -2763,40 +2798,5 @@
   "location": "Bron, Lyon",
   "score": 0,
   "why": "note 0 < 75"
- },
- {
-  "title": "Chef d'équipe (H/F)",
-  "company": "HARRY HOPE",
-  "location": "Villeurbanne, Lyon",
-  "score": 0,
-  "why": "aucun mot obligatoire"
- },
- {
-  "title": "Chef Gérant Cuisinant - Restauration Collective H/F",
-  "company": "Direct Emploi",
-  "location": "1er-Arrondissement, Lyon",
-  "score": 0,
-  "why": "note 0 < 75"
- },
- {
-  "title": "Ingénieur Service - Technicien Expert Chromatographie H/F",
-  "company": "Karpos",
-  "location": "Lyon, Rhône",
-  "score": 0,
-  "why": "note 0 < 75"
- },
- {
-  "title": "Ingénieur support IT H/F",
-  "company": "Securitas Technology",
-  "location": "Tassin-la-Demi-Lune, Lyon",
-  "score": 20,
-  "why": "note 20 < 75"
- },
- {
-  "title": "Chef gérant / Soucieu-en-Jarrest (H/F)",
-  "company": "Direct Emploi",
-  "location": "Vaugneray, Lyon",
-  "score": 0,
-  "why": "lieu hors zone (Vaugneray, Lyon)"
  }
 ]

@@ -3038,8 +3038,9 @@
     "name": "TOURNIER MACHINES A BOIS",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T20:36:49.313Z",
-    "aiTried": true
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-05T23:19:11.590Z"
   },
   "loisiralp": {
     "name": "LOISIRALP",
@@ -5264,5 +5265,172 @@
     "aiTried": true,
     "aliasesTried": true,
     "checkedAt": "2026-12-05T19:38:34.310Z"
+  },
+  "helvate sarl": {
+    "name": "Helvate Sàrl",
+    "website": "https://www.helvate.ch/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": {
+      "email": "contact@helvate.ch",
+      "source": "https://www.helvate.ch/"
+    },
+    "genericVerdict": "taille inconnue et activité hors recrutement : on préfère ne pas écrire à l'adresse générale",
+    "checkedAt": "2026-12-05T23:15:42.229Z"
+  },
+  "weperform": {
+    "name": "WePerform",
+    "website": "https://www.weperform.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [
+      "902409481"
+    ],
+    "generic": null,
+    "checkedAt": "2026-12-05T23:15:44.828Z"
+  },
+  "angeheuert gmbh": {
+    "name": "ANGEHEUERT GmbH",
+    "website": "https://angeheuert.com/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": {
+      "email": "hello@angeheuert.com",
+      "source": "https://angeheuert.com/"
+    },
+    "genericVerdict": "taille inconnue et activité hors recrutement : on préfère ne pas écrire à l'adresse générale",
+    "checkedAt": "2026-12-05T23:15:48.711Z"
+  },
+  "albedis geneve": {
+    "name": "Albedis - Genève",
+    "website": "https://www.albedis.com/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": true,
+    "sirens": [],
+    "generic": null,
+    "checkedAt": "2026-12-05T23:15:49.589Z"
+  },
+  "janvier labs": {
+    "name": "Janvier Labs",
+    "website": "https://www.janvierlabs.com/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": null,
+    "checkedAt": "2026-12-05T23:15:50.616Z"
+  },
+  "kalixens rh lyon": {
+    "name": "KALIXENS RH LYON",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-05T23:16:00.626Z"
+  },
+  "bouygues construction": {
+    "name": "Bouygues Construction",
+    "website": "https://www.bouygues.com/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [
+      "572015246",
+      "442447769"
+    ],
+    "generic": null,
+    "checkedAt": "2026-12-05T23:16:03.079Z"
+  },
+  "leyton france": {
+    "name": "Leyton France",
+    "website": "https://leyton.com/us/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": {
+      "email": "contact-us@leyton.com",
+      "source": "https://leyton.com/us/contact-us/"
+    },
+    "genericVerdict": "taille inconnue et activité hors recrutement : on préfère ne pas écrire à l'adresse générale",
+    "checkedAt": "2026-12-05T23:16:10.025Z"
+  },
+  "acepp": {
+    "name": "ACEPP",
+    "website": "https://acepp.com/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": null,
+    "checkedAt": "2026-12-05T23:16:11.094Z"
+  },
+  "fayat energies services": {
+    "name": "FAYAT ENERGIES SERVICES",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-05T23:16:16.328Z"
+  },
+  "oui care": {
+    "name": "Oui Care",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-05T23:16:29.495Z"
+  },
+  "smac": {
+    "name": "Smac",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-05T23:16:54.632Z"
+  },
+  "epitech industrie ingenierie": {
+    "name": "EPITECH Industrie & Ingénierie",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-05T23:16:59.927Z"
+  },
+  "groupement interprofessionnel europeen d assurances": {
+    "name": "Groupement Interprofessionnel Européen d'Assurances ",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-05T23:16:59.974Z"
+  },
+  "engie": {
+    "name": "ENGIE",
+    "website": "https://www.engie.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": null,
+    "checkedAt": "2026-12-05T23:17:08.491Z"
+  },
+  "equans france": {
+    "name": "Equans France",
+    "website": "https://equans.ch/de",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": null,
+    "checkedAt": "2026-12-05T23:17:13.777Z"
+  },
+  "dynaren": {
+    "name": "Dynaren",
+    "website": "https://dynaren.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": {
+      "email": "contact@dynaren.fr",
+      "source": "https://dynaren.fr/mentions-legales/"
+    },
+    "genericVerdict": "taille inconnue et activité hors recrutement : on préfère ne pas écrire à l'adresse générale",
+    "checkedAt": "2026-12-05T23:17:18.094Z"
   }
 }
