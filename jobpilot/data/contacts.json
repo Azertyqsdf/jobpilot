@@ -5432,5 +5432,114 @@
     },
     "genericVerdict": "taille inconnue et activité hors recrutement : on préfère ne pas écrire à l'adresse générale",
     "checkedAt": "2026-12-05T23:17:18.094Z"
+  },
+  "numbr": {
+    "name": "Numbr",
+    "website": "https://www.numbr.com/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": null,
+    "checkedAt": "2026-12-06T14:34:46.074Z"
+  },
+  "helpline": {
+    "name": "HELPLINE",
+    "website": "https://www.helpline.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [
+      "381983568"
+    ],
+    "generic": null,
+    "checkedAt": "2026-12-06T14:34:54.707Z"
+  },
+  "intertek france": {
+    "name": "Intertek France",
+    "website": "https://www.intertek.com/",
+    "email": "hrrecruitment.phl@intertek.com",
+    "source": "https://www.intertek.com/philippines/careers/",
+    "verified": "nom",
+    "kind": "recrutement",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": null,
+    "checkedAt": "2026-12-06T14:34:58.069Z"
+  },
+  "fitnessboutique": {
+    "name": "FitnessBoutique",
+    "website": "https://www.fitnessboutique.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": null,
+    "checkedAt": "2026-12-06T14:34:59.858Z"
+  },
+  "robert half": {
+    "name": "Robert Half",
+    "website": "https://www.roberthalf.com/fr/fr",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": true,
+    "sirens": [],
+    "generic": null,
+    "checkedAt": "2026-12-06T14:35:03.322Z"
+  },
+  "gerflor": {
+    "name": "Gerflor",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-06T14:35:08.463Z"
+  },
+  "synergie lyon tertiaire": {
+    "name": "Synergie Lyon Tertiaire",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-06T14:35:17.729Z"
+  },
+  "crit": {
+    "name": "Crit",
+    "website": "https://www.crit.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [
+      "901737312"
+    ],
+    "generic": null,
+    "checkedAt": "2026-12-06T14:35:18.844Z"
+  },
+  "seyos": {
+    "name": "Seyos",
+    "website": "https://www.seyos.eu/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": null,
+    "checkedAt": "2026-12-06T14:35:27.158Z"
+  },
+  "meogroup": {
+    "name": "MEOGROUP",
+    "website": "https://meogroup-partners.com/fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": {
+      "email": "hello@meogroup-partners.com",
+      "source": "https://meogroup-partners.com/fr/"
+    },
+    "genericVerdict": "taille inconnue et activité hors recrutement : on préfère ne pas écrire à l'adresse générale",
+    "checkedAt": "2026-12-06T14:35:29.431Z"
+  },
+  "crit lyon": {
+    "name": "CRIT LYON",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-06T14:35:39.016Z"
   }
 }
