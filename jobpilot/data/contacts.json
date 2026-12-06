@@ -5541,5 +5541,80 @@
     "reason": "site officiel introuvable",
     "v": 3,
     "checkedAt": "2026-12-06T14:35:39.016Z"
+  },
+  "spie batignolles": {
+    "name": "SPIE BATIGNOLLES",
+    "website": "https://www.spiebatignolles.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [
+      "478711161"
+    ],
+    "generic": null,
+    "checkedAt": "2026-12-06T19:34:43.058Z"
+  },
+  "andrice": {
+    "name": "ANDRICE",
+    "website": "https://andricegroup.com/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": null,
+    "checkedAt": "2026-12-06T19:34:43.205Z"
+  },
+  "otteo": {
+    "name": "Otteo",
+    "website": "https://otteo.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": true,
+    "sirens": [
+      "528295439"
+    ],
+    "generic": {
+      "email": "contact@otteo.fr",
+      "source": "https://otteo.fr/mentions-legales/"
+    },
+    "genericVerdict": "cabinet de recrutement (50+ salariés) : l'adresse est lue par les recruteurs",
+    "email": "contact@otteo.fr",
+    "source": "https://otteo.fr/mentions-legales/",
+    "kind": "contact-pertinent",
+    "why": "cabinet de recrutement (50+ salariés) : l'adresse est lue par les recruteurs",
+    "verified": "nom",
+    "checkedAt": "2026-12-06T19:34:45.590Z"
+  },
+  "fives groupe": {
+    "name": "Fives Groupe",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-06T19:34:50.375Z"
+  },
+  "equanom": {
+    "name": "EQUANOM",
+    "website": "https://equanom.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": null,
+    "checkedAt": "2026-12-06T19:34:56.011Z"
+  },
+  "vicinity": {
+    "name": "VICINITY",
+    "website": "https://namebrokers.com/vicinity/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": null,
+    "checkedAt": "2026-12-06T19:34:57.581Z"
+  },
+  "foselev": {
+    "name": "Foselev",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-06T19:35:04.757Z"
   }
 }

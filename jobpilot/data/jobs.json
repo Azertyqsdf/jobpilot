@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T14:34:44.872Z",
+ "updatedAt": "2026-12-06T19:34:36.583Z",
  "jobs": [
   {
    "tags": [
@@ -591,6 +591,51 @@
    "contactEmailSource": "https://www.aswe.fr/contact",
    "contactEmailWhy": "cabinet de recrutement : l'adresse est lue par les recruteurs",
    "summaryAi": true
+  },
+  {
+   "id": "adzuna-5990426657",
+   "source": "Adzuna",
+   "title": "Business Developer - Commercial - Activité Audits H/F",
+   "company": "Intertek France",
+   "location": "Lyon, Rhône",
+   "remote": false,
+   "url": "https://www.adzuna.fr/details/5990426657?utm_medium=api&utm_source=d81896fb",
+   "description": "Venez donner vie à la qualité et la sécurité, durablement. Au sein de la Business Line Pharma, l'activité Audits, accompagne à l'international les entreprises pharmaceutiques, cosmétiques, des dispositifs médicaux et des compléments alimentaires dans la réalisation de leurs audits qualité auprès de fournisseurs et sous-traitants conformément aux règlementations et référentiels en vigueur. Par son expertise et son réseau international d'auditeurs qualifiés, l'activité Audits contribue à l'amélio…",
+   "contactEmail": "hrrecruitment.phl@intertek.com",
+   "contract": "",
+   "salary": "",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-12-05T04:53:02Z",
+   "tags": [
+    "Unknown"
+   ],
+   "score": 88,
+   "reasons": [
+    "Compétences : Business development, Développement international",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Business development",
+    "Développement international"
+   ],
+   "status": "sent",
+   "firstSeen": "2026-12-05T14:28:58.654Z",
+   "application": "adzuna-5990426657",
+   "salaryAnnual": {
+    "label": "Salaire annuel non indiqué",
+    "known": false
+   },
+   "viaAgency": false,
+   "viaPlatform": false,
+   "recruiterWhy": "employeur direct",
+   "reference": null,
+   "summary": "Au sein de la Business Line Pharma, vous développez l'activité commerciale des audits qualité auprès d'entreprises pharmaceutiques et cosmétiques à l'international. Vous aidez à la qualification de leurs fournisseurs et sous-traitants. Le profil attendu et les avantages ne sont pas mentionnés.",
+   "summaryAi": true,
+   "contactEmailSource": "https://www.intertek.com/philippines/careers/",
+   "contactEmailWhy": "adresse de recrutement"
   },
   {
    "id": "adzuna-5988942583",
@@ -1593,7 +1638,7 @@
    "company": "Talents Executive",
    "location": "1er-Arrondissement, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5991273712?se=2AZZu4Hx8RGcRJXzHLkxvg&utm_medium=api&utm_source=d81896fb&v=9E314CE6F96C9019A771FA376D357EB1A780C50E",
+   "url": "https://www.adzuna.fr/land/ad/5991273712?se=UiKmlavx8RGs1IngMokqRA&utm_medium=api&utm_source=d81896fb&v=9E314CE6F96C9019A771FA376D357EB1A780C50E",
    "description": "Talents Executive est le cabinet de recrutement du Top Management et du Middle Management. Nous avons pour vocation d'accompagner les entreprises dans la recherche de leurs collaborateurs clés (cadres, cadres dirigeants et experts) sur l'ensemble de leurs fonctions support?: Finance, Ressources Humaines, Juridique, Paie, Marketing / Communication, Achats / Supply Chain. Notre client est un groupe français intervenant dans un environnement technique et BtoB, présent en France et à l'internationa…",
    "contactEmail": "contact@talentsexecutive.fr",
    "contract": "permanent",
@@ -1724,49 +1769,6 @@
    "reference": null,
    "summary": "Ce poste de Responsable Commercial consiste à piloter des comptes stratégiques et participer à la stratégie commerciale en France et à l'international. Vous travaillerez en étroite collaboration avec la Direction Commerciale et les équipes techniques.",
    "summaryAi": true
-  },
-  {
-   "id": "adzuna-5984180540",
-   "source": "Adzuna",
-   "title": "Business Developer Export Europe du Nord⚡️ Piscine BtoB (H/F)",
-   "company": "PEPITE CONSEIL",
-   "location": "Lyon, Rhône",
-   "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5984180540?se=ZDRcvYHx8RGfa_juhnKznA&utm_medium=api&utm_source=d81896fb&v=AE31A08E7076B78B91AA9535B22D81A58841569A",
-   "description": "Rattaché à la Direction Commerciale Europe basée en France, au sein d'une équipe d'une 15ne de collaborateurs commerciaux, vous serez en charge d'une zone Europe du Nord (Benelux, zone DACH, Scandinavie, pays de l'est). Vos principales missions : * Suivre et développer les relations avec les grands comptes clés européens de la Piscine, * Renforcer les référencements des acteurs traditionnels du négoce piscinier, des réseaux sous enseigne, des réseaux indépendants mais également des comptes e-co…",
-   "contactEmail": null,
-   "contract": "permanent",
-   "salary": "",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-12-01T08:49:42Z",
-   "tags": [
-    "Unknown"
-   ],
-   "score": 100,
-   "reasons": [
-    "Compétences : Direction commerciale, Business development, Négociation grands comptes, Développement international",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Direction commerciale",
-    "Business development",
-    "Négociation grands comptes",
-    "Développement international"
-   ],
-   "status": "new",
-   "firstSeen": "2026-12-06T14:30:32.309Z",
-   "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
-   },
-   "viaAgency": true,
-   "viaPlatform": false,
-   "recruiterWhy": "cabinet / agence de recrutement connu",
-   "reference": null,
-   "summary": "Rattaché à la Direction Commerciale Europe basée en France, au sein d'une équipe d'une 15ne de collaborateurs commerciaux, vous serez en charge d'une zone Europe du Nord (Benelux, zone DACH, Scandinavie, pays de l'est)."
   },
   {
    "id": "adzuna-5982328080",
@@ -2001,51 +2003,6 @@
    "summaryAi": true
   },
   {
-   "id": "adzuna-5986689749",
-   "source": "Adzuna",
-   "title": "Key Account Manager F/H - Packaging cosmétique",
-   "company": "ADSEARCH",
-   "location": "Lyon, Rhône",
-   "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5986689749?se=eCLrwoHx8RG9qb63-iIL3w&utm_medium=api&utm_source=d81896fb&v=4EC78341AF23DAFCF68D6270A232CE8D2034F523",
-   "description": "En bref : Key Account Manager – Packaging Cosmétique H/F - CDI – Home office - Packaging cosmétique, injection plastique, développement commercial, grands comptes. La division Sales & Marketing de notre bureau de Lyon recherche pour son client, groupe industriel reconnu dans l’injection plastique de haute précision et spécialisé dans la conception et la fabrication de solutions d’emballage pour l’industrie cosmétique, un Key Account Manager H/F pour couvrir l’ensemble du territoire national. Da…",
-   "contactEmail": null,
-   "contract": "permanent",
-   "salary": "",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-12-02T21:07:16Z",
-   "tags": [
-    "Unknown"
-   ],
-   "score": 100,
-   "reasons": [
-    "Compétences : Business development, Management d'équipe, Négociation grands comptes, Gestion de portefeuille clients, Branding & packaging",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Business development",
-    "Management d'équipe",
-    "Négociation grands comptes",
-    "Gestion de portefeuille clients",
-    "Branding & packaging"
-   ],
-   "status": "new",
-   "firstSeen": "2026-12-05T14:28:58.654Z",
-   "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
-   },
-   "viaAgency": true,
-   "viaPlatform": false,
-   "recruiterWhy": "cabinet / agence de recrutement connu",
-   "reference": null,
-   "summary": "Ce Key Account Manager assure le développement commercial de grands comptes au niveau national pour un spécialiste de l'emballage cosmétique en injection plastique. Le poste est proposé en CDI avec du home office.",
-   "summaryAi": true
-  },
-  {
    "id": "adzuna-5990425194",
    "source": "Adzuna",
    "title": "Key Account Manager Nucléaire H/F",
@@ -2131,6 +2088,51 @@
    "recruiterWhy": "l'annonce indique un recrutement pour un client",
    "reference": null,
    "summary": "Ce Key Account Manager représente une entreprise spécialisée dans la fabrication d'emballages durables pour les secteurs agroalimentaire, chimique et pharmaceutique. La société se distingue par son engagement fort dans une démarche environnementale et sociale.",
+   "summaryAi": true
+  },
+  {
+   "id": "adzuna-5986689749",
+   "source": "Adzuna",
+   "title": "Key Account Manager F/H - Packaging cosmétique",
+   "company": "ADSEARCH",
+   "location": "Lyon, Rhône",
+   "remote": false,
+   "url": "https://www.adzuna.fr/details/5986689749?utm_medium=api&utm_source=d81896fb",
+   "description": "En bref : Key Account Manager – Packaging Cosmétique H/F - CDI – Home office - Packaging cosmétique, injection plastique, développement commercial, grands comptes. La division Sales & Marketing de notre bureau de Lyon recherche pour son client, groupe industriel reconnu dans l’injection plastique de haute précision et spécialisé dans la conception et la fabrication de solutions d’emballage pour l’industrie cosmétique, un Key Account Manager H/F pour couvrir l’ensemble du territoire national. Da…",
+   "contactEmail": null,
+   "contract": "permanent",
+   "salary": "",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-12-02T21:07:16Z",
+   "tags": [
+    "Unknown"
+   ],
+   "score": 100,
+   "reasons": [
+    "Compétences : Business development, Management d'équipe, Négociation grands comptes, Gestion de portefeuille clients, Branding & packaging",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Business development",
+    "Management d'équipe",
+    "Négociation grands comptes",
+    "Gestion de portefeuille clients",
+    "Branding & packaging"
+   ],
+   "status": "new",
+   "firstSeen": "2026-12-05T14:28:58.654Z",
+   "salaryAnnual": {
+    "label": "Salaire annuel non indiqué",
+    "known": false
+   },
+   "viaAgency": true,
+   "viaPlatform": false,
+   "recruiterWhy": "cabinet / agence de recrutement connu",
+   "reference": null,
+   "summary": "Ce Key Account Manager assure le développement commercial de grands comptes au niveau national pour un spécialiste de l'emballage cosmétique en injection plastique. Le poste est proposé en CDI avec du home office.",
    "summaryAi": true
   },
   {
@@ -2227,7 +2229,7 @@
    "company": "Talents Commerciaux",
    "location": "1er-Arrondissement, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5987176227?se=2AZZu4Hx8RGcRJXzHLkxvg&utm_medium=api&utm_source=d81896fb&v=65D2C65BDC02865DFB19B024CFB55882D682AF9F",
+   "url": "https://www.adzuna.fr/land/ad/5987176227?se=UiKmlavx8RGs1IngMokqRA&utm_medium=api&utm_source=d81896fb&v=65D2C65BDC02865DFB19B024CFB55882D682AF9F",
    "description": "Talents Commerciaux s'appuie sur l'expertise, le dynamisme et l'expérience professionnelle de son équipe pour accompagner chaque entreprise dans la recherche de son futur collaborateur commercial, et chaque candidat dans la concrétisation de ses projets professionnels. Talents Commerciaux, cabinet de recrutement spécialisé en Commerce et Marketing, vous propose régulièrement des offres d'emploi ciblées sur ces métiers. Dans le cadre d'un remplacement, notre client, distributeur de matières prem…",
    "contactEmail": "contact@talentscommerciaux.fr",
    "contract": "permanent",
@@ -2557,7 +2559,7 @@
    "company": "ADSEARCH",
    "location": "Villeurbanne, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5984182977?se=Wv-ryoHx8RGlo5GB12f8tg&utm_medium=api&utm_source=d81896fb&v=ED5ED8A2C85AA0985765374557146986D69F3346",
+   "url": "https://www.adzuna.fr/details/5984182977?utm_medium=api&utm_source=d81896fb",
    "description": "EN BREF : Consultant en Recrutement H/F - CDI - Lyon (Villeurbanne) L'ENTREPRISE Créé en 2011, Adsearch est un cabinet de recrutement multi-spécialisé comptant 130 collaborateurs dans 11 grandes villes françaises. Notre bureau de Lyon renforce aujourd'hui son pôle AEC et recrute un(e) Consultant(e) en Recrutement. VOS MISSIONS Tu rejoindra le pôle AEC composé d'une manager et des 4 consultants. -Développer et fidéliser un portefeuille client existant, identifier leurs besoins et les accompagner…",
    "contactEmail": null,
    "contract": "permanent",
@@ -2594,46 +2596,48 @@
    "summaryAi": true
   },
   {
-   "id": "adzuna-5984181008",
+   "id": "adzuna-5984181817",
    "source": "Adzuna",
-   "title": "Consultant en Recrutement Senior BTP (H/F)",
-   "company": "ADSEARCH",
-   "location": "Villeurbanne, Lyon",
+   "title": "Consultant en recrutement Life Science",
+   "company": "KARPOS RH",
+   "location": "Lyon, Rhône",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5984181008?se=Wv-ryoHx8RGlo5GB12f8tg&utm_medium=api&utm_source=d81896fb&v=2E61BF00C5DC1652897657999A59B199EE70F093",
-   "description": "- EN BREF - Consultant en Recrutement Senior BTP F/H - CDI - Villeurbanne (69) - Poste en 360° Commerce/Sourcing Le cabinet de recrutement Adsearch recherche dans le cadre de développement sa/son futur Consultant(e) en recrutement Senior BTP F/H. Poste basé à Villeurbanne. Tous les secteurs d'activité sont représentés chez ADSEARCH : Immobilier Construction, AEC, FRJ, Juridique, Commercial / Marketing, Industrie, Life Science, Supply chain / Logistique, IT, IT Contracting, Management de Transit…",
-   "contactEmail": null,
+   "url": "https://www.adzuna.fr/details/5984181817?utm_medium=api&utm_source=d81896fb",
+   "description": "Votre double mission Vous développez votre portefeuille clients et vous pilotez vos mandats de recrutement, sur les fonctions commerciales et marketing en Life Sciences. 1 · Développer • Prospecter et développer votre portefeuille de clients (PME, ETI, grands comptes) : identification de cibles, rendez-vous de découverte • Cadrer le besoin, construire la proposition commerciale et conclure les mandats • Fidéliser dans la durée : suivi de l’intégration, satisfaction, mandats récurrents • Représe…",
+   "contactEmail": "contact@karpos-rh.com",
    "contract": "permanent",
    "salary": "",
    "salaryMin": null,
    "salaryMax": null,
    "salaryPredicted": false,
    "salaryCurrency": "EUR",
-   "postedAt": "2026-12-01T08:49:46Z",
+   "postedAt": "2026-12-01T08:49:53Z",
    "tags": [
     "Unknown"
    ],
    "score": 95,
    "reasons": [
-    "Compétences : Management d'équipe, Supply chain & logistique, Recrutement",
+    "Compétences : Négociation grands comptes, Gestion de portefeuille clients, Recrutement",
     "Intitulé proche de ton profil"
    ],
    "matchedSkills": [
-    "Management d'équipe",
-    "Supply chain & logistique",
+    "Négociation grands comptes",
+    "Gestion de portefeuille clients",
     "Recrutement"
    ],
    "status": "new",
-   "firstSeen": "2026-12-06T14:30:32.309Z",
+   "firstSeen": "2026-12-06T19:30:08.322Z",
    "salaryAnnual": {
     "label": "Salaire annuel non indiqué",
     "known": false
    },
    "viaAgency": true,
    "viaPlatform": false,
-   "recruiterWhy": "l'annonce indique un recrutement pour un client",
+   "recruiterWhy": "cabinet / agence de recrutement connu",
    "reference": null,
-   "summary": "EN BREF - Consultant en Recrutement Senior BTP F/H - CDI - Villeurbanne (69) - Poste en 360° Commerce/Sourcing Le cabinet de recrutement Adsearch recherche dans le cadre de développement sa/son futur Consultant(e) en recrutement Senior BTP F/H."
+   "summary": "Votre double mission Vous développez votre portefeuille clients et vous pilotez vos mandats de recrutement, sur les fonctions commerciales et marketing en Life Sciences. 1 · Développer • Prospecter et développer votre portefeuille de clients (PME, ETI, grands comptes) : identification de cibles, rendez-vous de découver",
+   "contactEmailSource": "https://karpos-rh.com/contacter-notre-equipe/",
+   "contactEmailWhy": "petite entreprise (10 à 19 salariés)"
   },
   {
    "id": "adzuna-5988002649",
@@ -2813,7 +2817,7 @@
    "company": "MAAF",
    "location": "Annemasse, Saint-Julien-en-Genevois",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5984205260?se=YPJMmoHx8RGlo5GB12f8tg&utm_medium=api&utm_source=d81896fb&v=1F0D792C4BCD08C55BF3586D7526093ABE491787",
+   "url": "https://www.adzuna.fr/details/5984205260?utm_medium=api&utm_source=d81896fb",
    "description": "Au sein du Réseau des Agences et rattaché au Directeur Régional, nous recherchons un Responsable Commercial Territorial F/H. Contexte et spécificités : - Animation Commerciale de la Zone commerciale T23 ( départements 73 et 74) - Management d'une équipe d'une cinquantaine de collaborateurs dont 10 directeurs d'agence - Déplacements très fréquents et rattachement à l'agence d'Annemasse (département 74) Vos missions : - Décline les orientations stratégiques de sa direction en objectifs opérationn…",
    "contactEmail": null,
    "contract": "permanent",
@@ -2938,55 +2942,13 @@
    "summaryAi": true
   },
   {
-   "id": "adzuna-5979875024",
-   "source": "Adzuna",
-   "title": "Commercial terrain B2B (H/F)",
-   "company": "Doctolib",
-   "location": "Annecy, Haute-Savoie",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5979875024?utm_medium=api&utm_source=d81896fb",
-   "description": "Vos missions dans l'équipe commerciale La santé est l'une des choses les plus précieuses que nous ayons. Or, les soignants manquent parfois de temps et de moyens pour mener leur mission à bien. Chez Doctolib, nous voulons améliorer leur quotidien grâce à des services efficaces et innovants. Nos technologies les aident à réduire les tâches administratives pour libérer du temps médical, mieux soigner leurs patients, gagner en visibilité et développer leur activité. En tant que Business Developer,…",
-   "contactEmail": null,
-   "contract": "full_time",
-   "salary": "",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-11-26T18:04:39Z",
-   "tags": [
-    "Unknown"
-   ],
-   "score": 88,
-   "reasons": [
-    "Compétences : Business development, Prospection B2B",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Business development",
-    "Prospection B2B"
-   ],
-   "status": "new",
-   "firstSeen": "2026-12-05T19:30:48.108Z",
-   "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
-   },
-   "viaAgency": false,
-   "viaPlatform": false,
-   "recruiterWhy": "employeur direct",
-   "reference": null,
-   "summary": "En tant que Business Developer terrain B2B, vous promouvez des solutions technologiques innovantes auprès des professionnels de santé. Votre mission vise à alléger leurs tâches administratives et à développer leur activité médicale.",
-   "summaryAi": true
-  },
-  {
    "id": "adzuna-5981883464",
    "source": "Adzuna",
    "title": "Directeur Commercial h/f (CDI)",
-   "company": "Co-Efficience",
+   "company": "CO-EFFICIENCE",
    "location": "Ecully, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5981883464?se=LK0uuYHx8RGfa_juhnKznA&utm_medium=api&utm_source=d81896fb&v=46D05F128EBDE3CC8FB79F4434D21C6D8605B7E2",
+   "url": "https://www.adzuna.fr/land/ad/5981883464?se=ftyPk6vx8RG_qMP4s6a5rA&utm_medium=api&utm_source=d81896fb&v=46D05F128EBDE3CC8FB79F4434D21C6D8605B7E2",
    "description": "80 commerciaux, 4 managers, plusieurs Business Units et une ambition forte : franchir un nouveau cap de croissance. Je recherche un Directeur Commercial H/F pour accompagner le développement d'un éditeur français de logiciels SaaS, rentable, solidement implanté sur ses marchés et disposant d'un portefeuille conséquent de clients TPE. L'entreprise dispose de véritables atouts commerciaux. Elle souhaite aujourd'hui aller plus loin en créant une direction commerciale transverse, après plusieurs an…",
    "contactEmail": null,
    "contract": "permanent",
@@ -3463,7 +3425,7 @@
    "company": "Mercato de l'Emploi",
    "location": "1er-Arrondissement, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5988195263?se=2AZZu4Hx8RGcRJXzHLkxvg&utm_medium=api&utm_source=d81896fb&v=B5A55904B9956DCEFD7B137A9B9A083FE4474965",
+   "url": "https://www.adzuna.fr/land/ad/5988195263?se=UiKmlavx8RGs1IngMokqRA&utm_medium=api&utm_source=d81896fb&v=B5A55904B9956DCEFD7B137A9B9A083FE4474965",
    "description": "Notre client est une entreprise à taille humaine, spécialisée dans la commercialisation de solutions, de machines et d'équipements techniques destinés aux professionnels des secteurs du recyclage des matériaux, des carrières, des travaux publics, de l'industrie minérale et des cimenteries. Forte d'une solide expertise technique et d'une connaissance approfondie de son marché, l'entreprise s'appuie sur une organisation opérationnelle expérimentée et une approche de proximité avec ses clients. El…",
    "contactEmail": null,
    "contract": "permanent",
@@ -3672,50 +3634,6 @@
    "reference": null,
    "summary": "Membre du Codir rattaché à la Directrice Générale, vous définissez et déployez la stratégie commerciale. Vous analysez le marché puis ciblez compagnies d'assurance et cabinets d'experts. Le profil recherché n'est pas indiqué.",
    "summaryAi": true
-  },
-  {
-   "id": "adzuna-5990426657",
-   "source": "Adzuna",
-   "title": "Business Developer - Commercial - Activité Audits H/F",
-   "company": "Intertek France",
-   "location": "Lyon, Rhône",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5990426657?utm_medium=api&utm_source=d81896fb",
-   "description": "Venez donner vie à la qualité et la sécurité, durablement. Au sein de la Business Line Pharma, l'activité Audits, accompagne à l'international les entreprises pharmaceutiques, cosmétiques, des dispositifs médicaux et des compléments alimentaires dans la réalisation de leurs audits qualité auprès de fournisseurs et sous-traitants conformément aux règlementations et référentiels en vigueur. Par son expertise et son réseau international d'auditeurs qualifiés, l'activité Audits contribue à l'amélio…",
-   "contactEmail": "hrrecruitment.phl@intertek.com",
-   "contract": "",
-   "salary": "",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-12-05T04:53:02Z",
-   "tags": [
-    "Unknown"
-   ],
-   "score": 88,
-   "reasons": [
-    "Compétences : Business development, Développement international",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Business development",
-    "Développement international"
-   ],
-   "status": "new",
-   "firstSeen": "2026-12-05T14:28:58.654Z",
-   "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
-   },
-   "viaAgency": false,
-   "viaPlatform": false,
-   "recruiterWhy": "employeur direct",
-   "reference": null,
-   "summary": "Au sein de la Business Line Pharma, vous développez l'activité commerciale des audits qualité auprès d'entreprises pharmaceutiques et cosmétiques à l'international. Vous aidez à la qualification de leurs fournisseurs et sous-traitants. Le profil attendu et les avantages ne sont pas mentionnés.",
-   "summaryAi": true,
-   "contactEmailSource": "https://www.intertek.com/philippines/careers/",
-   "contactEmailWhy": "adresse de recrutement"
   },
   {
    "id": "adzuna-5990424423",
@@ -4170,7 +4088,7 @@
    "company": "Talents Executive",
    "location": "1er-Arrondissement, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5987176226?se=2AZZu4Hx8RGcRJXzHLkxvg&utm_medium=api&utm_source=d81896fb&v=E623869E38D72814F2588C22248813230AC70C24",
+   "url": "https://www.adzuna.fr/land/ad/5987176226?se=UiKmlavx8RGs1IngMokqRA&utm_medium=api&utm_source=d81896fb&v=E623869E38D72814F2588C22248813230AC70C24",
    "description": "Talents Executive (Groupe Linking Talents) est un cabinet de recrutement qui a pour vocation d'accompagner les entreprises dans la recherche de leurs cadres sur l'ensemble des fonctions support : Finance, Ressources Humaines, Juridique, Paie, Marketing / Communication ou encore Achats / Supply. Notre client, leader national dans le secteur du bâtiment, recherche un(e) Responsable Commercial (H/F) basé dans le secteur Lyonnais (69) en CDI. En tant que Responsable Commercial, vous êtes chargé de …",
    "contactEmail": "contact@talentsexecutive.fr",
    "contract": "permanent",
@@ -4214,7 +4132,7 @@
    "company": "Talents Commerciaux",
    "location": "Villeurbanne, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5987176189?se=2AZZu4Hx8RGcRJXzHLkxvg&utm_medium=api&utm_source=d81896fb&v=090C439E6AA14635CACDA363A68F2281FF0BEB61",
+   "url": "https://www.adzuna.fr/land/ad/5987176189?se=UiKmlavx8RGs1IngMokqRA&utm_medium=api&utm_source=d81896fb&v=090C439E6AA14635CACDA363A68F2281FF0BEB61",
    "description": "Talents Commerciaux s'appuie sur l'expertise, le dynamisme et l'expérience professionnelle de son équipe pour accompagner chaque entreprise dans la recherche de son futur collaborateur commercial, et chaque candidat dans la concrétisation de ses projets professionnels. Talents Commerciaux, cabinet de recrutement spécialisé en Commerce et Marketing, vous propose régulièrement des offres d'emploi ciblées sur ces métiers. Notre client, acteur spécialisé dans la vente de services en assurance santé…",
    "contactEmail": "contact@talentscommerciaux.fr",
    "contract": "permanent",
@@ -4735,6 +4653,48 @@
    "summaryAi": true
   },
   {
+   "id": "adzuna-5989968200",
+   "source": "Adzuna",
+   "title": "Consultant en Recrutement H/F",
+   "company": "Crit",
+   "location": "Lyon, Rhône",
+   "remote": false,
+   "url": "https://www.adzuna.fr/details/5989968200?utm_medium=api&utm_source=d81896fb",
+   "description": "Rattaché(e) à l'équipe Recrutement Techniciens, vous prenez en charge un portefeuille de recrutements en autonomie et intervenez sur l'ensemble du processus, de l'analyse du besoin jusqu'à l'intégration des candidats. Vous accompagnez les managers dans leurs recrutements tout en veillant au respect des délais et de la qualité des embauches. Vos principales missions seront : - Analyser les besoins en recrutement en lien avec les managers opérationnels ; - Définir et mettre en oeuvre une stratégi…",
+   "contactEmail": null,
+   "contract": "contract",
+   "salary": "",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-12-04T21:12:30Z",
+   "tags": [
+    "Unknown"
+   ],
+   "score": 83,
+   "reasons": [
+    "Compétences : Gestion de portefeuille clients, Recrutement",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Gestion de portefeuille clients",
+    "Recrutement"
+   ],
+   "status": "new",
+   "firstSeen": "2026-12-04T23:52:22.948Z",
+   "salaryAnnual": {
+    "label": "Salaire annuel non indiqué",
+    "known": false
+   },
+   "viaAgency": true,
+   "viaPlatform": false,
+   "recruiterWhy": "cabinet / agence de recrutement connu",
+   "reference": null,
+   "summary": "Ce poste de consultant en recrutement consiste à piloter un portefeuille de recrutements de techniciens en autonomie, du besoin jusqu'à l'intégration. Vous définissez une stratégie de recherche et accompagnez les managers opérationnels dans leurs embauches.",
+   "summaryAi": true
+  },
+  {
    "id": "adzuna-5990187776",
    "source": "Adzuna",
    "title": "Consultant en Recrutement F/H",
@@ -4872,48 +4832,6 @@
    "recruiterWhy": "cabinet / agence de recrutement connu",
    "reference": null,
    "summary": "Rattaché à l'équipe Recrutement Techniciens, vous gérez les recrutements en autonomie de l'analyse du besoin jusqu'à l'intégration des candidats. Vous accompagnez les managers opérationnels tout en respectant les délais et la qualité des embauches.",
-   "summaryAi": true
-  },
-  {
-   "id": "adzuna-5989968200",
-   "source": "Adzuna",
-   "title": "Consultant en Recrutement H/F",
-   "company": "Crit",
-   "location": "Lyon, Rhône",
-   "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5989968200?se=Wv-ryoHx8RGlo5GB12f8tg&utm_medium=api&utm_source=d81896fb&v=F6B787B5F4D5CA211598156738B7D806407C16F5",
-   "description": "Rattaché(e) à l'équipe Recrutement Techniciens, vous prenez en charge un portefeuille de recrutements en autonomie et intervenez sur l'ensemble du processus, de l'analyse du besoin jusqu'à l'intégration des candidats. Vous accompagnez les managers dans leurs recrutements tout en veillant au respect des délais et de la qualité des embauches. Vos principales missions seront : - Analyser les besoins en recrutement en lien avec les managers opérationnels ; - Définir et mettre en oeuvre une stratégi…",
-   "contactEmail": null,
-   "contract": "contract",
-   "salary": "",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-12-04T21:12:30Z",
-   "tags": [
-    "Unknown"
-   ],
-   "score": 83,
-   "reasons": [
-    "Compétences : Gestion de portefeuille clients, Recrutement",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Gestion de portefeuille clients",
-    "Recrutement"
-   ],
-   "status": "new",
-   "firstSeen": "2026-12-04T23:52:22.948Z",
-   "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
-   },
-   "viaAgency": true,
-   "viaPlatform": false,
-   "recruiterWhy": "cabinet / agence de recrutement connu",
-   "reference": null,
-   "summary": "Ce poste de consultant en recrutement consiste à piloter un portefeuille de recrutements de techniciens en autonomie, du besoin jusqu'à l'intégration. Vous définissez une stratégie de recherche et accompagnez les managers opérationnels dans leurs embauches.",
    "summaryAi": true
   },
   {
@@ -5477,7 +5395,7 @@
    "remote": false,
    "url": "https://www.adzuna.fr/details/5990426959?utm_medium=api&utm_source=d81896fb",
    "description": "Ce qu'on vous propose ? OTTEO souhaite continuer son ascension et il ne manque plus que vous pour y contribuer ! Le projet ? Nous recherchons un(e) Business Manager pour intégrer le pôle industrie au sein notre agence Lyonnaise afin de développer le périmètre en région Rhône Alpes. L'idée de base vous tente ? Attendez de lire la suite ! Vos missions : Le développement commercial - Assurer le développement commercial de votre périmètre : prospection de nouveaux clients, détection d'opportunités …",
-   "contactEmail": null,
+   "contactEmail": "contact@otteo.fr",
    "contract": "full_time",
    "salary": "30000–55000 €",
    "salaryMin": 30000,
@@ -5509,11 +5427,13 @@
     "known": true,
     "label": "30 k–55 k € / an"
    },
-   "viaAgency": false,
+   "viaAgency": true,
    "viaPlatform": false,
-   "recruiterWhy": "employeur direct",
+   "recruiterWhy": "le site de l'annonceur présente un cabinet de recrutement",
    "reference": null,
-   "summary": "Nous recherchons un(e) Business Manager pour intégrer le pôle industrie au sein notre agence Lyonnaise afin de développer le périmètre en région Rhône Alpes. Vos missions : Le développement commercial - Assurer le développement commercial de votre périmètre : prospection de nouveaux clients, détection d'opportunités …"
+   "summary": "Nous recherchons un(e) Business Manager pour intégrer le pôle industrie au sein notre agence Lyonnaise afin de développer le périmètre en région Rhône Alpes. Vos missions : Le développement commercial - Assurer le développement commercial de votre périmètre : prospection de nouveaux clients, détection d'opportunités …",
+   "contactEmailSource": "https://otteo.fr/mentions-legales/",
+   "contactEmailWhy": "cabinet de recrutement (50+ salariés) : l'adresse est lue par les recruteurs"
   },
   {
    "id": "adzuna-5985722074",
@@ -5613,7 +5533,7 @@
    "company": "LHH Recruitment Solutions",
    "location": "Lyon, Rhône",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5984206649?se=eCLrwoHx8RG9qb63-iIL3w&utm_medium=api&utm_source=d81896fb&v=766B8D8E1C64339090FAA6B6D297B19417EEE80A",
+   "url": "https://www.adzuna.fr/details/5984206649?utm_medium=api&utm_source=d81896fb",
    "description": "A la recherche de nouvelles opportunités ? LHH Recruitment Solutions, cabinet de conseil en recrutement, intérim spécialisé, management de transition, et évaluation d'expert.e.s, cadres et dirigeant.e.s, recrute pour son client, un Key Account Manager National H/F basé à Lyon ou Paris. Notre client est un acteur français historique reconnu pour son expertise dans l'univers du vêtement professionnel premium à destination des secteurs de la restauration, des métiers de bouche, de l'hôtellerie, de…",
    "contactEmail": null,
    "contract": "permanent",
@@ -5830,7 +5750,7 @@
    "company": "Michael Page",
    "location": "1er-Arrondissement, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5991629165?se=2AZZu4Hx8RGcRJXzHLkxvg&utm_medium=api&utm_source=d81896fb&v=543EEFAA0930245FF7087F1438C22EB7E10993E1",
+   "url": "https://www.adzuna.fr/land/ad/5991629165?se=UiKmlavx8RGs1IngMokqRA&utm_medium=api&utm_source=d81896fb&v=543EEFAA0930245FF7087F1438C22EB7E10993E1",
    "description": "Acteur national de référence dans le secteur de la construction et de la transition écologique, notre groupe s'appuie sur un réseau d'agences régionales spécialisées dans la rénovation énergétique, la réhabilitation globale de logements collectifs en site habité et la transformation bas-carbone de l'habitat. Alliant l'agilité d'équipes locales à la solidité d'un grand groupe, nous créons un rôle clé de Responsable Commercial (F/H). Ce poste s'adresse à un profil développeur capable d'allier pré…",
    "contactEmail": null,
    "contract": "permanent",
@@ -5867,10 +5787,10 @@
    "id": "adzuna-5984851585",
    "source": "Adzuna",
    "title": "Responsable commercial H/F - 69 (CDI)",
-   "company": "Plus que pro",
+   "company": "Plus Que PRO",
    "location": "1er-Arrondissement, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5984851585?se=2AZZu4Hx8RGcRJXzHLkxvg&utm_medium=api&utm_source=d81896fb&v=320439CDA9F1FA746B219F6E3423F0F433A0CF8C",
+   "url": "https://www.adzuna.fr/land/ad/5984851585?se=UiKmlavx8RGs1IngMokqRA&utm_medium=api&utm_source=d81896fb&v=320439CDA9F1FA746B219F6E3423F0F433A0CF8C",
    "description": "Classé 38ᵉ éditeur de logiciels français (EY), Plus que pro est le leader français des avis clients contrôlés. Notre ambition est simple : remplacer les promesses par des preuves , protéger les consommateurs et mettre en lumière le savoir-faire des entreprises françaises. Déjà choisi par plusieurs milliers d'adhérents partout en France, notre réseau poursuit son développement avec une croissance continue. Vous aimez gagner ? Votre rémunération doit suivre vos résultats. Chez Plus que pro, nous …",
    "contactEmail": null,
    "contract": "permanent",
@@ -5910,7 +5830,7 @@
    "company": "Michael Page",
    "location": "1er-Arrondissement, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5991629112?se=2AZZu4Hx8RGcRJXzHLkxvg&utm_medium=api&utm_source=d81896fb&v=5EEBCB710BA0EE69B5B484535F492C6AE504EC1D",
+   "url": "https://www.adzuna.fr/land/ad/5991629112?se=UiKmlavx8RGs1IngMokqRA&utm_medium=api&utm_source=d81896fb&v=5EEBCB710BA0EE69B5B484535F492C6AE504EC1D",
    "description": "Notre client est une entreprise reconnue dans l'environnement de l'électrotechnique et de la distribution électrique. Grâce à son expertise technique, elle accompagne ses clients dans leurs projets en proposant des solutions à forte valeur ajoutée. Présente sur un marché dynamique, elle se distingue par la qualité de son accompagnement, sa proximité avec ses partenaires et sa capacité à répondre aux enjeux techniques des professionnels du secteur. Dans le cadre de son développement, elle souhai…",
    "contactEmail": null,
    "contract": "permanent",
