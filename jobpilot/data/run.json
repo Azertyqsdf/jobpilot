@@ -1,37 +1,37 @@
 {
-  "startedAt": "2026-12-06T19:30:08.322Z",
+  "startedAt": "2026-12-06T23:17:46.304Z",
   "sources": {
     "arbeitnow": "900 offres",
     "remotive": "84 offres",
     "franceTravail": "accès à l'API « Offres d'emploi » non accordé (autorisation spéciale à demander)",
-    "adzuna": "873 offres",
+    "adzuna": "876 offres",
     "manuel": "1 offre(s)",
     "laBonneBoite": "314 entreprises"
   },
-  "summaries": "résumés automatiques (IA indisponible : Gemini indisponible (gemini-omni-1.1-flash: 429, gemini-flash-latest: 503, gemini-flash-latest: 0))",
-  "finishedAt": "2026-12-06T19:34:36.583Z",
-  "fetched": 1858,
-  "unique": 1455,
-  "kept": 147,
+  "summaries": "résumés automatiques (IA indisponible : Gemini indisponible (gemini-omni-1.2-flash: 429, gemini-omni-1.1-flash: 429, gemini-flash-latest: 0))",
+  "finishedAt": "2026-12-06T23:23:35.503Z",
+  "fetched": 1861,
+  "unique": 1515,
+  "kept": 146,
   "zones": {
     "autres": {
-      "trouvees": 728,
+      "trouvees": 790,
       "retenues": 0,
       "exclues": {
-        "aucun mot obligatoire": 74,
-        "note < 75": 728,
-        "lieu hors zone": 591,
-        "mot exclu dans le titre": 63
+        "lieu hors zone": 644,
+        "note < 75": 790,
+        "aucun mot obligatoire": 72,
+        "mot exclu dans le titre": 74
       }
     },
     "Lyon": {
-      "trouvees": 445,
-      "retenues": 105,
+      "trouvees": 444,
+      "retenues": 104,
       "exclues": {
         "lieu hors zone": 75,
-        "mot exclu dans le titre": 41,
-        "offre trop ancienne": 24,
-        "aucun mot obligatoire": 20
+        "mot exclu dans le titre": 43,
+        "offre trop ancienne": 25,
+        "aucun mot obligatoire": 21
       }
     },
     "Genève": {
@@ -44,16 +44,16 @@
       }
     },
     "Haute-Savoie": {
-      "trouvees": 248,
+      "trouvees": 247,
       "retenues": 15,
       "exclues": {
         "mot exclu dans le titre": 41,
         "lieu hors zone": 2,
-        "aucun mot obligatoire": 34,
+        "aucun mot obligatoire": 35,
         "offre trop ancienne": 18
       }
     }
   },
-  "prospection": "40 entreprises examinées, 1 nouvelles adresses ; 35 offres et 47 entreprises joignables par e-mail",
+  "prospection": "40 entreprises examinées, 0 nouvelles adresses ; 34 offres et 47 entreprises joignables par e-mail",
   "reponses": "7 réponse(s) suivie(s)"
 }

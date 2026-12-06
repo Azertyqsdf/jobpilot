@@ -5616,5 +5616,29 @@
     "reason": "site officiel introuvable",
     "v": 3,
     "checkedAt": "2026-12-06T19:35:04.757Z"
+  },
+  "ams": {
+    "name": "AMS",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-06T23:23:52.619Z"
+  },
+  "celad lyon": {
+    "name": "CELAD-Lyon",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-06T23:23:57.397Z"
+  },
+  "celad": {
+    "name": "Celad",
+    "website": "https://www.celad.com/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [
+      "387837032"
+    ],
+    "generic": null,
+    "checkedAt": "2026-12-06T23:23:58.946Z"
   }
 }
