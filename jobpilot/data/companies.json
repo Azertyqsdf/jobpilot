@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T23:23:35.501Z",
+ "updatedAt": "2026-12-07T17:15:55.017Z",
  "companies": [
   {
    "id": "lbb-83059066700028",
@@ -2816,6 +2816,22 @@
    "rome": "D1402"
   },
   {
+   "id": "lbb-75348687700040",
+   "siret": "75348687700040",
+   "name": "OLD SKULL GAMES",
+   "legalName": "",
+   "city": "Villeurbanne",
+   "postcode": "69100",
+   "sector": "Programmation informatique",
+   "headcount": "",
+   "score": 2.8468123925,
+   "email": "",
+   "phone": "",
+   "website": "",
+   "distance": null,
+   "rome": "D1402"
+  },
+  {
    "id": "lbb-41901282800036",
    "siret": "41901282800036",
    "name": "PROTECHNOLOGIES SYSTEMS",
@@ -3108,22 +3124,6 @@
    "rome": "D1402",
    "emailSource": "https://jmjcom.fr/contact",
    "emailWhy": "petite entreprise (20 à 49 salariés)"
-  },
-  {
-   "id": "lbb-42153824000035",
-   "siret": "42153824000035",
-   "name": "NOMADE PRODUCTIONS",
-   "legalName": "",
-   "city": "Lyon",
-   "postcode": "69001",
-   "sector": "Production de films institutionnels et publicitaires",
-   "headcount": "",
-   "score": 2.606909952,
-   "email": "",
-   "phone": "",
-   "website": "",
-   "distance": null,
-   "rome": "D1402"
   },
   {
    "id": "lbb-32918849400010",
@@ -3518,22 +3518,6 @@
    "website": "",
    "distance": null,
    "rome": "D1402"
-  },
-  {
-   "id": "lbb-75348687700040",
-   "siret": "75348687700040",
-   "name": "OLD SKULL GAMES",
-   "legalName": "",
-   "city": "Villeurbanne",
-   "postcode": "69100",
-   "sector": "Programmation informatique",
-   "headcount": "",
-   "score": 2.2337572575,
-   "email": "",
-   "phone": "",
-   "website": "",
-   "distance": null,
-   "rome": "M1707"
   },
   {
    "id": "lbb-55212022205400",
@@ -4889,6 +4873,22 @@
    "sector": "Commerce de gros (commerce interentreprises) de matériel électrique",
    "headcount": "",
    "score": 1.0446567671,
+   "email": "",
+   "phone": "",
+   "website": "",
+   "distance": null,
+   "rome": "M1302"
+  },
+  {
+   "id": "lbb-31988334404430",
+   "siret": "31988334404430",
+   "name": "COMPTOIR ELECTRIQUE FRANCAIS",
+   "legalName": "",
+   "city": "Sallanches",
+   "postcode": "74700",
+   "sector": "Commerce de gros (commerce interentreprises) de matériel électrique",
+   "headcount": "",
+   "score": 0.9940435239000002,
    "email": "",
    "phone": "",
    "website": "",

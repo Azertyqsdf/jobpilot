@@ -3418,13 +3418,17 @@
     "name": "CAISSE REG CREDIT AGRICOLE MUT CTRE-EST",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T01:03:18.241Z"
+    "aiTried": false,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-07T17:18:08.676Z"
   },
   "caisse de credit mutuel du sud est": {
     "name": "CAISSE DE CREDIT MUTUEL DU SUD-EST",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T01:03:18.244Z"
+    "aiTried": false,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-07T17:18:08.596Z"
   },
   "big company": {
     "name": "BIG COMPANY",
@@ -5640,5 +5644,49 @@
     ],
     "generic": null,
     "checkedAt": "2026-12-06T23:23:58.946Z"
+  },
+  "interface conseils": {
+    "name": "Interface Conseils",
+    "website": "https://www.interfaceconseils.com/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": {
+      "email": "contact@interfaceconseils.com",
+      "source": "https://www.interfaceconseils.com/contact"
+    },
+    "genericVerdict": "taille inconnue et activité hors recrutement : on préfère ne pas écrire à l'adresse générale",
+    "checkedAt": "2026-12-07T17:15:57.952Z"
+  },
+  "acensi": {
+    "name": "ACENSI",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-07T17:16:06.373Z"
+  },
+  "lise charmel industrie": {
+    "name": "LISE CHARMEL INDUSTRIE",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-07T17:16:19.340Z"
+  },
+  "societe de constructions mecaniques et electriques de la croix d argent": {
+    "name": "SOCIETE DE CONSTRUCTIONS MECANIQUES ET ELECTRIQUES DE LA CROIX D'ARGENT",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-07T17:16:36.214Z"
+  },
+  "sevenroomsuk": {
+    "name": "Sevenroomsuk",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-07T17:16:36.687Z"
+  },
+  "425 resmed sas": {
+    "name": "425 ResMed SAS",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-07T17:16:46.749Z"
   }
 }
