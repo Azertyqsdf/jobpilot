@@ -133,8 +133,12 @@
   "sonarsource": {
     "name": "Sonarsource",
     "website": "https://www.sonarsource.com/",
-    "reason": "aucune adresse de recrutement ou de contact publiée",
-    "checkedAt": "2026-11-23T17:09:15.080Z"
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": null,
+    "checkedAt": "2026-12-08T16:57:00.376Z"
   },
   "prospactive": {
     "name": "PROSPACTIVE",
@@ -5776,5 +5780,52 @@
     },
     "genericVerdict": "grande entreprise (100+ salariés) : adresse générale probablement du service client",
     "checkedAt": "2026-12-08T05:43:46.284Z"
+  },
+  "fiderim consulting": {
+    "name": "FIDERIM CONSULTING",
+    "website": "https://www.fiderim.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": null,
+    "checkedAt": "2026-12-08T16:56:51.554Z"
+  },
+  "momento": {
+    "name": "Momento",
+    "website": "https://www.momento.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [
+      "107785446",
+      "433115904"
+    ],
+    "generic": {
+      "email": "bonjour@momento.fr",
+      "source": "https://www.momento.fr/"
+    },
+    "genericVerdict": "taille inconnue et activité hors recrutement : on préfère ne pas écrire à l'adresse générale",
+    "checkedAt": "2026-12-08T16:57:04.095Z"
+  },
+  "les editions de bionnay": {
+    "name": "LES EDITIONS DE BIONNAY",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-08T16:57:23.841Z"
+  },
+  "collective": {
+    "name": "Collective",
+    "website": "https://www.collective.com/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": {
+      "email": "contact@collective.com",
+      "source": "https://www.collective.com/"
+    },
+    "genericVerdict": "taille inconnue et activité hors recrutement : on préfère ne pas écrire à l'adresse générale",
+    "checkedAt": "2026-12-08T16:57:29.086Z"
   }
 }
