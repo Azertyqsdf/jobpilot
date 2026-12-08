@@ -5716,5 +5716,65 @@
       "source": "https://inautalent.com/contact/"
     },
     "checkedAt": "2026-12-08T00:52:11.182Z"
+  },
+  "bureau veritas": {
+    "name": "Bureau Veritas",
+    "website": "https://www.bureauveritas.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [
+      "320531171"
+    ],
+    "generic": null,
+    "checkedAt": "2026-12-08T05:43:09.047Z"
+  },
+  "robert walters": {
+    "name": "Robert Walters",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-08T05:43:25.271Z"
+  },
+  "ceebly": {
+    "name": "Ceebly",
+    "website": "https://www.ceebly.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [
+      "947894309",
+      "890704406"
+    ],
+    "generic": null,
+    "checkedAt": "2026-12-08T05:43:25.667Z"
+  },
+  "framatome": {
+    "name": "Framatome",
+    "website": "https://www.framatome.com/fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [
+      "379041395"
+    ],
+    "generic": null,
+    "checkedAt": "2026-12-08T05:43:39.963Z"
+  },
+  "yumens": {
+    "name": "Yumens",
+    "website": "https://www.yumens.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [
+      "424176089",
+      "519020325"
+    ],
+    "generic": {
+      "email": "hello@yumens.fr",
+      "source": "https://www.yumens.fr/"
+    },
+    "genericVerdict": "grande entreprise (100+ salariés) : adresse générale probablement du service client",
+    "checkedAt": "2026-12-08T05:43:46.284Z"
   }
 }
