@@ -3420,7 +3420,7 @@
     "v": 3,
     "aiTried": false,
     "aliasesTried": true,
-    "checkedAt": "2026-12-07T17:18:08.676Z"
+    "checkedAt": "2026-12-08T00:56:33.821Z"
   },
   "caisse de credit mutuel du sud est": {
     "name": "CAISSE DE CREDIT MUTUEL DU SUD-EST",
@@ -3428,7 +3428,7 @@
     "v": 3,
     "aiTried": false,
     "aliasesTried": true,
-    "checkedAt": "2026-12-07T17:18:08.596Z"
+    "checkedAt": "2026-12-08T00:56:33.933Z"
   },
   "big company": {
     "name": "BIG COMPANY",
@@ -5688,5 +5688,33 @@
     "reason": "site officiel introuvable",
     "v": 3,
     "checkedAt": "2026-12-07T17:16:46.749Z"
+  },
+  "pexin": {
+    "name": "PEXIN",
+    "website": "https://pexin.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [
+      "818500142"
+    ],
+    "generic": null,
+    "checkedAt": "2026-12-08T00:52:05.329Z"
+  },
+  "inautalent": {
+    "name": "INAUTALENT",
+    "website": "https://inautalent.com/",
+    "email": "contact@inautalent.com",
+    "source": "https://inautalent.com/contact/",
+    "verified": "nom",
+    "kind": "recrutement",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": {
+      "email": "contact@inautalent.com",
+      "source": "https://inautalent.com/contact/"
+    },
+    "checkedAt": "2026-12-08T00:52:11.182Z"
   }
 }
