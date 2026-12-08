@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T16:56:47.370Z",
+ "updatedAt": "2026-12-08T22:42:29.141Z",
  "jobs": [
   {
    "tags": [
@@ -1360,7 +1360,7 @@
    "remote": false,
    "url": "https://www.adzuna.fr/details/5989199350?utm_medium=api&utm_source=d81896fb",
    "description": "Le Bureau des Talents est spécialisé dans la chasse, l'accompagnement et le coaching des talents pour les startups, les scale-ups et les entreprises à impact. À propos de notre client Notre client est une entreprise de décolletage de précision reconnue, installée au cœur de la vallée de l'Arve, le berceau mondial du décolletage. Ses pièces partent chez des donneurs d'ordre exigeants, en France et partout dans le monde . L'entreprise est en forte croissance et garde un esprit d'équipe à taille…",
-   "contactEmail": null,
+   "contactEmail": "contact@bureaudestalents.com",
    "contract": "",
    "salary": "60000–60000 €",
    "salaryMin": 60000,
@@ -1398,7 +1398,9 @@
    "recruiterWhy": "l'annonce indique un recrutement pour un client",
    "reference": null,
    "summary": "Ce poste de Key Account Manager Technique est à pourvoir dans une entreprise de décolletage de précision en forte croissance. Les missions et le profil attendu ne sont pas précisés dans l'offre. L'entreprise met en avant son esprit d'équipe.",
-   "summaryAi": true
+   "summaryAi": true,
+   "contactEmailSource": "https://www.bureaudestalents.com/contact",
+   "contactEmailWhy": "adresse de recrutement"
   },
   {
    "id": "adzuna-5994094004",
@@ -2398,6 +2400,48 @@
    "summaryAi": true
   },
   {
+   "id": "adzuna-5994856624",
+   "source": "Adzuna Suisse",
+   "title": "Business Development Manager - Insurance & Pension Solutions",
+   "company": "Job-Room",
+   "location": "Genf",
+   "remote": false,
+   "url": "https://www.adzuna.ch/details/5994856624?utm_medium=api&utm_source=d81896fb",
+   "description": "* 04 décembre 2026 * 100% * Durée indéterminée * anglais (Courant), français (Langue maternelle) * Rue du Marché 5, 1204 Genève * Se connecter pour voir l-estimation de salaire de jobup.ch Helvate est un cabinet de conseil intégré qui accompagne indépendants, PME et particuliers : création d-entreprise, fiduciaire, assurances, prévoyance, formalités administratives et multi-family services. Chaque client bénéficie d-un interlocuteur unique qui connaît sa situation et coordonne l-ensemble de ses…",
+   "contactEmail": null,
+   "contract": "",
+   "salary": "",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryPredicted": false,
+   "salaryCurrency": "CHF",
+   "postedAt": "2026-12-08T18:49:42Z",
+   "tags": [
+    "Unknown"
+   ],
+   "score": 100,
+   "reasons": [
+    "Compétences : Business development, Management d'équipe, Développement international",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Business development",
+    "Management d'équipe",
+    "Développement international"
+   ],
+   "status": "new",
+   "firstSeen": "2026-12-08T22:38:14.938Z",
+   "salaryAnnual": {
+    "label": "Salaire annuel non indiqué",
+    "known": false
+   },
+   "viaAgency": false,
+   "viaPlatform": true,
+   "recruiterWhy": "publiée sur un site d'annonces, employeur non nommé",
+   "reference": null,
+   "summary": "Chaque client bénéficie d-un interlocuteur unique qui connaît sa situation et coordonne l-ensemble de ses…"
+  },
+  {
    "id": "adzuna-5988625350",
    "source": "Adzuna Suisse",
    "title": "Key Account Manager",
@@ -2576,51 +2620,6 @@
    "recruiterWhy": "cabinet / agence de recrutement connu",
    "reference": null,
    "summary": "Vos Missions Directement rattaché(e) au Directeur Commercial, vous développez et pérennisez un portefeuille de clients diversifiés (entreprises de peinture, applicateurs industriels, services de maintenance, acteurs du traitement de l'eau). - Prospection & Développement : Identifier les besoins sur votre secteur et pro"
-  },
-  {
-   "id": "adzuna-5987176227",
-   "source": "Adzuna",
-   "title": "Responsable Commercial Industry Manager - Chimie H/F (CDI)",
-   "company": "Talents Commerciaux",
-   "location": "1er-Arrondissement, Lyon",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5987176227?utm_medium=api&utm_source=d81896fb",
-   "description": "Talents Commerciaux s'appuie sur l'expertise, le dynamisme et l'expérience professionnelle de son équipe pour accompagner chaque entreprise dans la recherche de son futur collaborateur commercial, et chaque candidat dans la concrétisation de ses projets professionnels. Talents Commerciaux, cabinet de recrutement spécialisé en Commerce et Marketing, vous propose régulièrement des offres d'emploi ciblées sur ces métiers. Dans le cadre d'un remplacement, notre client, distributeur de matières prem…",
-   "contactEmail": "contact@talentscommerciaux.fr",
-   "contract": "permanent",
-   "salary": "",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-12-03T04:37:09Z",
-   "tags": [
-    "Unknown"
-   ],
-   "score": 98,
-   "reasons": [
-    "Compétences : Direction commerciale, Management d'équipe, Recrutement",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Direction commerciale",
-    "Management d'équipe",
-    "Recrutement"
-   ],
-   "status": "new",
-   "firstSeen": "2026-12-04T06:05:56.732Z",
-   "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
-   },
-   "viaAgency": true,
-   "viaPlatform": false,
-   "recruiterWhy": "l'annonce indique un recrutement pour un client",
-   "reference": null,
-   "summary": "Ce poste en CDI de Responsable Commercial Industry Manager en Chimie est proposé chez un distributeur de matières premières dans le cadre d'un remplacement. Les missions détaillées et le profil requis ne sont pas précisés dans l'offre.",
-   "summaryAi": true,
-   "contactEmailSource": "https://www.talentscommerciaux.fr/",
-   "contactEmailWhy": "cabinet de recrutement : l'adresse est lue par les recruteurs"
   },
   {
    "id": "adzuna-5984711473",
@@ -2853,50 +2852,6 @@
    "summary": "Vous souhaitez évoluer dans un environnement dynamique, au coeur des enjeux de l'emploi et du secteur du BTP ? Vous aimez les challenges commerciaux, le recrutement et la relation client ? Vos missions Rattaché(e) à notre agence de Lyon 7e, vous intervenez sur trois grands volets : 1."
   },
   {
-   "id": "adzuna-5993070390",
-   "source": "Adzuna",
-   "title": "Consultant en recrutement Life Science",
-   "company": "KARPOS RH",
-   "location": "Lyon, Rhône",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5993070390?utm_medium=api&utm_source=d81896fb",
-   "description": "Votre double mission Vous développez votre portefeuille clients et vous pilotez vos mandats de recrutement, sur les fonctions commerciales et marketing en Life Sciences. 1 · Développer • Prospecter et développer votre portefeuille de clients (PME, ETI, grands comptes) : identification de cibles, rendez-vous de découverte • Cadrer le besoin, construire la proposition commerciale et conclure les mandats • Fidéliser dans la durée : suivi de l’intégration, satisfaction, mandats récurrents • Représe…",
-   "contactEmail": "contact@karpos-rh.com",
-   "contract": "permanent",
-   "salary": "",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-12-07T09:08:30Z",
-   "tags": [
-    "Unknown"
-   ],
-   "score": 95,
-   "reasons": [
-    "Compétences : Négociation grands comptes, Gestion de portefeuille clients, Recrutement",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Négociation grands comptes",
-    "Gestion de portefeuille clients",
-    "Recrutement"
-   ],
-   "status": "new",
-   "firstSeen": "2026-12-08T16:52:29.401Z",
-   "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
-   },
-   "viaAgency": true,
-   "viaPlatform": false,
-   "recruiterWhy": "cabinet / agence de recrutement connu",
-   "reference": null,
-   "summary": "Votre double mission Vous développez votre portefeuille clients et vous pilotez vos mandats de recrutement, sur les fonctions commerciales et marketing en Life Sciences. 1 · Développer • Prospecter et développer votre portefeuille de clients (PME, ETI, grands comptes) : identification de cibles, rendez-vous de découver",
-   "contactEmailSource": "https://karpos-rh.com/contacter-notre-equipe/",
-   "contactEmailWhy": "petite entreprise (10 à 19 salariés)"
-  },
-  {
    "id": "adzuna-5988002649",
    "source": "Adzuna",
    "title": "Développeur / Développeuse Fullstack PHP / Laravel / Vue.js",
@@ -2940,56 +2895,13 @@
    "summaryAi": true
   },
   {
-   "id": "adzuna-5981944589",
-   "source": "Adzuna",
-   "title": "Lead Développeur JS (Angular / React) / PHP (Laravel) H/F / Lyon",
-   "company": "Bureau des Talents",
-   "location": "1er-Arrondissement, Lyon",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5981944589?utm_medium=api&utm_source=d81896fb",
-   "description": "Description Le Bureau des Talents est spécialisé dans la chasse, l’accompagnement et le coaching des talents pour les startups, les scale-ups et les entreprises à impact. À propos de l'entreprise Notre client est un studio de création spécialisé dans la conception de solutions numériques et de dispositifs pédagogiques innovants. Il accompagne des organisations publiques et privées dans la réalisation de projets digitaux à vocation éducative, sociale et environnementale : plateformes web, expér…",
-   "contactEmail": null,
-   "contract": "full_time",
-   "salary": "",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-11-28T18:00:36Z",
-   "tags": [
-    "Unknown"
-   ],
-   "score": 95,
-   "reasons": [
-    "Compétences : Prospection B2B, PHP, JavaScript",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Prospection B2B",
-    "PHP",
-    "JavaScript"
-   ],
-   "status": "new",
-   "firstSeen": "2026-12-04T12:35:25.633Z",
-   "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
-   },
-   "viaAgency": true,
-   "viaPlatform": false,
-   "recruiterWhy": "l'annonce indique un recrutement pour un client",
-   "reference": null,
-   "summary": "Ce poste de Lead Développeur consiste à concevoir des solutions numériques et des dispositifs pédagogiques innovants au sein d'un studio de création. Vous interviendrez sur des projets digitaux à vocation éducative, sociale et environnementale en technologies JS et PHP.",
-   "summaryAi": true
-  },
-  {
    "id": "adzuna-5993287821",
    "source": "Adzuna",
    "title": "Consultant en Recrutement et Travail Temporaire H/F",
    "company": "SlashIntérim",
    "location": "Annecy, Haute-Savoie",
    "remote": false,
-   "url": "https://www.adzuna.fr/land/ad/5993287821?se=yBvUxSfz8RGDc8eY4TavbQ&utm_medium=api&utm_source=d81896fb&v=1A4B447679C9144ADDCDA225BC0D510ACD3A52CD",
+   "url": "https://www.adzuna.fr/details/5993287821?utm_medium=api&utm_source=d81896fb",
    "description": "Vous avez fait tourner une agence d'intérim et si vous le faisiez enfin pour vous ? Responsable d'agence ou commercial(e) en agence d'intérim, vous connaissez le métier par coeur : la prospection, les délégations, la gestion des intérimaires, la marge, la fidélisation client. Vous avez développé des portefeuilles, tenu des objectifs, construit un réseau solide pour le compte d'un groupe. Depuis 2021, Slash Intérim a permis à 200 recruteurs de se lancer à leur compte. Avec Slash, vous gardez le …",
    "contactEmail": null,
    "contract": "full_time",
@@ -4377,7 +4289,7 @@
    "location": "Sallanches, Auvergne-Rhône-Alpes, France",
    "remote": false,
    "url": "https://www.arbeitnow.fr/jobs/companies/pexin/ingenieur-charge-daffaires-structures-h-f-sallanches-405163",
-   "description": "Dans le cadre du développement de notre activité, nous recherchons un(e) Ingénieur(e) Structure - Chargé(e) d’Affaires pour rejoindre notre agence de Sallanches.\n\n Rattaché(e) au Directeur d’Agence, vous aurez pour mission de prendre en charge vos propres affaires de A à Z, tout en participant activement au développement commercial de l’activité.\n L’objectif à terme est de faire grandir cette activité et de constituer une équipe Structure autour de vous, avec de réelles perspectives d’évolution vers un rôle de Responsable d’Activité.\n\n Vos missions \n Études & gestion de projets \n • Réaliser en autonomie les études de structure : analyse, conception, calculs et dimensionnement ;\n\n• Intervenir sur des projets de rénovation, réhabilitation, renforcement, extension et transformation de bâtiments existants ;\n\n• Réaliser les diagnostics et investigations sur site ;\n\n• Produire les notes de calcul, notes techniques, rapports et plans de principe ;\n\n• Piloter vos affaires et assurer leur suivi jusqu’à la phase travaux ;\n\n• Échanger avec les maîtres d’ouvrage, architectes, entreprises et partenaires.\n\n Développement commercial \n • Développer et fidéliser votre portefeuille clients ;\n\n• Identifier et prospecter de nouveaux clients et partenaires sur le territoire ;\n\n• Participer aux rendez-vous commerciaux et aux consultations ;\n\n• Élaborer les offres techniques et financières ;\n\n• Suivre la rentabilité et le bon déroulement de vos affaires ;\n\n• Contribuer directement au développement de l’activité Structure de l’agence.\n\n Votre profil \n • Diplômé(e) d’une école d’ingénieur spécialisée en structure (INSA, ESTP, Polytech, CHEC…) ;\n\n• 5 ans d’expérience minimum en ingénierie structure ;\n\n• Solides compétences en calcul et dimensionnement (béton, bois, métal) ;\n\n• Autonome dans la réalisation de vos études et capable de gérer une affaire de A à Z ;\n\n• Rigoureux(se), organisé(e), doté(e) d’un bon relationnel ;\n\n• À l’aise avec les clients et les partenaires de projet ;\n\n• Vous avez surtout l’envie de développer une activité et, à terme, de construire et manager une équipe.\n\n Logiciels : ACORD (bois, métal et assemblages), Robot Structural Analysis (licence Autodesk AEC Collection) et solutions GRAITEC, avec Arche Ossature actuellement en phase de test pour le calcul béton armé.\n\n Nous vous proposons\n • CDI – Temps plein – Statut Cadre\n\n• Rémunération selon expérience sur 13 mois\n\n• Véhicule de fonction\n\n• 12 RTT\n\n• Tickets restaurant et mutuelle d’entreprise\n\n• Télétravail possible 1 jour/semaine après 3 mois\n\n• Ordinateur et téléphone professionnels\n\n• Prime d’intéressement selon les résultats de l’entreprise\n\n• De réelles perspectives d’évolution et de construction d’une équipe autour de vous\n\n Tous nos postes sont ouverts aux personnes en situation de Handicap \n\n Find Jobs in France on Arbeitnow",
+   "description": "Dans le cadre du développement de notre activité, nous recherchons un(e) Ingénieur(e) Structure - Chargé(e) d’Affaires pour rejoindre notre agence de Sallanches.\n\n Rattaché(e) au Directeur d’Agence, vous aurez pour mission de prendre en charge vos propres affaires de A à Z, tout en participant activement au développement commercial de l’activité.\n L’objectif à terme est de faire grandir cette activité et de constituer une équipe Structure autour de vous, avec de réelles perspectives d’évolution vers un rôle de Responsable d’Activité.\n\n Vos missions \n Études & gestion de projets \n • Réaliser en autonomie les études de structure : analyse, conception, calculs et dimensionnement ;\n\n• Intervenir sur des projets de rénovation, réhabilitation, renforcement, extension et transformation de bâtiments existants ;\n\n• Réaliser les diagnostics et investigations sur site ;\n\n• Produire les notes de calcul, notes techniques, rapports et plans de principe ;\n\n• Piloter vos affaires et assurer leur suivi jusqu’à la phase travaux ;\n\n• Échanger avec les maîtres d’ouvrage, architectes, entreprises et partenaires.\n\n Développement commercial \n • Développer et fidéliser votre portefeuille clients ;\n\n• Identifier et prospecter de nouveaux clients et partenaires sur le territoire ;\n\n• Participer aux rendez-vous commerciaux et aux consultations ;\n\n• Élaborer les offres techniques et financières ;\n\n• Suivre la rentabilité et le bon déroulement de vos affaires ;\n\n• Contribuer directement au développement de l’activité Structure de l’agence.\n\n Votre profil \n • Diplômé(e) d’une école d’ingénieur spécialisée en structure (INSA, ESTP, Polytech, CHEC…) ;\n\n• 5 ans d’expérience minimum en ingénierie structure ;\n\n• Solides compétences en calcul et dimensionnement (béton, bois, métal) ;\n\n• Autonome dans la réalisation de vos études et capable de gérer une affaire de A à Z ;\n\n• Rigoureux(se), organisé(e), doté(e) d’un bon relationnel ;\n\n• À l’aise avec les clients et les partenaires de projet ;\n\n• Vous avez surtout l’envie de développer une activité et, à terme, de construire et manager une équipe.\n\n Logiciels : ACORD (bois, métal et assemblages), Robot Structural Analysis (licence Autodesk AEC Collection) et solutions GRAITEC, avec Arche Ossature actuellement en phase de test pour le calcul béton armé.\n\n Nous vous proposons\n • CDI – Temps plein – Statut Cadre\n\n• Rémunération selon expérience sur 13 mois\n\n• Véhicule de fonction\n\n• 12 RTT\n\n• Tickets restaurant et mutuelle d’entreprise\n\n• Télétravail possible 1 jour/semaine après 3 mois\n\n• Ordinateur et téléphone professionnels\n\n• Prime d’intéressement selon les résultats de l’entreprise\n\n• De réelles perspectives d’évolution et de construction d’une équipe autour de vous\n\n Tous nos postes sont ouverts aux personnes en situation de Handicap \n\n Find more English Speaking Jobs in France on Arbeitnow",
    "contactEmail": null,
    "contract": "Experienced, fulltime permanent",
    "salary": "",
@@ -5243,6 +5155,52 @@
    "summary": "À ce titre, vous aurez comme mission : - Analyser les besoins de recrutement avec les managers opérationnels, - Définir et mettre en oeuvre une stratégie de sourcing effica…"
   },
   {
+   "id": "adzuna-5991134103",
+   "source": "Adzuna",
+   "title": "Consultant en recrutement (H/F)",
+   "company": "Domino RH - Staff Lyon",
+   "location": "4ème-Arrondissement, Lyon",
+   "remote": false,
+   "url": "https://www.adzuna.fr/details/5991134103?utm_medium=api&utm_source=d81896fb",
+   "description": "DOMINO STAFF Lyon, recrute pour un de ses clients basé à Lyon 7, un Consultant en recrutement H/F. A ce titre, vos missions seront : Collaborer avec les managers des différents départements pour comprendre leurs besoins en termes de recrutement, incluant les compétences techniques, les qualifications requises, et la culture d'équipe. Anticiper les besoins futurs en personnel en fonction des projets et des objectifs stratégiques de l'entreprise Construire une stratégie de sourcing Développer et …",
+   "contactEmail": null,
+   "contract": "contract, full_time",
+   "salary": "2900–3300 €",
+   "salaryMin": 2900,
+   "salaryMax": 3300,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-12-05T14:17:14Z",
+   "tags": [
+    "Emplois RH et Recrutement"
+   ],
+   "score": 83,
+   "reasons": [
+    "Compétences : Pilotage stratégique, Recrutement",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Pilotage stratégique",
+    "Recrutement"
+   ],
+   "status": "new",
+   "firstSeen": "2026-12-08T22:38:14.938Z",
+   "salaryAnnual": {
+    "min": 2900,
+    "max": 3300,
+    "currency": "EUR",
+    "from": "year",
+    "estimated": false,
+    "known": true,
+    "label": "2900–3300 € / an"
+   },
+   "viaAgency": true,
+   "viaPlatform": false,
+   "recruiterWhy": "cabinet / agence de recrutement connu",
+   "reference": null,
+   "summary": "A ce titre, vos missions seront : Collaborer avec les managers des différents départements pour comprendre leurs besoins en termes de recrutement, incluant les compétences techniques, les qualifications requises, et la culture d'équipe."
+  },
+  {
    "id": "adzuna-5991132901",
    "source": "Adzuna",
    "title": "Consultant en Recrutement H/F",
@@ -5330,6 +5288,47 @@
    "reference": null,
    "summary": "Ce poste de consultant en recrutement consiste à gérer vos processus de A à Z au sein d'une équipe à taille humaine. Vous assurez le développement et le suivi d'un portefeuille clients ainsi que la sélection et l'entretien des candidats.",
    "summaryAi": true
+  },
+  {
+   "id": "adzuna-5995003672",
+   "source": "Adzuna",
+   "title": "Chef de projet Marketing Digital SEO & GEO (H/F) - CDI - Lyon",
+   "company": "Selectra",
+   "location": "Lyon, Rhône",
+   "remote": false,
+   "url": "https://www.adzuna.fr/details/5995003672?utm_medium=api&utm_source=d81896fb",
+   "description": "Description du poste Contexte Le chef de projet SEO & GEO est intégré à l'équipe Acquisition Organique France, une équipe d'experts en acquisition d'une vingtaine de personnes. Le poste porte sur le marché Finance, qui couvre trois univers : la banque du quotidien (comptes courants, banques en ligne et néobanques, cartes), le crédit (crédit à la consommation, crédit immobilier, rachat de crédit) et l’investissement (assurance-vie, PEA, compte-titres, livrets et placements). Nos sites internet t…",
+   "contactEmail": null,
+   "contract": "",
+   "salary": "",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-12-08T22:50:00Z",
+   "tags": [
+    "Unknown"
+   ],
+   "score": 83,
+   "reasons": [
+    "Compétences : Gestion de projets, Marketing digital (Meta Ads)",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Gestion de projets",
+    "Marketing digital (Meta Ads)"
+   ],
+   "status": "new",
+   "firstSeen": "2026-12-08T22:38:14.938Z",
+   "salaryAnnual": {
+    "label": "Salaire annuel non indiqué",
+    "known": false
+   },
+   "viaAgency": false,
+   "viaPlatform": false,
+   "recruiterWhy": "employeur direct",
+   "reference": null,
+   "summary": "Description du poste Contexte Le chef de projet SEO & GEO est intégré à l'équipe Acquisition Organique France, une équipe d'experts en acquisition d'une vingtaine de personnes."
   },
   {
    "id": "adzuna-5983191130",
@@ -6518,6 +6517,51 @@
    "summary": "Nous sommes passionnés par les nouvelles technologies, et vous ? Rejoindre Amiltone, c'est intégrer des équipes dynamiques et soudées dans le cadre de projets novateurs et ambitieux. Nous relevons les challenges techniques de nos clients et les accompagnons dans leur transformation digitale."
   },
   {
+   "id": "adzuna-5990732017",
+   "source": "Adzuna",
+   "title": "Business Unit Manager - Responsable d'agence H/F",
+   "company": "EQUANOM",
+   "location": "1er-Arrondissement, Lyon",
+   "remote": false,
+   "url": "https://www.adzuna.fr/details/5990732017?utm_medium=api&utm_source=d81896fb",
+   "description": "Dans le cadre de sa croissance nationale, EQUANOM lance une nouvelle implantation à Lyon et recherche son futur Responsable d'Agence / Business Manager. L'ambition ? Construire une présence durable sur le territoire lyonnais et faire de cette nouvelle agence un véritable acteur du conseil en ingénierie industrielle. Plus qu'un poste de Business Manager, nous vous proposons de prendre part à un projet entrepreneurial, avec une réelle autonomie dans vos décisions et un rôle central dans la constr…",
+   "contactEmail": null,
+   "contract": "full_time",
+   "salary": "40000–50000 €",
+   "salaryMin": 40000,
+   "salaryMax": 50000,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-12-05T08:22:32Z",
+   "tags": [
+    "Emplois Autres/Général"
+   ],
+   "score": 78,
+   "reasons": [
+    "Compétences : Management d'équipe",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Management d'équipe"
+   ],
+   "status": "new",
+   "firstSeen": "2026-12-05T14:28:58.654Z",
+   "salaryAnnual": {
+    "min": 40000,
+    "max": 50000,
+    "currency": "EUR",
+    "from": "year",
+    "estimated": false,
+    "known": true,
+    "label": "40 k–50 k € / an"
+   },
+   "viaAgency": false,
+   "viaPlatform": false,
+   "recruiterWhy": "employeur direct",
+   "reference": null,
+   "summary": "Dans le cadre de sa croissance nationale, EQUANOM lance une nouvelle implantation à Lyon et recherche son futur Responsable d'Agence / Business Manager. Construire une présence durable sur le territoire lyonnais et faire de cette nouvelle agence un véritable acteur du conseil en ingénierie industrielle."
+  },
+  {
    "id": "adzuna-5994615477",
    "source": "Adzuna",
    "title": "Customer Success Operations Manager (H/F) - CDI F/H",
@@ -6605,51 +6649,6 @@
    "summary": "Entreprise : Notre client est un acteur majeur du SaaS B2B dans le secteur de la construction, présent en Europe. Rattaché(e) directement à la direction Customer Success, vous en serez le bras droit pour tout ce qui touche aux données, aux outils, au reporting et aux projets de transformation de l'équipe."
   },
   {
-   "id": "adzuna-5990732017",
-   "source": "Adzuna",
-   "title": "Business Unit Manager - Responsable d'agence H/F",
-   "company": "EQUANOM",
-   "location": "1er-Arrondissement, Lyon",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5990732017?utm_medium=api&utm_source=d81896fb",
-   "description": "Dans le cadre de sa croissance nationale, EQUANOM lance une nouvelle implantation à Lyon et recherche son futur Responsable d'Agence / Business Manager. L'ambition ? Construire une présence durable sur le territoire lyonnais et faire de cette nouvelle agence un véritable acteur du conseil en ingénierie industrielle. Plus qu'un poste de Business Manager, nous vous proposons de prendre part à un projet entrepreneurial, avec une réelle autonomie dans vos décisions et un rôle central dans la constr…",
-   "contactEmail": null,
-   "contract": "full_time",
-   "salary": "40000–50000 €",
-   "salaryMin": 40000,
-   "salaryMax": 50000,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-12-05T08:22:32Z",
-   "tags": [
-    "Emplois Autres/Général"
-   ],
-   "score": 78,
-   "reasons": [
-    "Compétences : Management d'équipe",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Management d'équipe"
-   ],
-   "status": "new",
-   "firstSeen": "2026-12-05T14:28:58.654Z",
-   "salaryAnnual": {
-    "min": 40000,
-    "max": 50000,
-    "currency": "EUR",
-    "from": "year",
-    "estimated": false,
-    "known": true,
-    "label": "40 k–50 k € / an"
-   },
-   "viaAgency": false,
-   "viaPlatform": false,
-   "recruiterWhy": "employeur direct",
-   "reference": null,
-   "summary": "Dans le cadre de sa croissance nationale, EQUANOM lance une nouvelle implantation à Lyon et recherche son futur Responsable d'Agence / Business Manager. Construire une présence durable sur le territoire lyonnais et faire de cette nouvelle agence un véritable acteur du conseil en ingénierie industrielle."
-  },
-  {
    "id": "adzuna-5987217892",
    "source": "Adzuna Suisse",
    "title": "Account Manager Private Banking, Maternity Coverage for 10 to 12 months, Geneva, 100%, (f/m/d)",
@@ -6698,7 +6697,7 @@
    "location": "Paris, France; Bordeaux, France; Lyon, France; Marseille, France; Biarritz, France; Nantes, France; Annecy, France",
    "remote": false,
    "url": "https://www.arbeitnow.fr/jobs/companies/alan/enterprise-account-executive-paris-france-bordeaux-france-lyon-france-marseille-france-biarritz-france-nantes-france-annecy-france-435532",
-   "description": "Health can’t wait . \n Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t.\n Alan exists to end the wait.\n Health is a universal right, and we believe this right can only become real when it’s coupled with prevention. We need to stop treating health as something we repair and start treating it as something we build, every day. It’s not solely a question of willpower. It’s the healthcare system itself that needs to work for everyone, in a sustainable way.\n So we are building the new standard in prevention insurance. Alan is the first company that integrates insurance, prevention, and care into a single, acclaimed user experience.\n We are on an incredible journey to build a global leading company, with a unique culture . We already partner with 40K+ companies of all sizes, serving more than 1M+ members, and have reached €800M+ in ARR.\n Prevention as the new norm. That's what we're building with our team of 1000+ people. If it speaks to you: we're hiring across France, Spain, Belgium, and Canada. And beyond.\n\n Disclaimer: We're open to hire Account Executives across our Paris, Bordeaux, Marseille, Lyon, Annecy, Nantes and Biarritz offices. \n\n ⭐️ The Enterprise Account Executive job\n We’re expanding our Sales team in France and are looking for a ‘full-stack’ Enterprise Sales to engage with prospects and turn them into happy Alan customers. You will join a team that mostly focuses on large or very large companies from Tech, Syntec, HCR, and B2B services, interacting with everyone from HR executives to CEOs.\n\n Why is this segment interesting? \n • Diverse workforce : Mix of 60% cadres / 40% non-cadres, often with subsidiaries or multi-site operations, ranging from highly tech-savvy employees to those requiring digital adoption support.\n\n• Critical challenges : Multi-stakeholder decision processes involving HRD, CFO, CEO, Payroll, CSE, Legal, Purchasing, Comp & Ben, Accounting, Brokers (creating multiple potential blockers), long sales cycles (multi-year conversations), RFP processes requiring deep audits and product customization, and strong influence from unions/CSE who can co-manage health insurance topics;\n\n• Company profiles : Flagship companies (widely known brands), groups with standalone entities or subsidiaries, often with focus on employee wellbeing (QVT programs, Great Place to Work), modern company culture, and strategic communication about digitization or employer brand attractiveness;\n\n• HR priorities : Increasing productivity, obtaining fair and competitive pricing, contributing to employee well-being through customized health plans, simplifying HR processes with digital platforms, and managing change management concerns when implementing new health insurance (biggest fear for large companies)\n\n• Critical business characteristics : This segment requires breadth & depth of expertise to navigate complex organizations, account-based strategies with Key Account Management approach, early engagement in company roadmaps, face-to-face meetings, co-creation of insurance and digital products (tailored offers considering past results, specific regimes, demographics, payroll system integration), and ability to work through RFPs and with brokers. Sales cycles are volatile with high stakes: 1 deal = 50% of annual target for Enterprise AEs.\n\n Our approach for Enterprise companies positions Alan as a strategic partner in health rather than just an insurance provider, emphasizing our digital platform for fluid UX, customized health plans at fair pricing, and health/well-being services. Success requires leveraging high-level connections, building professional materials, and potentially creating exclusive \"Health Clubs\" or labels for early adopters.\n\n What will you do with us? \n You’ll own the entire sales cycle, from prospecting to closing. In our Enterprise Sales team, you will deal with companies with more than 300 employees, including all CAC40 companies. \n At Alan, Account Executives drive deals and close strategic opportunities with prospects . We sometimes handle some customer relationships to ensure the best possible onboarding. You’ll educate prospects, provide inspiring product demos, and onboard key stakeholders, making the transition from prospect to customer seamless.\n We expect you to understand and apply the Alan Smart & Soft selling method . This method ensures the prospect experience is an integral part of the overall Alan customer experience—making it pleasant and delightful for everyone. We expect you to be instructive to prospects (Smart), as well as to define the best personalized high-touch strategy that suits best each prospect (Soft).\n You’ll also help us grow and improve as a company , challenging us to enhance our product(s), methods, and strategy, and getting involved in initiatives to expand our customer base.\n Take a look at this testimonial from Emilie Quellec and watch Julien Plessis , both part of the Enterprise Sales team 👀 \n\n ⭐ Is it you we’re looking for?\n You’ll be a great fit for the Enterprise team at Alan if you: \n • Have at least 8 years of experience in Sales, including at least 2 years managing the whole Enterprise Sales cycle, from prospecting to closing.\n\n• Have full working proficiency in French (C2 and above) and an advanced level in English .\n\n• Are highly organized with exceptional follow-up skills ;\n\n• Have empathy and are passionate about understanding and solving prospects' problems;\n\n• Can influence through persuasion, negotiation, and consensus-building;\n\n• Have a deep understanding of value drivers in recurring revenue business models;\n\n• Have a great attitude and ability to collaborate in a small team;\n\n• Are eager to learn fast and make an impact from day 1;\n\n• Are based in (or willing to relocate to) Paris, Bordeaux, Marseille, Lyon, Annecy, Nantes or Biarritz. \n\n For this opportunity, we are aiming to hire within the D-F level range .\n If you're still wondering whether this could be the best move for you, take a look at this article from Lucie Leflour, our Sales Lead in France. \n\nEverything else is a plus. We care about having a diversity of experiences, profiles and backgrounds in our team.\n\n🙌 Perks & Benefits \n At Alan, we believe that being in good health is a basic need , and it starts with our employees. This is why Alaners are provided with a stimulating environment and perks ensuring they are happy, efficient and spend only high-quality time with co-workers.\n Therefore, we offer: \n • Fair rewards . Generous equity packages complement your base salary, for permanent contracts only. \n\n• Flexible office with hybrid setup . Amazing office space at our Paris HQ or sponsored co-working hubs in Bordeaux, Marseille, Lyon, Annecy, Nantes or Biarritz.\n\n• All the tools you need . Top of the range equipment: Macbook Air, keyboard, laptop stand, monitor, and Bose noise-canceling headphones.\n\n• Flexible vacation policy and flexible working hours . Organize your time as you wish.\n\n• Delightful healthcare insurance: Extremely comprehensive health insurance - 100% for you and your children, 90-100% for partners depending on your country (permanent contracts only). \n\n• Transport . Generous transit benefit\n\n• Learning & Training opportunities . A highly flexible training policy free books and budget to attend and speak at conferences if the opportunity arises.\n\n• Personal growth through coaching : At Alan, coaching isn't just a perk - it's core to who we are. Every Alaner is paired with a dedicated coach from day one, who helps maximize their impact, nurture engagement, and navigate Alan's values to develop their full potential. Learn more about our coaching culture . \n\n• Parental leave . Extended parental leave for all new parents, for permanent contracts only. \n\n Important note: we hire people, not roles. \n If you're excited about this opportunity but don't check every box, we'd love to hear from you. Everyone, no matter how underrepresented, should feel free to apply as it can only bring learnings or success.\n If you identify yourself as a woman : Did you know that research shows women often apply only when meeting 100% of requirements?\n Remember, this is just a guide, not a checklist. \n We'll be thrilled to receive your application!\n 🔖 Check out our About Alan and Career pages, as well as our Medium , blog and Glassdoor page for more info.\n\n #LI-DNP\n Find Jobs in France on Arbeitnow",
+   "description": "Health can’t wait . \n Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t.\n Alan exists to end the wait.\n Health is a universal right, and we believe this right can only become real when it’s coupled with prevention. We need to stop treating health as something we repair and start treating it as something we build, every day. It’s not solely a question of willpower. It’s the healthcare system itself that needs to work for everyone, in a sustainable way.\n So we are building the new standard in prevention insurance. Alan is the first company that integrates insurance, prevention, and care into a single, acclaimed user experience.\n We are on an incredible journey to build a global leading company, with a unique culture . We already partner with 40K+ companies of all sizes, serving more than 1M+ members, and have reached €800M+ in ARR.\n Prevention as the new norm. That's what we're building with our team of 1000+ people. If it speaks to you: we're hiring across France, Spain, Belgium, and Canada. And beyond.\n\n Disclaimer: We're open to hire Account Executives across our Paris, Bordeaux, Marseille, Lyon, Annecy, Nantes and Biarritz offices. \n\n ⭐️ The Enterprise Account Executive job\n We’re expanding our Sales team in France and are looking for a ‘full-stack’ Enterprise Sales to engage with prospects and turn them into happy Alan customers. You will join a team that mostly focuses on large or very large companies from Tech, Syntec, HCR, and B2B services, interacting with everyone from HR executives to CEOs.\n\n Why is this segment interesting? \n • Diverse workforce : Mix of 60% cadres / 40% non-cadres, often with subsidiaries or multi-site operations, ranging from highly tech-savvy employees to those requiring digital adoption support.\n\n• Critical challenges : Multi-stakeholder decision processes involving HRD, CFO, CEO, Payroll, CSE, Legal, Purchasing, Comp & Ben, Accounting, Brokers (creating multiple potential blockers), long sales cycles (multi-year conversations), RFP processes requiring deep audits and product customization, and strong influence from unions/CSE who can co-manage health insurance topics;\n\n• Company profiles : Flagship companies (widely known brands), groups with standalone entities or subsidiaries, often with focus on employee wellbeing (QVT programs, Great Place to Work), modern company culture, and strategic communication about digitization or employer brand attractiveness;\n\n• HR priorities : Increasing productivity, obtaining fair and competitive pricing, contributing to employee well-being through customized health plans, simplifying HR processes with digital platforms, and managing change management concerns when implementing new health insurance (biggest fear for large companies)\n\n• Critical business characteristics : This segment requires breadth & depth of expertise to navigate complex organizations, account-based strategies with Key Account Management approach, early engagement in company roadmaps, face-to-face meetings, co-creation of insurance and digital products (tailored offers considering past results, specific regimes, demographics, payroll system integration), and ability to work through RFPs and with brokers. Sales cycles are volatile with high stakes: 1 deal = 50% of annual target for Enterprise AEs.\n\n Our approach for Enterprise companies positions Alan as a strategic partner in health rather than just an insurance provider, emphasizing our digital platform for fluid UX, customized health plans at fair pricing, and health/well-being services. Success requires leveraging high-level connections, building professional materials, and potentially creating exclusive \"Health Clubs\" or labels for early adopters.\n\n What will you do with us? \n You’ll own the entire sales cycle, from prospecting to closing. In our Enterprise Sales team, you will deal with companies with more than 300 employees, including all CAC40 companies. \n At Alan, Account Executives drive deals and close strategic opportunities with prospects . We sometimes handle some customer relationships to ensure the best possible onboarding. You’ll educate prospects, provide inspiring product demos, and onboard key stakeholders, making the transition from prospect to customer seamless.\n We expect you to understand and apply the Alan Smart & Soft selling method . This method ensures the prospect experience is an integral part of the overall Alan customer experience—making it pleasant and delightful for everyone. We expect you to be instructive to prospects (Smart), as well as to define the best personalized high-touch strategy that suits best each prospect (Soft).\n You’ll also help us grow and improve as a company , challenging us to enhance our product(s), methods, and strategy, and getting involved in initiatives to expand our customer base.\n Take a look at this testimonial from Emilie Quellec and watch Julien Plessis , both part of the Enterprise Sales team 👀 \n\n ⭐ Is it you we’re looking for?\n You’ll be a great fit for the Enterprise team at Alan if you: \n • Have at least 8 years of experience in Sales, including at least 2 years managing the whole Enterprise Sales cycle, from prospecting to closing.\n\n• Have full working proficiency in French (C2 and above) and an advanced level in English .\n\n• Are highly organized with exceptional follow-up skills ;\n\n• Have empathy and are passionate about understanding and solving prospects' problems;\n\n• Can influence through persuasion, negotiation, and consensus-building;\n\n• Have a deep understanding of value drivers in recurring revenue business models;\n\n• Have a great attitude and ability to collaborate in a small team;\n\n• Are eager to learn fast and make an impact from day 1;\n\n• Are based in (or willing to relocate to) Paris, Bordeaux, Marseille, Lyon, Annecy, Nantes or Biarritz. \n\n For this opportunity, we are aiming to hire within the D-F level range .\n If you're still wondering whether this could be the best move for you, take a look at this article from Lucie Leflour, our Sales Lead in France. \n\nEverything else is a plus. We care about having a diversity of experiences, profiles and backgrounds in our team.\n\n🙌 Perks & Benefits \n At Alan, we believe that being in good health is a basic need , and it starts with our employees. This is why Alaners are provided with a stimulating environment and perks ensuring they are happy, efficient and spend only high-quality time with co-workers.\n Therefore, we offer: \n • Fair rewards . Generous equity packages complement your base salary, for permanent contracts only. \n\n• Flexible office with hybrid setup . Amazing office space at our Paris HQ or sponsored co-working hubs in Bordeaux, Marseille, Lyon, Annecy, Nantes or Biarritz.\n\n• All the tools you need . Top of the range equipment: Macbook Air, keyboard, laptop stand, monitor, and Bose noise-canceling headphones.\n\n• Flexible vacation policy and flexible working hours . Organize your time as you wish.\n\n• Delightful healthcare insurance: Extremely comprehensive health insurance - 100% for you and your children, 90-100% for partners depending on your country (permanent contracts only). \n\n• Transport . Generous transit benefit\n\n• Learning & Training opportunities . A highly flexible training policy free books and budget to attend and speak at conferences if the opportunity arises.\n\n• Personal growth through coaching : At Alan, coaching isn't just a perk - it's core to who we are. Every Alaner is paired with a dedicated coach from day one, who helps maximize their impact, nurture engagement, and navigate Alan's values to develop their full potential. Learn more about our coaching culture . \n\n• Parental leave . Extended parental leave for all new parents, for permanent contracts only. \n\n Important note: we hire people, not roles. \n If you're excited about this opportunity but don't check every box, we'd love to hear from you. Everyone, no matter how underrepresented, should feel free to apply as it can only bring learnings or success.\n If you identify yourself as a woman : Did you know that research shows women often apply only when meeting 100% of requirements?\n Remember, this is just a guide, not a checklist. \n We'll be thrilled to receive your application!\n 🔖 Check out our About Alan and Career pages, as well as our Medium , blog and Glassdoor page for more info.\n\n #LI-DNP\n Find more English Speaking Jobs in France on Arbeitnow",
    "contactEmail": null,
    "contract": "Full Time",
    "salary": "",

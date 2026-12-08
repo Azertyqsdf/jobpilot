@@ -3157,8 +3157,9 @@
     "name": "MILLE ET UN CADEAUX",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T20:37:50.249Z",
-    "aiTried": true
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-08T22:45:48.892Z"
   },
   "audit conseil impression a c i": {
     "name": "AUDIT CONSEIL IMPRESSION A.C.I.",
@@ -5261,10 +5262,21 @@
   },
   "bureau des talents": {
     "name": "Bureau des Talents",
-    "reason": "site officiel introuvable",
+    "website": "https://www.bureaudestalents.com/",
+    "email": "contact@bureaudestalents.com",
+    "source": "https://www.bureaudestalents.com/contact",
+    "verified": "nom",
+    "kind": "recrutement",
     "v": 3,
-    "checkedAt": "2026-12-05T14:33:29.107Z",
-    "aiTried": true
+    "isRecruiter": true,
+    "sirens": [],
+    "generic": {
+      "email": "contact@bureaudestalents.com",
+      "source": "https://www.bureaudestalents.com/contact"
+    },
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-08T22:45:35.158Z"
   },
   "krome rh": {
     "name": "Krome RH",
@@ -5827,5 +5839,25 @@
     },
     "genericVerdict": "taille inconnue et activité hors recrutement : on préfère ne pas écrire à l'adresse générale",
     "checkedAt": "2026-12-08T16:57:29.086Z"
+  },
+  "domino rh staff lyon": {
+    "name": "Domino RH - Staff Lyon",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-08T22:42:44.520Z"
+  },
+  "selectra": {
+    "name": "Selectra",
+    "website": "https://selectra.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": {
+      "email": "contact@selectra.fr",
+      "source": "https://selectra.fr/contact/"
+    },
+    "genericVerdict": "taille inconnue et activité hors recrutement : on préfère ne pas écrire à l'adresse générale",
+    "checkedAt": "2026-12-08T22:42:53.904Z"
   }
 }
