@@ -1,55 +1,55 @@
 {
-  "startedAt": "2026-12-09T13:36:38.093Z",
+  "startedAt": "2026-12-09T19:05:45.291Z",
   "sources": {
     "arbeitnow": "900 offres",
     "remotive": "78 offres",
     "franceTravail": "accès à l'API « Offres d'emploi » non accordé (autorisation spéciale à demander)",
-    "adzuna": "824 offres",
+    "adzuna": "825 offres",
     "manuel": "1 offre(s)",
     "laBonneBoite": "313 entreprises"
   },
-  "summaries": "résumés automatiques (IA indisponible : Gemini indisponible (gemini-flash-latest: 503, gemini-3.8-flash: 503, gemini-3.7-flash: 503))",
-  "finishedAt": "2026-12-09T13:40:49.242Z",
-  "fetched": 1803,
-  "unique": 1447,
+  "summaries": "résumés automatiques (IA indisponible : Gemini indisponible (gemini-omni-1.2-flash: 429, gemini-omni-1.1-flash: 429, gemini-flash-latest: 0))",
+  "finishedAt": "2026-12-09T19:09:58.322Z",
+  "fetched": 1804,
+  "unique": 1508,
   "kept": 130,
   "zones": {
     "autres": {
-      "trouvees": 783,
+      "trouvees": 845,
       "retenues": 0,
       "exclues": {
-        "aucun mot obligatoire": 87,
-        "note < 75": 783,
-        "lieu hors zone": 586,
-        "mot exclu dans le titre": 110
+        "aucun mot obligatoire": 95,
+        "note < 75": 845,
+        "lieu hors zone": 629,
+        "mot exclu dans le titre": 121
+      }
+    },
+    "Haute-Savoie": {
+      "trouvees": 224,
+      "retenues": 16,
+      "exclues": {
+        "mot exclu dans le titre": 43,
+        "aucun mot obligatoire": 20,
+        "offre trop ancienne": 3
       }
     },
     "Lyon": {
-      "trouvees": 401,
+      "trouvees": 402,
       "retenues": 85,
       "exclues": {
-        "lieu hors zone": 56,
+        "lieu hors zone": 55,
         "mot exclu dans le titre": 45,
-        "aucun mot obligatoire": 36,
+        "aucun mot obligatoire": 33,
         "offre trop ancienne": 4
       }
     },
     "Genève": {
-      "trouvees": 38,
+      "trouvees": 37,
       "retenues": 7,
       "exclues": {
         "lieu hors zone": 1,
         "aucun mot obligatoire": 3,
         "mot exclu dans le titre": 1
-      }
-    },
-    "Haute-Savoie": {
-      "trouvees": 225,
-      "retenues": 16,
-      "exclues": {
-        "mot exclu dans le titre": 44,
-        "aucun mot obligatoire": 22,
-        "offre trop ancienne": 3
       }
     }
   },

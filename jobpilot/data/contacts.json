@@ -297,7 +297,7 @@
     "v": 3,
     "aiTried": false,
     "aliasesTried": true,
-    "checkedAt": "2026-12-09T13:41:47.114Z"
+    "checkedAt": "2026-12-09T19:12:36.963Z"
   },
   "fiducial informatique": {
     "name": "FIDUCIAL INFORMATIQUE",
@@ -3421,7 +3421,7 @@
     "v": 3,
     "aiTried": false,
     "aliasesTried": true,
-    "checkedAt": "2026-12-09T13:41:25.663Z"
+    "checkedAt": "2026-12-09T19:12:19.746Z"
   },
   "caisse reg credit agricole mut ctre est": {
     "name": "CAISSE REG CREDIT AGRICOLE MUT CTRE-EST",
@@ -3429,7 +3429,7 @@
     "v": 3,
     "aiTried": false,
     "aliasesTried": true,
-    "checkedAt": "2026-12-09T13:41:26.281Z"
+    "checkedAt": "2026-12-09T19:12:09.190Z"
   },
   "caisse de credit mutuel du sud est": {
     "name": "CAISSE DE CREDIT MUTUEL DU SUD-EST",
@@ -3437,7 +3437,7 @@
     "v": 3,
     "aiTried": false,
     "aliasesTried": true,
-    "checkedAt": "2026-12-09T13:41:29.504Z"
+    "checkedAt": "2026-12-09T19:12:08.714Z"
   },
   "big company": {
     "name": "BIG COMPANY",
@@ -5885,5 +5885,21 @@
     },
     "genericVerdict": "taille inconnue et activité hors recrutement : on préfère ne pas écrire à l'adresse générale",
     "checkedAt": "2026-12-09T13:34:06.874Z"
+  },
+  "tranemo workwear france": {
+    "name": "TRANEMO WORKWEAR FRANCE",
+    "website": "https://www.tranemoworkwear.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": null,
+    "checkedAt": "2026-12-09T19:09:59.740Z"
+  },
+  "hays internal france": {
+    "name": "Hays Internal France",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-09T19:10:19.899Z"
   }
 }

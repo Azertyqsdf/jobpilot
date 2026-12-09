@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T13:40:49.242Z",
+ "updatedAt": "2026-12-09T19:09:58.322Z",
  "jobs": [
   {
    "tags": [
@@ -1876,7 +1876,7 @@
    "location": "Kanton Genf, Schweiz",
    "remote": false,
    "url": "https://www.adzuna.ch/details/5988625350?utm_medium=api&utm_source=d81896fb",
-   "description": "Ref 2593905 | Date: 2 Déc 2026 As a Key Account Manager (m/f/d) at International SOS, you will support organisations in fulfilling their duty of care and ensuring that their employees are protected from health and safety risks, wherever they are in the world. International SOS is the world’s leading medical and security services company with over 13,000 employees working in 1,200 locations in 90 countries. Established 40 years ago, we have become the market leader for an extensive client base o…",
+   "description": "Ref 2593905 | Date: 2 Dec 2026 As a Key Account Manager (m/f/d) at International SOS, you will support organisations in fulfilling their duty of care and ensuring that their employees are protected from health and safety risks, wherever they are in the world. International SOS is the world’s leading medical and security services company with over 13,000 employees working in 1,200 locations in 90 countries. Established 40 years ago, we have become the market leader for an extensive client base o…",
    "contactEmail": null,
    "contract": "",
    "salary": "",
@@ -2401,6 +2401,52 @@
    "summary": "Description du poste Dans un contexte de forte croissance , nous recherchons un profil rare : un commercial confirmé, capable de construire et animer une équipe tout en restant pleinement productif sur le terrain. Votre capacité à structurer, coacher et performer en parallèle sera le vrai marqueur de réussite.",
    "contactEmailSource": "https://findyourstaff.com/contact",
    "contactEmailWhy": "cabinet de recrutement : l'adresse est lue par les recruteurs"
+  },
+  {
+   "id": "adzuna-5996058481",
+   "source": "Adzuna",
+   "title": "Responsable Commercial(e) – EPI / Vêtements de Protection F/H",
+   "company": "TRANEMO WORKWEAR FRANCE",
+   "location": "Villeurbanne, Lyon",
+   "remote": false,
+   "url": "https://www.adzuna.fr/details/5996058481?utm_medium=api&utm_source=d81896fb",
+   "description": "Rattaché(e) à la direction, vous aurez pour mission de développer les ventes de Tranemo sur un secteur couvrant en priorité le Grand-Est, les Hauts-de-France, la Normandie et la Bourgogne-Franche-Comté. Vous interviendrez auprès des industriels, des grands comptes et des acteurs de la distribution d'EPI afin d'accroître la présence de la marque, de développer de nouveaux partenariats et d'identifier les opportunités commerciales à fort potentiel. Le poste s'inscrit dans une logique de conquête …",
+   "contactEmail": null,
+   "contract": "permanent",
+   "salary": "48000–60000 €",
+   "salaryMin": 48000,
+   "salaryMax": 60000,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-12-09T14:26:00Z",
+   "tags": [
+    "Unknown"
+   ],
+   "score": 90,
+   "reasons": [
+    "Compétences : Direction commerciale, Négociation grands comptes",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Direction commerciale",
+    "Négociation grands comptes"
+   ],
+   "status": "new",
+   "firstSeen": "2026-12-09T19:05:45.291Z",
+   "salaryAnnual": {
+    "min": 48000,
+    "max": 60000,
+    "currency": "EUR",
+    "from": "year",
+    "estimated": false,
+    "known": true,
+    "label": "48 k–60 k € / an"
+   },
+   "viaAgency": false,
+   "viaPlatform": false,
+   "recruiterWhy": "employeur direct",
+   "reference": null,
+   "summary": "Rattaché(e) à la direction, vous aurez pour mission de développer les ventes de Tranemo sur un secteur couvrant en priorité le Grand-Est, les Hauts-de-France, la Normandie et la Bourgogne-Franche-Comté. Le poste s'inscrit dans une logique de conquête …"
   },
   {
    "id": "adzuna-5995522599",
@@ -3249,47 +3295,6 @@
    "summary": "Description du poste : THINKPROJECT est un leader européen des logiciels de la construction, aidant les entreprises d'ingénierie, de BTP et d'infrastructure à gérer leurs projets les plus complexes. Nous recherchons un développeur (H/F) en alternance pour rejoin…"
   },
   {
-   "id": "adzuna-5993395675",
-   "source": "Adzuna",
-   "title": "Développeur Full Stack JS/TS Senior",
-   "company": "Ceebly",
-   "location": "1er-Arrondissement, Lyon",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5993395675?utm_medium=api&utm_source=d81896fb",
-   "description": "Notre client, insurtech développant des solutions digitales d'épargne, recrute un Développeur Full Stack Senior spécialisé en Node.js, TypeScript et React/Next.js. Tu souhaites prendre un sujet métier, comprendre ce qu'il doit résoudre, construire une réponse avec le produit puis la mener jusqu'en production ? Aux côtés de l'Engineering Manager, tu porteras des sujets de bout en bout : cadrage avec le Product Manager et les équipes de gestion, découpage, arbitrages techniques, livraison et suiv…",
-   "contactEmail": null,
-   "contract": "permanent, full_time",
-   "salary": "",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-12-07T14:20:28Z",
-   "tags": [
-    "Emplois Informatique"
-   ],
-   "score": 88,
-   "reasons": [
-    "Compétences : Management d'équipe, JavaScript",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Management d'équipe",
-    "JavaScript"
-   ],
-   "status": "new",
-   "firstSeen": "2026-12-08T05:40:15.456Z",
-   "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
-   },
-   "viaAgency": true,
-   "viaPlatform": false,
-   "recruiterWhy": "l'annonce indique un recrutement pour un client",
-   "reference": null,
-   "summary": "Notre client, insurtech développant des solutions digitales d'épargne, recrute un Développeur Full Stack Senior spécialisé en Node.js, TypeScript et React/Next.js. Tu souhaites prendre un sujet métier, comprendre ce qu'il doit résoudre, construire une réponse avec le produit puis la mener jusqu'en production ?"
-  },
-  {
    "id": "adzuna-5985009125",
    "source": "Adzuna Suisse",
    "title": "Responsable Commercial et Etudes",
@@ -3848,48 +3853,6 @@
    "summary": "Description du poste : Rattaché(e) au Responsable du développement commercial, vous êtes amené à : - Viser la conquête de nouveaux clients au travers de différentes actions de prospection définies (approche directe, réseautage, communication, petit déjeuner, etc) - Participer à l'ouverture de nouveaux comptes suite au "
   },
   {
-   "id": "adzuna-5993412883",
-   "source": "Adzuna",
-   "title": "Ingénieur commercial IT F/H",
-   "company": "Expert & Manager Levallois",
-   "location": "Annecy, Haute-Savoie",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5993412883?utm_medium=api&utm_source=d81896fb",
-   "description": "Description du poste : Rattaché(e) au Responsable du développement commercial, vous êtes amené à : - Viser la conquête de nouveaux clients au travers de différentes actions de prospection définies (approche directe, réseautage, communication, petit déjeuner, etc) - Participer à l'ouverture de nouveaux comptes suite au parrainage d'un client du portefeuille - Détecter des potentiels, qualifier (prise d'informations du prospect) et envoyer la présentation des différentes offres - Proposer des act…",
-   "contactEmail": null,
-   "contract": "permanent",
-   "salary": "",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-12-07T14:26:16Z",
-   "tags": [
-    "Unknown"
-   ],
-   "score": 83,
-   "reasons": [
-    "Compétences : Business development, Prospection B2B, Gestion de portefeuille clients",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Business development",
-    "Prospection B2B",
-    "Gestion de portefeuille clients"
-   ],
-   "status": "new",
-   "firstSeen": "2026-12-08T05:40:15.456Z",
-   "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
-   },
-   "viaAgency": false,
-   "viaPlatform": false,
-   "recruiterWhy": "employeur direct",
-   "reference": null,
-   "summary": "Description du poste : Rattaché(e) au Responsable du développement commercial, vous êtes amené à : - Viser la conquête de nouveaux clients au travers de différentes actions de prospection définies (approche directe, réseautage, communication, petit déjeuner, etc) - Participer à l'ouverture de nouveaux comptes suite au "
-  },
-  {
    "id": "adzuna-5986285709",
    "source": "Adzuna",
    "title": "Ingénieur Commercial Modernisation (H/F) - Annecy",
@@ -3931,6 +3894,48 @@
    "reference": null,
    "summary": "En tant qu'ingénieur commercial, vous assurez le développement du chiffre d'affaires et la fidélisation de votre portefeuille clients. Vos missions consistent à déployer un plan d'action commercial et à piloter les projets de modernisation et de transformation.",
    "summaryAi": true
+  },
+  {
+   "id": "adzuna-5993412883",
+   "source": "Adzuna",
+   "title": "Ingénieur commercial IT F/H",
+   "company": "Expert & Manager Levallois",
+   "location": "Annecy, Haute-Savoie",
+   "remote": false,
+   "url": "https://www.adzuna.fr/details/5993412883?utm_medium=api&utm_source=d81896fb",
+   "description": "Description du poste : Rattaché(e) au Responsable du développement commercial, vous êtes amené à : - Viser la conquête de nouveaux clients au travers de différentes actions de prospection définies (approche directe, réseautage, communication, petit déjeuner, etc) - Participer à l'ouverture de nouveaux comptes suite au parrainage d'un client du portefeuille - Détecter des potentiels, qualifier (prise d'informations du prospect) et envoyer la présentation des différentes offres - Proposer des act…",
+   "contactEmail": null,
+   "contract": "permanent",
+   "salary": "",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-12-07T14:26:16Z",
+   "tags": [
+    "Unknown"
+   ],
+   "score": 83,
+   "reasons": [
+    "Compétences : Business development, Prospection B2B, Gestion de portefeuille clients",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Business development",
+    "Prospection B2B",
+    "Gestion de portefeuille clients"
+   ],
+   "status": "new",
+   "firstSeen": "2026-12-08T05:40:15.456Z",
+   "salaryAnnual": {
+    "label": "Salaire annuel non indiqué",
+    "known": false
+   },
+   "viaAgency": false,
+   "viaPlatform": false,
+   "recruiterWhy": "employeur direct",
+   "reference": null,
+   "summary": "Description du poste : Rattaché(e) au Responsable du développement commercial, vous êtes amené à : - Viser la conquête de nouveaux clients au travers de différentes actions de prospection définies (approche directe, réseautage, communication, petit déjeuner, etc) - Participer à l'ouverture de nouveaux comptes suite au "
   },
   {
    "id": "adzuna-5994616045",
@@ -3977,48 +3982,6 @@
    "recruiterWhy": "cabinet / agence de recrutement connu",
    "reference": null,
    "summary": "Rattachée à la direction de bureau, la personne recrutée débute son parcours sur une mission 100% dédiée à la prospection commerciale afin de conquérir de nouveaux marchés et d'ouvrir des comptes."
-  },
-  {
-   "id": "adzuna-5990505462",
-   "source": "Adzuna",
-   "title": "Ingénieur Commercial",
-   "company": "Direct Emploi",
-   "location": "1er-Arrondissement, Lyon",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5990505462?utm_medium=api&utm_source=d81896fb",
-   "description": "Description du poste : Business Developer - Énergie & IA (H/F) Rejoignez une entreprise innovante qui transforme la gestion de l'énergie grâce à l'intelligence artificielle.Notre client Dans un contexte de forte croissance, ils recherchent un(e) Ingénieur pour renforcer leur équipe commerciale. Vos missionsEn tant que Business Developer, vous êtes au cœur du développement commercial :Prospection & développement de portefeuilleIdentifier et cibler des prospects à fort potentiel (GMS, logistique,…",
-   "contactEmail": null,
-   "contract": "",
-   "salary": "",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-12-05T05:49:54Z",
-   "tags": [
-    "Unknown"
-   ],
-   "score": 83,
-   "reasons": [
-    "Compétences : Business development, Prospection B2B, Supply chain & logistique",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Business development",
-    "Prospection B2B",
-    "Supply chain & logistique"
-   ],
-   "status": "new",
-   "firstSeen": "2026-12-09T13:29:44.433Z",
-   "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
-   },
-   "viaAgency": true,
-   "viaPlatform": false,
-   "recruiterWhy": "l'annonce indique un recrutement pour un client",
-   "reference": null,
-   "summary": "Vos missionsEn tant que Business Developer, vous êtes au cœur du développement commercial :Prospection & développement de portefeuilleIdentifier et cibler des prospects à fort potentiel (GMS, logistique,…"
   },
   {
    "id": "adzuna-5984705538",
@@ -4438,7 +4401,7 @@
    "location": "Geneva",
    "remote": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/sonarsource/enterprise-account-executive-spanish-and-italian-speaker-geneva-344349",
-   "description": "Who is Sonar? \n\n Sonar enables organizations to ship agentic code with confidence. Code creation is abundant, but confidence is scarce. Our core platform, SonarQube, verifies over 750 billion lines of code every day, delivering agentic verification and governance for all code. Trusted by more than 7 million developers and 75% of the Fortune 100, including teams at Nvidia, ServiceNow, Booking.com , Goldman Sachs, AstraZeneca, and Ford Motor Company, Sonar enables organizations to reduce outages, improve security, and lower the cost and risk of agentic software development.\n\nFounded in Geneva and now headquartered in Austin, Texas, Sonar has a global team working across offices and hubs, including Silicon Valley, London, Bochum, Barcelona, Singapore, Tokyo, and the Washington, D.C. area. At Sonar, we’re enabling enterprises to build agentic software factories that can move quickly while maintaining the control, consistency and evidence required to ship with confidence. \n\n On a daily basis, you will \n\n• Generate new leads and opportunities within an assigned territory, leading to closing business enabling you to exceed your revenue targets quarterly and yearly. \n\n• Manage prospecting sales efforts to target key accounts and work with the channel partners to generate a pipeline in your territory.\n\n• Use multi-channel strategy to engage with your prospects (Linked-In, email, videos, cold calls, meetings, etc.) and execute them to convert identified prospects into new logos. \n\n• Take ownership of your book of business: document the buying criteria, the buying process, the next steps and owners, and ensure pipeline accuracy based on evidence.\n\n• Size and quote customer software license needs.\n\n• Interact with prospects over phone, email, video conference, and on-site meetings when necessary.\n\n• Support marketing efforts with account-based customer-focused marketing campaigns.\n\n• Proactively engage in building, growing, and sharing sales team best practices.\n\n• Accurately capture and report all aspects of account and opportunity information within the SFDC platform.\n\n• Utilize Salesforce.com to set daily activity and accurately forecast opportunity pipeline.\n\n The hard skills you will demonstrate \n\n• Proven successful 5+ years of experience in a B2B sales role, ideally in a SaaS or subscription model.\n\n• Focus on building and managing customer relationships.\n\n• Experience selling a technical product to a technical buyer.\n\n• Proven expertise in territory planning and prospecting, using various channels and tools for prospecting, such as Zoominfo, SalesLoft, LinkedIn, calling, and networking.\n\n• Expertise in navigating and growing a pipeline in prospect accounts and taking a deal from Lead Qualification to Closed Won.\n\n• Familiarity in supporting and selling to large enterprise customers and managing and negotiating (> 50k USD) enterprise deals.\n\n• Ability to drive the sales process effectively through phone calls, emails, and virtual and on-site meetings.\n\n• Proficiency in communicating with executive-level contacts and delivering value messages based on the persona you are engaging with (bottom/up and top/down approach)\n\n• Salesforce.com expertise; you know it and can’t imagine sales without it.\n\n• Customer-Centric focus; We Want Happy Customers.\n\n• Written and spoken English at a professional level. \n\n The soft skills you will demonstrate \n\n• Strong communication and listening skills: handling objections and taking feedback and coaching.\n\n• Team player interested in seeing the company goals achieved alongside the team and individual goals.\n\n• Self-driven, desire to succeed, hungry and proactive attitude.\n\n• Language skills: Spanish and Italian \n\n We value diversity, equity, and inclusion \n\n At Sonar, we believe that our diversity is our strength. We are a global company that values and respects different backgrounds, perspectives, and cultures. We are committed to fostering a diverse and inclusive work environment where everyone feels valued and empowered to contribute their best. We are proud to be an equal opportunity employer and welcome all qualified applicants, regardless of race, color, religion, gender, gender identity or expression, sexual orientation, national origin, genetics, disability, age, or veteran status. \n\n If you need any accommodation, please reach out to us at . \n\n All offers of employment at Sonar are contingent upon the results of a comprehensive background check and reference verification conducted before the start date. \n\n We do not currently support visa candidates in the US. \n\n Applications that are submitted through agencies or third party recruiters will not be considered. \n\n In-office culture \n\n We're intentional about this. We believe the best teams are built in the room together. Three anchor days — Mondays, Tuesdays, and Thursdays — create the collaboration rhythm that makes a hub office worth having. \n\n Candidates need to be genuinely based in the location the role is posted — if that's not where you are today, we're happy to support relocation for the right person.\n\n We value diversity, equity, and inclusion \n\n At Sonar, we believe that our diversity is our strength. We are a global company that values and respects different backgrounds, perspectives, and cultures. We are committed to fostering a diverse and inclusive work environment where everyone feels valued and empowered to contribute their best. We are proud to be an equal opportunity employer and welcome all qualified applicants, regardless of race, color, religion, gender, gender identity or expression, sexual orientation, national origin, genetics, disability, age, or veteran status.\n\n If you need any accommodation, please reach out to us at All offers of employment at Sonar are contingent upon the results of a comprehensive background check and reference verification conducted before the start date. \n\n Applications that are submitted through agencies or third party recruiters will not be considered. \n\n Find more English Speaking Jobs in Switzerland on Arbeitnow",
+   "description": "Who is Sonar? \n\n Sonar enables organizations to ship agentic code with confidence. Code creation is abundant, but confidence is scarce. Our core platform, SonarQube, verifies over 750 billion lines of code every day, delivering agentic verification and governance for all code. Trusted by more than 7 million developers and 75% of the Fortune 100, including teams at Nvidia, ServiceNow, Booking.com , Goldman Sachs, AstraZeneca, and Ford Motor Company, Sonar enables organizations to reduce outages, improve security, and lower the cost and risk of agentic software development.\n\nFounded in Geneva and now headquartered in Austin, Texas, Sonar has a global team working across offices and hubs, including Silicon Valley, London, Bochum, Barcelona, Singapore, Tokyo, and the Washington, D.C. area. At Sonar, we’re enabling enterprises to build agentic software factories that can move quickly while maintaining the control, consistency and evidence required to ship with confidence. \n\n On a daily basis, you will \n\n• Generate new leads and opportunities within an assigned territory, leading to closing business enabling you to exceed your revenue targets quarterly and yearly. \n\n• Manage prospecting sales efforts to target key accounts and work with the channel partners to generate a pipeline in your territory.\n\n• Use multi-channel strategy to engage with your prospects (Linked-In, email, videos, cold calls, meetings, etc.) and execute them to convert identified prospects into new logos. \n\n• Take ownership of your book of business: document the buying criteria, the buying process, the next steps and owners, and ensure pipeline accuracy based on evidence.\n\n• Size and quote customer software license needs.\n\n• Interact with prospects over phone, email, video conference, and on-site meetings when necessary.\n\n• Support marketing efforts with account-based customer-focused marketing campaigns.\n\n• Proactively engage in building, growing, and sharing sales team best practices.\n\n• Accurately capture and report all aspects of account and opportunity information within the SFDC platform.\n\n• Utilize Salesforce.com to set daily activity and accurately forecast opportunity pipeline.\n\n The hard skills you will demonstrate \n\n• Proven successful 5+ years of experience in a B2B sales role, ideally in a SaaS or subscription model.\n\n• Focus on building and managing customer relationships.\n\n• Experience selling a technical product to a technical buyer.\n\n• Proven expertise in territory planning and prospecting, using various channels and tools for prospecting, such as Zoominfo, SalesLoft, LinkedIn, calling, and networking.\n\n• Expertise in navigating and growing a pipeline in prospect accounts and taking a deal from Lead Qualification to Closed Won.\n\n• Familiarity in supporting and selling to large enterprise customers and managing and negotiating (> 50k USD) enterprise deals.\n\n• Ability to drive the sales process effectively through phone calls, emails, and virtual and on-site meetings.\n\n• Proficiency in communicating with executive-level contacts and delivering value messages based on the persona you are engaging with (bottom/up and top/down approach)\n\n• Salesforce.com expertise; you know it and can’t imagine sales without it.\n\n• Customer-Centric focus; We Want Happy Customers.\n\n• Written and spoken English at a professional level. \n\n The soft skills you will demonstrate \n\n• Strong communication and listening skills: handling objections and taking feedback and coaching.\n\n• Team player interested in seeing the company goals achieved alongside the team and individual goals.\n\n• Self-driven, desire to succeed, hungry and proactive attitude.\n\n• Language skills: Spanish and Italian \n\n We value diversity, equity, and inclusion \n\n At Sonar, we believe that our diversity is our strength. We are a global company that values and respects different backgrounds, perspectives, and cultures. We are committed to fostering a diverse and inclusive work environment where everyone feels valued and empowered to contribute their best. We are proud to be an equal opportunity employer and welcome all qualified applicants, regardless of race, color, religion, gender, gender identity or expression, sexual orientation, national origin, genetics, disability, age, or veteran status. \n\n If you need any accommodation, please reach out to us at . \n\n All offers of employment at Sonar are contingent upon the results of a comprehensive background check and reference verification conducted before the start date. \n\n We do not currently support visa candidates in the US. \n\n Applications that are submitted through agencies or third party recruiters will not be considered. \n\n In-office culture \n\n We're intentional about this. We believe the best teams are built in the room together. Three anchor days — Mondays, Tuesdays, and Thursdays — create the collaboration rhythm that makes a hub office worth having. \n\n Candidates need to be genuinely based in the location the role is posted — if that's not where you are today, we're happy to support relocation for the right person.\n\n We value diversity, equity, and inclusion \n\n At Sonar, we believe that our diversity is our strength. We are a global company that values and respects different backgrounds, perspectives, and cultures. We are committed to fostering a diverse and inclusive work environment where everyone feels valued and empowered to contribute their best. We are proud to be an equal opportunity employer and welcome all qualified applicants, regardless of race, color, religion, gender, gender identity or expression, sexual orientation, national origin, genetics, disability, age, or veteran status.\n\n If you need any accommodation, please reach out to us at All offers of employment at Sonar are contingent upon the results of a comprehensive background check and reference verification conducted before the start date. \n\n Applications that are submitted through agencies or third party recruiters will not be considered. \n\n Find Jobs in Switzerland on Arbeitnow",
    "contactEmail": null,
    "contract": "Full-time",
    "salary": "",
@@ -4557,6 +4520,54 @@
    "recruiterWhy": "l'annonce indique un recrutement pour un client",
    "reference": null,
    "summary": "Vos missions Rattaché(e) au Responsable Commercial et après une période d'intégration et de formation, vous aurez pour principales missions : - Développer et fidéliser un portefeuille de clients professionnels et …"
+  },
+  {
+   "id": "adzuna-5996058681",
+   "source": "Adzuna",
+   "title": "Business Developer - Secteur du Recrutement F/H",
+   "company": "Hays Internal France",
+   "location": "Lyon, Rhône",
+   "remote": false,
+   "url": "https://www.adzuna.fr/details/5996058681?utm_medium=api&utm_source=d81896fb",
+   "description": "Aujourd'hui on recherche notre futur(e) Consultant(e) en Recrutement pour rejoindre notre bureau de Lyon. Ton quotidien chez HAYS : Côté business : Développe ton portefeuille clients avec audace et curiosité Prospecte, négocie, finalise : tu aimes relever des défis Comprends les besoins clients et propose des solutions sur-mesure Va sur le terrain rencontrer tes clients et créer du lien Atteins tes objectifs et sois acteur de ta réussite Côté recrutement : Chasse les meilleurs talents avec en g…",
+   "contactEmail": null,
+   "contract": "permanent",
+   "salary": "29000–31000 €",
+   "salaryMin": 29000,
+   "salaryMax": 31000,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-12-09T14:26:02Z",
+   "tags": [
+    "Unknown"
+   ],
+   "score": 80,
+   "reasons": [
+    "Compétences : Business development, Prospection B2B, Gestion de portefeuille clients, Recrutement",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Business development",
+    "Prospection B2B",
+    "Gestion de portefeuille clients",
+    "Recrutement"
+   ],
+   "status": "new",
+   "firstSeen": "2026-12-09T19:05:45.291Z",
+   "salaryAnnual": {
+    "min": 29000,
+    "max": 31000,
+    "currency": "EUR",
+    "from": "year",
+    "estimated": false,
+    "known": true,
+    "label": "29 k–31 k € / an"
+   },
+   "viaAgency": true,
+   "viaPlatform": false,
+   "recruiterWhy": "cabinet / agence de recrutement connu",
+   "reference": null,
+   "summary": "Aujourd'hui on recherche notre futur(e) Consultant(e) en Recrutement pour rejoindre notre bureau de Lyon."
   },
   {
    "id": "adzuna-5990509911",
@@ -4993,6 +5004,46 @@
    "summary": "Alliant l'agilité d'équipes locales à la solidité d'un grand groupe, nous créons un rôle clé de Responsable Commercial (F/H). Ce poste s'adresse à un profil développeur capable d'allier pré…"
   },
   {
+   "id": "adzuna-5992910535",
+   "source": "Adzuna",
+   "title": "Responsable Commercial Électrotechnique Itinérant H/F",
+   "company": "Direct Emploi",
+   "location": "1er-Arrondissement, Lyon",
+   "remote": false,
+   "url": "https://www.adzuna.fr/details/5992910535?utm_medium=api&utm_source=d81896fb",
+   "description": "Description du poste : Notre client est une entreprise reconnue dans l'environnement de l'électrotechnique et de la distribution électrique. Grâce à son expertise technique, elle accompagne ses clients dans leurs projets en proposant des solutions à forte valeur ajoutée. Présente sur un marché dynamique, elle se distingue par la qualité de son accompagnement, sa proximité avec ses partenaires et sa capacité à répondre aux enjeux techniques des professionnels du secteur. Dans le cadre de son dév…",
+   "contactEmail": null,
+   "contract": "",
+   "salary": "",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-12-07T05:58:58Z",
+   "tags": [
+    "Unknown"
+   ],
+   "score": 78,
+   "reasons": [
+    "Compétences : Direction commerciale",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Direction commerciale"
+   ],
+   "status": "new",
+   "firstSeen": "2026-12-08T05:40:15.456Z",
+   "salaryAnnual": {
+    "label": "Salaire annuel non indiqué",
+    "known": false
+   },
+   "viaAgency": true,
+   "viaPlatform": false,
+   "recruiterWhy": "l'annonce indique un recrutement pour un client",
+   "reference": null,
+   "summary": "Description du poste : Notre client est une entreprise reconnue dans l'environnement de l'électrotechnique et de la distribution électrique. Grâce à son expertise technique, elle accompagne ses clients dans leurs projets en proposant des solutions à forte valeur ajoutée."
+  },
+  {
    "id": "adzuna-5991629112",
    "source": "Adzuna",
    "title": "Responsable Commercial Électrotechnique Itinéra H/F (CDI)",
@@ -5071,46 +5122,6 @@
    "recruiterWhy": "l'annonce indique un recrutement pour un client",
    "reference": null,
    "summary": "Notre client évolue dans l'univers des solutions d'automatisation industrielle et du mouvement linéaire. Présent sur des marchés internationaux, notre client favorise la proximité avec sa clientèle, l'innovation et la qualité de service."
-  },
-  {
-   "id": "adzuna-5992910535",
-   "source": "Adzuna",
-   "title": "Responsable Commercial Électrotechnique Itinérant H/F",
-   "company": "Direct Emploi",
-   "location": "1er-Arrondissement, Lyon",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5992910535?utm_medium=api&utm_source=d81896fb",
-   "description": "Description du poste : Notre client est une entreprise reconnue dans l'environnement de l'électrotechnique et de la distribution électrique. Grâce à son expertise technique, elle accompagne ses clients dans leurs projets en proposant des solutions à forte valeur ajoutée. Présente sur un marché dynamique, elle se distingue par la qualité de son accompagnement, sa proximité avec ses partenaires et sa capacité à répondre aux enjeux techniques des professionnels du secteur. Dans le cadre de son dév…",
-   "contactEmail": null,
-   "contract": "",
-   "salary": "",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-12-07T05:58:58Z",
-   "tags": [
-    "Unknown"
-   ],
-   "score": 78,
-   "reasons": [
-    "Compétences : Direction commerciale",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Direction commerciale"
-   ],
-   "status": "new",
-   "firstSeen": "2026-12-08T05:40:15.456Z",
-   "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
-   },
-   "viaAgency": true,
-   "viaPlatform": false,
-   "recruiterWhy": "l'annonce indique un recrutement pour un client",
-   "reference": null,
-   "summary": "Description du poste : Notre client est une entreprise reconnue dans l'environnement de l'électrotechnique et de la distribution électrique. Grâce à son expertise technique, elle accompagne ses clients dans leurs projets en proposant des solutions à forte valeur ajoutée."
   },
   {
    "id": "adzuna-5989619280",
@@ -5366,34 +5377,33 @@
    "summary": "At Julius Baer, we celebrate and value the individual qualities you bring, enabling you to be impactful, to be entrepreneurial, to be empowered, and to create value beyond wealth. Let’s shape the future of wealth management together."
   },
   {
-   "id": "arbeitnow-enterprise-account-executive-paris-france-bordeaux-france-lyon-france-marseille-france-biarritz-france-nantes-",
+   "id": "arbeitnow-sales-team-lead-bdr-small-mid-market-paris-france-bordeaux-france-lyon-france-marseille-france-biarritz-france",
    "source": "Arbeitnow",
-   "title": "Enterprise Account Executive",
+   "title": "Sales Team Lead (BDR / Small / Mid-market)",
    "company": "Alan",
    "location": "Paris, France; Bordeaux, France; Lyon, France; Marseille, France; Biarritz, France; Nantes, France; Annecy, France",
    "remote": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/alan/enterprise-account-executive-paris-france-bordeaux-france-lyon-france-marseille-france-biarritz-france-nantes-france-annecy-france-435532",
-   "description": "Health can’t wait . \n Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t.\n Alan exists to end the wait.\n Health is a universal right, and we believe this right can only become real when it’s coupled with prevention. We need to stop treating health as something we repair and start treating it as something we build, every day. It’s not solely a question of willpower. It’s the healthcare system itself that needs to work for everyone, in a sustainable way.\n So we are building the new standard in prevention insurance. Alan is the first company that integrates insurance, prevention, and care into a single, acclaimed user experience.\n We are on an incredible journey to build a global leading company, with a unique culture . We already partner with 40K+ companies of all sizes, serving more than 1M+ members, and have reached €800M+ in ARR.\n Prevention as the new norm. That's what we're building with our team of 1000+ people. If it speaks to you: we're hiring across France, Spain, Belgium, and Canada. And beyond.\n\n Disclaimer: We're open to hire Account Executives across our Paris, Bordeaux, Marseille, Lyon, Annecy, Nantes and Biarritz offices. \n\n ⭐️ The Enterprise Account Executive job\n We’re expanding our Sales team in France and are looking for a ‘full-stack’ Enterprise Sales to engage with prospects and turn them into happy Alan customers. You will join a team that mostly focuses on large or very large companies from Tech, Syntec, HCR, and B2B services, interacting with everyone from HR executives to CEOs.\n\n Why is this segment interesting? \n • Diverse workforce : Mix of 60% cadres / 40% non-cadres, often with subsidiaries or multi-site operations, ranging from highly tech-savvy employees to those requiring digital adoption support.\n\n• Critical challenges : Multi-stakeholder decision processes involving HRD, CFO, CEO, Payroll, CSE, Legal, Purchasing, Comp & Ben, Accounting, Brokers (creating multiple potential blockers), long sales cycles (multi-year conversations), RFP processes requiring deep audits and product customization, and strong influence from unions/CSE who can co-manage health insurance topics;\n\n• Company profiles : Flagship companies (widely known brands), groups with standalone entities or subsidiaries, often with focus on employee wellbeing (QVT programs, Great Place to Work), modern company culture, and strategic communication about digitization or employer brand attractiveness;\n\n• HR priorities : Increasing productivity, obtaining fair and competitive pricing, contributing to employee well-being through customized health plans, simplifying HR processes with digital platforms, and managing change management concerns when implementing new health insurance (biggest fear for large companies)\n\n• Critical business characteristics : This segment requires breadth & depth of expertise to navigate complex organizations, account-based strategies with Key Account Management approach, early engagement in company roadmaps, face-to-face meetings, co-creation of insurance and digital products (tailored offers considering past results, specific regimes, demographics, payroll system integration), and ability to work through RFPs and with brokers. Sales cycles are volatile with high stakes: 1 deal = 50% of annual target for Enterprise AEs.\n\n Our approach for Enterprise companies positions Alan as a strategic partner in health rather than just an insurance provider, emphasizing our digital platform for fluid UX, customized health plans at fair pricing, and health/well-being services. Success requires leveraging high-level connections, building professional materials, and potentially creating exclusive \"Health Clubs\" or labels for early adopters.\n\n What will you do with us? \n You’ll own the entire sales cycle, from prospecting to closing. In our Enterprise Sales team, you will deal with companies with more than 300 employees, including all CAC40 companies. \n At Alan, Account Executives drive deals and close strategic opportunities with prospects . We sometimes handle some customer relationships to ensure the best possible onboarding. You’ll educate prospects, provide inspiring product demos, and onboard key stakeholders, making the transition from prospect to customer seamless.\n We expect you to understand and apply the Alan Smart & Soft selling method . This method ensures the prospect experience is an integral part of the overall Alan customer experience—making it pleasant and delightful for everyone. We expect you to be instructive to prospects (Smart), as well as to define the best personalized high-touch strategy that suits best each prospect (Soft).\n You’ll also help us grow and improve as a company , challenging us to enhance our product(s), methods, and strategy, and getting involved in initiatives to expand our customer base.\n Take a look at this testimonial from Emilie Quellec and watch Julien Plessis , both part of the Enterprise Sales team 👀 \n\n ⭐ Is it you we’re looking for?\n You’ll be a great fit for the Enterprise team at Alan if you: \n • Have at least 8 years of experience in Sales, including at least 2 years managing the whole Enterprise Sales cycle, from prospecting to closing.\n\n• Have full working proficiency in French (C2 and above) and an advanced level in English .\n\n• Are highly organized with exceptional follow-up skills ;\n\n• Have empathy and are passionate about understanding and solving prospects' problems;\n\n• Can influence through persuasion, negotiation, and consensus-building;\n\n• Have a deep understanding of value drivers in recurring revenue business models;\n\n• Have a great attitude and ability to collaborate in a small team;\n\n• Are eager to learn fast and make an impact from day 1;\n\n• Are based in (or willing to relocate to) Paris, Bordeaux, Marseille, Lyon, Annecy, Nantes or Biarritz. \n\n For this opportunity, we are aiming to hire within the D-F level range .\n If you're still wondering whether this could be the best move for you, take a look at this article from Lucie Leflour, our Sales Lead in France. \n\nEverything else is a plus. We care about having a diversity of experiences, profiles and backgrounds in our team.\n\n🙌 Perks & Benefits \n At Alan, we believe that being in good health is a basic need , and it starts with our employees. This is why Alaners are provided with a stimulating environment and perks ensuring they are happy, efficient and spend only high-quality time with co-workers.\n Therefore, we offer: \n • Fair rewards . Generous equity packages complement your base salary, for permanent contracts only. \n\n• Flexible office with hybrid setup . Amazing office space at our Paris HQ or sponsored co-working hubs in Bordeaux, Marseille, Lyon, Annecy, Nantes or Biarritz.\n\n• All the tools you need . Top of the range equipment: Macbook Air, keyboard, laptop stand, monitor, and Bose noise-canceling headphones.\n\n• Flexible vacation policy and flexible working hours . Organize your time as you wish.\n\n• Delightful healthcare insurance: Extremely comprehensive health insurance - 100% for you and your children, 90-100% for partners depending on your country (permanent contracts only). \n\n• Transport . Generous transit benefit\n\n• Learning & Training opportunities . A highly flexible training policy free books and budget to attend and speak at conferences if the opportunity arises.\n\n• Personal growth through coaching : At Alan, coaching isn't just a perk - it's core to who we are. Every Alaner is paired with a dedicated coach from day one, who helps maximize their impact, nurture engagement, and navigate Alan's values to develop their full potential. Learn more about our coaching culture . \n\n• Parental leave . Extended parental leave for all new parents, for permanent contracts only. \n\n Important note: we hire people, not roles. \n If you're excited about this opportunity but don't check every box, we'd love to hear from you. Everyone, no matter how underrepresented, should feel free to apply as it can only bring learnings or success.\n If you identify yourself as a woman : Did you know that research shows women often apply only when meeting 100% of requirements?\n Remember, this is just a guide, not a checklist. \n We'll be thrilled to receive your application!\n 🔖 Check out our About Alan and Career pages, as well as our Medium , blog and Glassdoor page for more info.\n\n #LI-DNP\n Find Jobs in France on Arbeitnow",
+   "url": "https://www.arbeitnow.fr/jobs/companies/alan/sales-team-lead-bdr-small-mid-market-paris-france-bordeaux-france-lyon-france-marseille-france-biarritz-france-nantes-france-annecy-48243",
+   "description": "Health can’t wait . \n Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t.\n Alan exists to end the wait.\n Health is a universal right, and we believe this right can only become real when it’s coupled with prevention. We need to stop treating health as something we repair and start treating it as something we build, every day. It’s not solely a question of willpower. It’s the healthcare system itself that needs to work for everyone, in a sustainable way.\n So we are building the new standard in prevention insurance. Alan is the first company that integrates insurance, prevention, and care into a single, acclaimed user experience.\n We are on an incredible journey to build a global leading company, with a unique culture . We already partner with 40K+ companies of all sizes, serving more than 1M+ members, and have reached €800M+ in ARR.\n Prevention as the new norm. That's what we're building with our team of 1000+ people. If it speaks to you: we're hiring across France, Spain, Belgium, and Canada. And beyond.\n ⭐ Sales Team Lead (BDR, Small or Mid-market) ⭐ \n We're hiring for several Sales Team Lead roles in France to lead one of our growing teams of Sales:\n • Mid-market teams (Retail, Food & Beverage, Engineering & Construction or Company Outsourcing), targeting companies with 30–300 employees\n\n• Occupational Health team, targeting companies of 1–30 employees with no health insurance or prévoyance opportunity open at Alan.\n\n• Inbound Sales team, targeting companies with fewer than 10 employees, run fully inbound.\n\n• BDR team , leading BDR as part of our Sales Graduate Program\n\n In this role, you will own acquisition on one of the Small / Mid-Market segments in France and run the business end-to-end. You'll be hands-on in the field while coaching and scaling a crew of Sales to win the associated market.\n This position sits at the heart of our growth ambition. We have just passed the one million member milestone, and this is only the beginning. We're accelerating acquisition in France, and Mid-Market is one of the core pillars of that plan.\n\n Why mid-market is exciting at Alan: \n • A large market with real momentum. You'll lead growth on a big B2B segment where our offer is already winning. We have strong references to build on.\n\n• Faster cycles, real stakes. Deals typically involve HR, Finance and the CEO, and sometimes a broker. Cycles are shorter than in Enterprise, so you see the results of your decisions quickly.\n\n• A strong product story. Companies in this range want a modern, digital health experience with fair pricing. They also want simple HR administration. This is where Alan stands out against traditional insurers and brokers.\n\n• Attractive economics. The segment has solid margins and is a key pillar of Alan's path to profitability in France.\n\n BDR and Inbound Sales are also amongst our fastest growing teams where there's a great opportunity to demonstrate your leadership.\n\n ⭐ What you will do ⭐ \n You will be the Sales leader of one of the BDR / Small / Mid-Market teams in France, responsible for both hitting the numbers and building the machine. \n\n For Mid-market Sales Team Lead opportunities, you will:\n • Own the associated Mid-Market acquisition plan in France. Design and execute the go-to-market strategy for 30–300 employee customers, from targeting to closing, to reach ambitious acquisition targets.\n\n• Lead a team of Sales: \n • Drive hiring, onboarding and career development as we scale the crew.\n\n• Help each team member reach their targets with clear expectations, rigorous follow-up, and ongoing coaching on methodology, deal execution and pipeline management.\n\n• Be in the field with the team: joining key meetings, supporting tough negotiations, and owning strategic opportunities to maximize win rates.\n\n• Empower every member of the crew. Create the conditions for everyone to reach and exceed their goals: a strong feedback culture, clear ownership and autonomy.\n\n• Ensure market fit and remove blockers. Surface customer expectations, patterns and blockers. Make sure they're addressed through the right plans (product, pricing, ops, marketing, etc.).\n\n ⭐ Is it what you are looking for? You may be a great fit at Alan if you... ⭐ \n • Have at least 6 years of experience in B2B sales, with a proven track record of hitting and exceeding targets as an Account Executive and Sales Leader\n\n• Have at least 1 year of experience leading and coaching sales teams, with the ability to set a high bar, give clear direction and help people grow\n\n• Have full working proficiency in French, and an advanced level of English for internal communication\n\n• Have a very hands-on mentality: you love being in the field with your team, joining customer meetings, helping on tough negotiations and sharing what works\n\n• Have experience selling to small or mid-market companies (30–300 employees) in multi-stakeholder deals\n\n• Are comfortable operating in fast-paced, ambiguous environments, and can prioritize ruthlessly\n\n• Are data-driven and analytical: you know how to use KPIs to drive performance, run analyses and make decisions\n\n• Have strong cross-functional collaboration skills and an appetite for building things with others (sales ops, marketing, etc.)\n\n• Are based in (or willing to relocate to) Paris, Bordeaux, Marseille, Lyon, Nantes, Biarritz or Annecy \n\n Nice-to-have: \n • Experience selling to HR, Finance and C-level stakeholders\n\n• Having already opened or scaled a new segment or market in a fast-growing company\n\n• Experience selling insurance, benefits, HR tech or SaaS\n\n For these opportunities, we are aiming to hire within the C1-E level range .\n\n 🙌   Perks & Benefits \n At Alan, we believe that being in good health is a basic need , and it starts with our employees. This is why Alaners are provided with a stimulating environment and perks ensuring they are happy, efficient and spend only high-quality time with co-workers. \n Therefore, we offer: \n • Fair rewards . Generous equity packages complement your base salary, for permanent contracts only. \n\n• Flexible Office . Amazing office space at our Paris HQ or sponsored co-working hubs in Bordeaux, Marseille, Lyon, Annecy, Nantes or Biarritz.\n\n• All the tools you need . Top of the range equipment: Macbook Pro, keyboard, laptop stand, monitor, and Bose noise-canceling headphones.\n\n• Flexible vacation policy and flexible working hours . Organize your time as you wish.\n\n• Delightful healthcare insurance . Extremely comprehensive health insurance - 100% of the contribution covered by Alan for you and your family, for permanent contracts only. \n\n• Transport . Country-specific commuter benefits.\n\n• Learning & Training opportunities . A highly flexible Training policy free books and budget to attend and speak at conferences if the opportunity arises.\n\n• Parental leave . Extended parental leave for all new parents, for permanent contracts only. \n\n Important note: we hire people not roles. \n After reading this job description, if you feel like you don’t have all the necessary prerequisites but that it matches where you are now or what you'd like to grow into in your next position, we encourage you to apply !\n Not everybody will enter our recruitment process, but all, no matter how underrepresented, should feel free to apply as it can only bring learnings or success.\n 🔖 Check out our About Alan and Career pages, as well as our Medium , blog and Glassdoor page for more info.\n\n #LI-DNP\n Find Jobs in France on Arbeitnow",
    "contactEmail": null,
    "contract": "Full Time",
    "salary": "",
-   "postedAt": "2026-12-07T21:40:12.000Z",
+   "postedAt": "2026-12-09T15:40:14.000Z",
    "tags": [
     "Sales 🇫🇷"
    ],
    "score": 75,
    "reasons": [
-    "Compétences : Management d'équipe, Négociation grands comptes, Prospection B2B, Gestion de portefeuille clients",
+    "Compétences : Management d'équipe, Prospection B2B, Marketing digital (Meta Ads)",
     "Intitulé proche de ton profil"
    ],
    "matchedSkills": [
     "Management d'équipe",
-    "Négociation grands comptes",
     "Prospection B2B",
-    "Gestion de portefeuille clients"
+    "Marketing digital (Meta Ads)"
    ],
    "status": "new",
-   "firstSeen": "2026-12-08T00:47:44.221Z",
+   "firstSeen": "2026-12-09T19:05:45.291Z",
    "salaryAnnual": {
     "label": "Salaire annuel non indiqué",
     "known": false
@@ -5402,7 +5412,7 @@
    "viaPlatform": false,
    "recruiterWhy": "employeur direct",
    "reference": null,
-   "summary": "You will join a team that mostly focuses on large or very large companies from Tech, Syntec, HCR, and B2B services, interacting with everyone from HR executives to CEOs. In our Enterprise Sales team, you will deal with companies with more than 300 employees, including all CAC40 companies."
+   "summary": "BDR team , leading BDR as part of our Sales Graduate Program In this role, you will own acquisition on one of the Small / Mid-Market segments in France and run the business end-to-end. You'll be hands-on in the field while coaching and scaling a crew of Sales to win the associated market."
   },
   {
    "id": "adzuna-5994574795",
