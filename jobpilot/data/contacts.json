@@ -3530,9 +3530,17 @@
   },
   "sylarele": {
     "name": "SYLARELE",
-    "reason": "site officiel introuvable",
+    "website": "https://www.hellocse.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
     "v": 3,
-    "checkedAt": "2026-11-27T01:03:50.426Z"
+    "isRecruiter": false,
+    "sirens": [
+      "831001334"
+    ],
+    "generic": null,
+    "aiTried": false,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-09T13:35:17.242Z"
   },
   "sis": {
     "name": "SIS",
@@ -5859,5 +5867,19 @@
     },
     "genericVerdict": "taille inconnue et activité hors recrutement : on préfère ne pas écrire à l'adresse générale",
     "checkedAt": "2026-12-08T22:42:53.904Z"
+  },
+  "groupe cofaq": {
+    "name": "Groupe COFAQ",
+    "website": "https://www.cofaq.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": {
+      "email": "contact@cofaq.fr",
+      "source": "https://www.cofaq.fr/mentions-legales"
+    },
+    "genericVerdict": "taille inconnue et activité hors recrutement : on préfère ne pas écrire à l'adresse générale",
+    "checkedAt": "2026-12-09T13:34:06.874Z"
   }
 }

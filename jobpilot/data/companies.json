@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T02:36:11.164Z",
+ "updatedAt": "2026-12-09T13:34:04.290Z",
  "companies": [
   {
    "id": "lbb-83059066700028",
@@ -1262,22 +1262,6 @@
    "website": "",
    "distance": null,
    "rome": "D1402"
-  },
-  {
-   "id": "lbb-53129326400051",
-   "siret": "53129326400051",
-   "name": "SIMPLIFIA",
-   "legalName": "",
-   "city": "Lyon",
-   "postcode": "69009",
-   "sector": "Edition de logiciels applicatifs",
-   "headcount": "",
-   "score": 5.594333972400001,
-   "email": "",
-   "phone": "",
-   "website": "",
-   "distance": null,
-   "rome": "M1707"
   },
   {
    "id": "lbb-84409308800038",
@@ -4796,6 +4780,22 @@
    "website": "",
    "distance": null,
    "rome": "D1402"
+  },
+  {
+   "id": "lbb-33920066900283",
+   "siret": "33920066900283",
+   "name": "REGIE NETWORKS",
+   "legalName": "",
+   "city": "Lyon",
+   "postcode": "69009",
+   "sector": "Régie publicitaire de médias",
+   "headcount": "",
+   "score": 1.0685830212,
+   "email": "",
+   "phone": "",
+   "website": "",
+   "distance": null,
+   "rome": "M1707"
   },
   {
    "id": "lbb-84169841800057",
