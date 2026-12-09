@@ -71,7 +71,9 @@ export function annualSalary(job) {
   let r = null;
   let estimated = false;
   if (job.salaryMin) {
-    r = { min: Math.round(job.salaryMin), max: Math.round(job.salaryMax || job.salaryMin), currency: job.salaryCurrency || 'EUR', from: 'year' };
+    // Certaines annonces donnent « 60 – 80 » pour 60–80 k€ : on remet les milliers.
+    const k = job.salaryMin >= 15 && job.salaryMin < 1000 ? 1000 : 1;
+    r = { min: Math.round(job.salaryMin * k), max: Math.round((job.salaryMax || job.salaryMin) * k), currency: job.salaryCurrency || 'EUR', from: 'year' };
     estimated = !!job.salaryPredicted;
   } else if (job.salary) {
     r = fromText(job.salary, currencyOf(job.salary, /France Travail|Adzuna/.test(job.source) ? 'EUR' : 'USD'));

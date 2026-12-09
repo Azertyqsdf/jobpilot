@@ -23,10 +23,12 @@ const PUBLIC = /^(gmail|googlemail|outlook|hotmail|live|yahoo|orange|wanadoo|fre
 const AUTO = /(r[ée]ponse automatique|out of office|absence|auto(matic)?[- ]?reply|automatische antwort|je suis absent|i am out)/i;
 function classify(text) {
   const t = text.toLowerCase();
-  if (/(entretien|rencontrer|vous rencontrer|[ée]change t[ée]l[ée]phonique|vos disponibilit|cr[ée]neau|visio|rendez-vous|interview|call with you|meet you)/.test(t)) return 'entretien';
-  if (/(ne (pas )?donner (une suite )?favorable|pas (été )?retenu|ne correspond pas|autre(s)? candidat|malheureusement|regret|nous ne pouvons pas|unfortunately|not (been )?selected|other candidates)/.test(t)) return 'refus';
-  if (/(stabilisation des effectifs|pas de (poste|besoin|recrutement) (ouvert |en cours )?(actuellement|pour le moment|a ce jour)|aucun poste|conserv(er|ons|erons) (vos coordonn|votre (cv|candidature))|notre vivier|base de donn[ée]es candidats|pas en mesure de donner suite)/.test(t)) return 'vivier';
-  if (/(bien re[çc]u|accus[ée] de r[ée]ception|nous avons re[çc]u|reviendrons vers vous|étudions votre candidature|thank you for your application|we have received)/.test(t)) return 'accuse';
+  if (/(entretien|vous rencontrer|[ée]change t[ée]l[ée]phonique|vos disponibilit|cr[ée]neau|visio|rendez-vous|prochaine [ée]tape|interview|call with you|meet you|next step)/.test(t)) return 'entretien';
+  // Accusé de réception, y compris « sans réponse de notre part sous X jours, considérez que… » (pas un refus).
+  const ack = /(bien re[çc]u|accus[ée] de r[ée]ception|nous avons re[çc]u|reviendrons vers vous|ne manquerons pas de vous (re)?contacter|[ée]tudier (votre candidature )?avec|thank you for your application|we have received)/.test(t);
+  if (/(stabilisation des effectifs|pas de besoins? (actuels?|en ce moment|pour le moment)|pas de (poste|besoin|recrutement) (ouvert |en cours )?(actuellement|pour le moment|a ce jour)|aucun poste|postes (sont )?(d.ores et d[ée]j[àa] )?pourvus|conserv(er|ons|erons) (vos coordonn|votre (cv|candidature))|notre vivier|pas en mesure de donner suite)/.test(t)) return 'vivier';
+  if (/(ne (pas )?donner (une suite )?favorable|ne pouvons pas donner suite|n.avons pas retenu|n.a pas [ée]t[ée] retenu|pas [ée]t[ée] retenue? pour|ne correspond pas|autres? candidat|malheureusement|nous regrettons|unfortunately|not (been )?selected|other candidates)/.test(t) && !(ack && /(sans (retour|r[ée]ponse) de notre part|consid[ée]rer? que)/.test(t))) return 'refus';
+  if (ack) return 'accuse';
   return 'reponse';
 }
 
@@ -95,7 +97,7 @@ try {
       const kind = classify(text);
       const prev = replies[app.id];
       if (!prev || new Date(date) > new Date(prev.date)) {
-        replies[app.id] = { kind, date, from, subject, extract: text.replace(/\s+/g, ' ').slice(0, 280) };
+        replies[app.id] = { kind, date, from, subject, extract: text.replace(/\s+/g, ' ').slice(0, 700) };
         found++;
         console.log(`📩 ${app.company} — ${kind} (${date.slice(0, 10)})`);
       }
@@ -106,6 +108,8 @@ try {
   console.log(`Lecture des réponses impossible : ${e.message}`);
   process.exit(0);
 }
+// Règles à jour pour les réponses déjà connues (sauf si l'extrait, trop court, ne permet plus de trancher).
+for (const r of Object.values(replies)) if (r.extract) { const k = classify(r.extract); if (k !== 'reponse') r.kind = k; }
 await writeFile(new URL('data/replies.json', root), JSON.stringify(replies, null, 2));
 const run = await read('data/run.json', {});
 run.reponses = `${Object.keys(replies).length} réponse(s) suivie(s)${found ? `, ${found} nouvelle(s)` : ''}`;
