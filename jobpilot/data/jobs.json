@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T22:42:29.141Z",
+ "updatedAt": "2026-12-09T02:36:11.166Z",
  "jobs": [
   {
    "tags": [
@@ -43,6 +43,58 @@
    "reference": null,
    "summary": "Ce Business Manager IT prospecte des décideurs techniques et gère des comptes clés. Il faut un niveau Bac +5 et au moins deux ans d'expérience, dont un an en ESN ou conseil. Avantages : RTT, titres-restaurant et accès à des BSPCE.",
    "summaryAi": true
+  },
+  {
+   "id": "adzuna-5989199350",
+   "source": "Adzuna",
+   "title": "Key Account Manager Technique – Décolletage (H/F)",
+   "company": "Bureau des Talents",
+   "location": "Thyez, Bonneville",
+   "remote": false,
+   "url": "https://www.adzuna.fr/details/5989199350?utm_medium=api&utm_source=d81896fb",
+   "description": "Le Bureau des Talents est spécialisé dans la chasse, l'accompagnement et le coaching des talents pour les startups, les scale-ups et les entreprises à impact. À propos de notre client Notre client est une entreprise de décolletage de précision reconnue, installée au cœur de la vallée de l'Arve, le berceau mondial du décolletage. Ses pièces partent chez des donneurs d'ordre exigeants, en France et partout dans le monde . L'entreprise est en forte croissance et garde un esprit d'équipe à taille…",
+   "contactEmail": "contact@bureaudestalents.com",
+   "contract": "",
+   "salary": "60000–60000 €",
+   "salaryMin": 60000,
+   "salaryMax": 60000,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-12-04T08:00:51Z",
+   "tags": [
+    "Emplois Vente"
+   ],
+   "score": 100,
+   "reasons": [
+    "Compétences : Management d'équipe, Négociation grands comptes, Prospection B2B, Gestion de portefeuille clients",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Management d'équipe",
+    "Négociation grands comptes",
+    "Prospection B2B",
+    "Gestion de portefeuille clients"
+   ],
+   "status": "sent",
+   "firstSeen": "2026-12-05T14:28:58.654Z",
+   "application": "adzuna-5989199350",
+   "salaryAnnual": {
+    "min": 60000,
+    "max": 60000,
+    "currency": "EUR",
+    "from": "year",
+    "estimated": false,
+    "known": true,
+    "label": "60 k€ / an"
+   },
+   "viaAgency": true,
+   "viaPlatform": false,
+   "recruiterWhy": "l'annonce indique un recrutement pour un client",
+   "reference": null,
+   "summary": "Ce poste de Key Account Manager Technique est à pourvoir dans une entreprise de décolletage de précision en forte croissance. Les missions et le profil attendu ne sont pas précisés dans l'offre. L'entreprise met en avant son esprit d'équipe.",
+   "summaryAi": true,
+   "contactEmailSource": "https://www.bureaudestalents.com/contact",
+   "contactEmailWhy": "adresse de recrutement"
   },
   {
    "id": "adzuna-5983362757",
@@ -1352,57 +1404,6 @@
    "summaryAi": true
   },
   {
-   "id": "adzuna-5989199350",
-   "source": "Adzuna",
-   "title": "Key Account Manager Technique – Décolletage (H/F)",
-   "company": "Bureau des Talents",
-   "location": "Thyez, Bonneville",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5989199350?utm_medium=api&utm_source=d81896fb",
-   "description": "Le Bureau des Talents est spécialisé dans la chasse, l'accompagnement et le coaching des talents pour les startups, les scale-ups et les entreprises à impact. À propos de notre client Notre client est une entreprise de décolletage de précision reconnue, installée au cœur de la vallée de l'Arve, le berceau mondial du décolletage. Ses pièces partent chez des donneurs d'ordre exigeants, en France et partout dans le monde . L'entreprise est en forte croissance et garde un esprit d'équipe à taille…",
-   "contactEmail": "contact@bureaudestalents.com",
-   "contract": "",
-   "salary": "60000–60000 €",
-   "salaryMin": 60000,
-   "salaryMax": 60000,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-12-04T08:00:51Z",
-   "tags": [
-    "Emplois Vente"
-   ],
-   "score": 100,
-   "reasons": [
-    "Compétences : Management d'équipe, Négociation grands comptes, Prospection B2B, Gestion de portefeuille clients",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Management d'équipe",
-    "Négociation grands comptes",
-    "Prospection B2B",
-    "Gestion de portefeuille clients"
-   ],
-   "status": "new",
-   "firstSeen": "2026-12-05T14:28:58.654Z",
-   "salaryAnnual": {
-    "min": 60000,
-    "max": 60000,
-    "currency": "EUR",
-    "from": "year",
-    "estimated": false,
-    "known": true,
-    "label": "60 k€ / an"
-   },
-   "viaAgency": true,
-   "viaPlatform": false,
-   "recruiterWhy": "l'annonce indique un recrutement pour un client",
-   "reference": null,
-   "summary": "Ce poste de Key Account Manager Technique est à pourvoir dans une entreprise de décolletage de précision en forte croissance. Les missions et le profil attendu ne sont pas précisés dans l'offre. L'entreprise met en avant son esprit d'équipe.",
-   "summaryAi": true,
-   "contactEmailSource": "https://www.bureaudestalents.com/contact",
-   "contactEmailWhy": "adresse de recrutement"
-  },
-  {
    "id": "adzuna-5994094004",
    "source": "Adzuna",
    "title": "Key Account Manager Technique – Décolletage (H/F) - CDI",
@@ -1890,52 +1891,6 @@
    "recruiterWhy": "cabinet / agence de recrutement connu",
    "reference": null,
    "summary": "Véritable partenaire de vos clients, vous êtes responsable du développement commercial de votre secteur et de la promotion de solutions techniques à forte valeur ajoutée. * Développez et animez un portefeuille de clients professionnels. * Prospectez de nouveaux comptes sur votre secteur géographique. * Identifiez les p"
-  },
-  {
-   "id": "adzuna-5991273712",
-   "source": "Adzuna",
-   "title": "Responsable Commercial Sédentaire, avant-vente H/F (CDI)",
-   "company": "Talents Executive",
-   "location": "1er-Arrondissement, Lyon",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5991273712?utm_medium=api&utm_source=d81896fb",
-   "description": "Talents Executive est le cabinet de recrutement du Top Management et du Middle Management. Nous avons pour vocation d'accompagner les entreprises dans la recherche de leurs collaborateurs clés (cadres, cadres dirigeants et experts) sur l'ensemble de leurs fonctions support?: Finance, Ressources Humaines, Juridique, Paie, Marketing / Communication, Achats / Supply Chain. Notre client est un groupe français intervenant dans un environnement technique et BtoB, présent en France et à l'internationa…",
-   "contactEmail": "contact@talentsexecutive.fr",
-   "contract": "permanent",
-   "salary": "",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-12-05T16:39:36Z",
-   "tags": [
-    "Unknown"
-   ],
-   "score": 100,
-   "reasons": [
-    "Compétences : Direction commerciale, Management d'équipe, Supply chain & logistique, Recrutement",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Direction commerciale",
-    "Management d'équipe",
-    "Supply chain & logistique",
-    "Recrutement"
-   ],
-   "status": "new",
-   "firstSeen": "2026-12-05T19:30:48.108Z",
-   "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
-   },
-   "viaAgency": true,
-   "viaPlatform": false,
-   "recruiterWhy": "l'annonce indique un recrutement pour un client",
-   "reference": null,
-   "summary": "Ce poste en CDI propose des fonctions de commercial sédentaire et d'avant-vente pour un groupe intervenant en BtoB technique. Les missions spécifiques ainsi que le profil attendu ne sont pas indiqués dans le texte de l'offre.",
-   "summaryAi": true,
-   "contactEmailSource": "https://www.talentsexecutive.fr/",
-   "contactEmailWhy": "cabinet de recrutement : l'adresse est lue par les recruteurs"
   },
   {
    "id": "adzuna-5988945830",
@@ -2668,6 +2623,55 @@
    "reference": null,
    "summary": "En tant que Responsable Commercial B2B, vous développez l'activité en région Auvergne-Rhône-Alpes et commercialisez des solutions de literie aux hôtels. Le poste s'adresse à un développeur commercial B2B. Aucun avantage notable n'est mentionné.",
    "summaryAi": true
+  },
+  {
+   "id": "adzuna-5988945531",
+   "source": "Adzuna",
+   "title": "Commercial Export Dispositifs Médicaux H/F",
+   "company": "Genius Talent",
+   "location": "Lyon, Rhône",
+   "remote": false,
+   "url": "https://www.adzuna.fr/details/5988945531?utm_medium=api&utm_source=d81896fb",
+   "description": "Dans le cadre de ses ambitions de développement à l'international, notre client, acteur du secteur du dispositif médical, recherche son/sa futur(e) Responsable Commercial(e) Export. Véritable poste stratégique, cette fonction est entièrement dédiée au développement des ventes à l'international et à l'accélération de la présence de l'entreprise sur les marchés étrangers. Directement impliqué(e) dans la stratégie de croissance export, vous aurez pour principales responsabilités : Définir et déplo…",
+   "contactEmail": "contact@geniustalent.fr",
+   "contract": "full_time",
+   "salary": "40000–60000 €",
+   "salaryMin": 40000,
+   "salaryMax": 60000,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-12-04T04:33:00Z",
+   "tags": [
+    "Emplois Fabrication"
+   ],
+   "score": 98,
+   "reasons": [
+    "Compétences : Direction commerciale, Pilotage stratégique, Développement international",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Direction commerciale",
+    "Pilotage stratégique",
+    "Développement international"
+   ],
+   "status": "new",
+   "firstSeen": "2026-12-09T02:31:57.773Z",
+   "salaryAnnual": {
+    "min": 40000,
+    "max": 60000,
+    "currency": "EUR",
+    "from": "year",
+    "estimated": false,
+    "known": true,
+    "label": "40 k–60 k € / an"
+   },
+   "viaAgency": true,
+   "viaPlatform": false,
+   "recruiterWhy": "l'annonce indique un recrutement pour un client",
+   "reference": null,
+   "summary": "Dans le cadre de ses ambitions de développement à l'international, notre client, acteur du secteur du dispositif médical, recherche son/sa futur(e) Responsable Commercial(e) Export. Directement impliqué(e) dans la stratégie de croissance export, vous aurez pour principales responsabilités : Définir et déplo…",
+   "contactEmailSource": "https://geniustalent.fr/contact",
+   "contactEmailWhy": "adresse de recrutement"
   },
   {
    "id": "adzuna-5983917850",
@@ -3757,7 +3761,7 @@
    "company": "Mercato de l'emploi",
    "location": "1er-Arrondissement, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/details/5988195263?utm_medium=api&utm_source=d81896fb",
+   "url": "https://www.adzuna.fr/land/ad/5988195263?se=Rjxt2Hjz8RGQ_dNvClMZTQ&utm_medium=api&utm_source=d81896fb&v=B5A55904B9956DCEFD7B137A9B9A083FE4474965",
    "description": "Notre client est une entreprise à taille humaine, spécialisée dans la commercialisation de solutions, de machines et d'équipements techniques destinés aux professionnels des secteurs du recyclage des matériaux, des carrières, des travaux publics, de l'industrie minérale et des cimenteries. Forte d'une solide expertise technique et d'une connaissance approfondie de son marché, l'entreprise s'appuie sur une organisation opérationnelle expérimentée et une approche de proximité avec ses clients. El…",
    "contactEmail": null,
    "contract": "permanent",
@@ -3880,6 +3884,52 @@
    "reference": null,
    "summary": "Ce rôle implique de déployer un plan de conquête commerciale et de prospecter de nouveaux comptes multi-secteurs. Vous co-construisez des solutions innovantes en vous appuyant sur votre expertise Data et Digital. Le profil recherché et les avantages ne sont pas spécifiés.",
    "summaryAi": true
+  },
+  {
+   "id": "adzuna-5984698731",
+   "source": "Adzuna",
+   "title": "Business Developer B2B confirmé(e) - Pôle Innovation F/H",
+   "company": "Leyton",
+   "location": "Lyon, Rhône",
+   "remote": false,
+   "url": "https://www.adzuna.fr/details/5984698731?utm_medium=api&utm_source=d81896fb",
+   "description": "Vos missions Dans un contexte de croissance de l'effectif lyonnais, nous recrutons un(e) Business Developer B2B H/F en CDI à pourvoir dès que possible. Chez Leyton au sein du pôle innovation, vous vendrez un partenariat à impact auprès d'une cible de hauts décideurs (DG, DAF ou encore directeur R&D): celui d’aider les entreprises à financer et faciliter leurs projets d’innovation grâce à des dispositifs puissants de financement de l'innovation comme le CIR, le CII, l'IP BOX, et autres aides et …",
+   "contactEmail": null,
+   "contract": "permanent",
+   "salary": "32000–45000 €",
+   "salaryMin": 32000,
+   "salaryMax": 45000,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-12-01T14:19:10Z",
+   "tags": [
+    "Unknown"
+   ],
+   "score": 88,
+   "reasons": [
+    "Compétences : Business development, Prospection B2B",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Business development",
+    "Prospection B2B"
+   ],
+   "status": "new",
+   "firstSeen": "2026-12-09T02:31:57.773Z",
+   "salaryAnnual": {
+    "min": 32000,
+    "max": 45000,
+    "currency": "EUR",
+    "from": "year",
+    "estimated": false,
+    "known": true,
+    "label": "32 k–45 k € / an"
+   },
+   "viaAgency": false,
+   "viaPlatform": false,
+   "recruiterWhy": "employeur direct",
+   "reference": null,
+   "summary": "Vos missions Dans un contexte de croissance de l'effectif lyonnais, nous recrutons un(e) Business Developer B2B H/F en CDI à pourvoir dès que possible."
   },
   {
    "id": "adzuna-5990404915",
@@ -4456,50 +4506,6 @@
    "summary": "Dans le cadre de la forte croissance des marchés du nucléaire, nous recrutons un(e) Ingénieur (e) Commercial(e) afin d'accompagner le développement de nos activités stratégiques en France et à l'international."
   },
   {
-   "id": "adzuna-5987176226",
-   "source": "Adzuna",
-   "title": "Responsable Commercial (H/F) (CDI)",
-   "company": "Talents Executive",
-   "location": "1er-Arrondissement, Lyon",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5987176226?utm_medium=api&utm_source=d81896fb",
-   "description": "Talents Executive (Groupe Linking Talents) est un cabinet de recrutement qui a pour vocation d'accompagner les entreprises dans la recherche de leurs cadres sur l'ensemble des fonctions support : Finance, Ressources Humaines, Juridique, Paie, Marketing / Communication ou encore Achats / Supply. Notre client, leader national dans le secteur du bâtiment, recherche un(e) Responsable Commercial (H/F) basé dans le secteur Lyonnais (69) en CDI. En tant que Responsable Commercial, vous êtes chargé de …",
-   "contactEmail": "contact@talentsexecutive.fr",
-   "contract": "permanent",
-   "salary": "",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-12-03T04:37:09Z",
-   "tags": [
-    "Unknown"
-   ],
-   "score": 85,
-   "reasons": [
-    "Compétences : Direction commerciale, Recrutement",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Direction commerciale",
-    "Recrutement"
-   ],
-   "status": "new",
-   "firstSeen": "2026-12-04T06:05:56.732Z",
-   "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
-   },
-   "viaAgency": true,
-   "viaPlatform": false,
-   "recruiterWhy": "l'annonce indique un recrutement pour un client",
-   "reference": null,
-   "summary": "Ce poste en CDI consiste à exercer comme Responsable Commercial dans le secteur du bâtiment sur la région lyonnaise. La mission s'inscrit au sein d'une entreprise leader national. Les détails sur le profil requis et les avantages ne sont pas précisés.",
-   "summaryAi": true,
-   "contactEmailSource": "https://www.talentsexecutive.fr/",
-   "contactEmailWhy": "cabinet de recrutement : l'adresse est lue par les recruteurs"
-  },
-  {
    "id": "adzuna-5987275812",
    "source": "Adzuna",
    "title": "Responsable commercial Lyon (H/F)",
@@ -4540,50 +4546,6 @@
    "reference": null,
    "summary": "Manpower recherche un Responsable commercial à Lyon. L'extrait présente uniquement le réseau de recrutement de l'entreprise sans détailler les missions du poste ni le profil attendu.",
    "summaryAi": true
-  },
-  {
-   "id": "adzuna-5987176189",
-   "source": "Adzuna",
-   "title": "Responsable Commercial et Performance H/F Services (CDI)",
-   "company": "Talents Commerciaux",
-   "location": "Villeurbanne, Lyon",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5987176189?utm_medium=api&utm_source=d81896fb",
-   "description": "Talents Commerciaux s'appuie sur l'expertise, le dynamisme et l'expérience professionnelle de son équipe pour accompagner chaque entreprise dans la recherche de son futur collaborateur commercial, et chaque candidat dans la concrétisation de ses projets professionnels. Talents Commerciaux, cabinet de recrutement spécialisé en Commerce et Marketing, vous propose régulièrement des offres d'emploi ciblées sur ces métiers. Notre client, acteur spécialisé dans la vente de services en assurance santé…",
-   "contactEmail": "contact@talentscommerciaux.fr",
-   "contract": "permanent",
-   "salary": "",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-12-03T04:37:08Z",
-   "tags": [
-    "Unknown"
-   ],
-   "score": 85,
-   "reasons": [
-    "Compétences : Direction commerciale, Recrutement",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Direction commerciale",
-    "Recrutement"
-   ],
-   "status": "new",
-   "firstSeen": "2026-12-05T14:28:58.654Z",
-   "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
-   },
-   "viaAgency": true,
-   "viaPlatform": false,
-   "recruiterWhy": "l'annonce indique un recrutement pour un client",
-   "reference": null,
-   "summary": "Ce poste en CDI de Responsable Commercial et Performance s'exerce auprès d'un spécialiste des services en assurance santé. Les missions détaillées et le profil requis ne sont pas mentionnés dans l'extrait.",
-   "summaryAi": true,
-   "contactEmailSource": "https://www.talentscommerciaux.fr/",
-   "contactEmailWhy": "cabinet de recrutement : l'adresse est lue par les recruteurs"
   },
   {
    "id": "adzuna-5983361201",
@@ -5469,7 +5431,7 @@
    "location": "Genf, Genf, Schweiz",
    "remote": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/angeheuert-gmbh/senior-sales-manager-tech-scale-up-mwd-genf-391093",
-   "description": "Du willst Sales mit Impact & eine Mission mit Mehrwert? \n Dann werde zur Speerspitze unserer Expansion in der Schweiz. \n Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. \n Bereits heute ist das digitale Parksystem an über 500 Standorten im DACH-Raum etabliert . Jetzt soll die Expansion in der Schweiz gezielt vorangetrieben werden. \n Als (Senior) Sales Manager (m|w|d) identifizierst du Geschäftspotenziale in der Deutschschweiz, gewinnst neue Kunden & steuerst den gesamten Sales Cycle von Erstkontakt bis Abschluss. \n Schranken, Tickets & Parkscheiben waren gestern. Jetzt kommt Parken 2.0. 🚗📲 \n\n 🏅 DEINE BENEFITS:\n\n • 100 % Remote: Flexible Arbeit von überall innerhalb der Schweiz \n\n • Gestaltungsfreiheit: Eigene Vertriebsstrategie, flexible Tagesplanung & Raum für deine Ideen \n\n • Zusätzliche Mobilitätspauschale: Monatlich 1.000 CHF Autospesen \n\n • 28 Urlaubstage: Zeit für Reisen, Erholung & alles, was dir wichtig ist \n\n • EU Workation: Arbeiten, wo andere Urlaub machen \n\n • Moderner Arbeitsplatz: Hochwertiges Apple Equipment & Handy \n\n • Weiterentwicklung: Umfangreiche interne Trainings & individuelle Entwicklung \n\n • Zusatzleistungen: Essenszuschuss & exklusive Corporate Benefits \n\n • Sicherer Arbeitsplatz: Etablierte Kundenbasis, stabiles Wachstum & langfristige Perspektive \n\n • Nachhaltige Mission: Dein Beitrag für smartere Mobilität & effizient genutzten Parkraum \n\n • Attraktive Vergütung: \n\n - Midlevel: Fixgehalt ab 70.000 CHF \n- Seniorlevel: Fixgehalt ab 80.000 CHF \n • Ungedeckelte Provision: Bei Zielerreichung ca. 40.000 bis 60.000 CHF jährlich mit Potenzial nach oben \n\n 🧩 DEINE AUFGABEN: \n\n Als (Senior) Sales Executive Schweiz verantwortest du den weiteren Aufbau des Schweizer Marktes & gewinnst eigenständig neue Kunden für eine digitale SaaS Full Service Lösung im Mobilitätsumfeld. \nZu deiner Zielgruppe zählen z.B. Einzelhandel, Kliniken, Kommunen & Tourismusbetriebe . \n Das bedeutet konkret: \n\n • Marktentwicklung: Identifikation neuer Geschäftspotenziale, Aufbau deines Kunden- & Partnernetzwerks \n\n • Business Development: Aktive Mitgestaltung der Vertriebsstrategie für die Schweiz \n\n • Akquise: Eigenständige Ansprache potenzieller Kunden sowie Bearbeitung qualifizierter Leads aus dem SDR Team \n\n • Full Cycle Sales: Verantwortung für Beratung, Angebot, Verhandlung & Vertragsabschluss über den gesamten Sales Prozess hinweg \n\n • Consultative Selling: Beratung zu digitalen Lösungen, technischen Konzepten, Vertragsmodellen, Ausschreibungen & individuellen Kundenanforderungen \n\n • Außendienst: Persönliche Kundentermine in der gesamten Schweiz mit rund 30% selbst planbarer Reisetätigkeit \n\n • Zusammenarbeit: Enge Abstimmung mit SDR, Sales & Strategy für eine optimale Umsetzung gewonnener Projekte \n\n • Vertriebserfahrung: Mind. 2 Jahre Erfahrung im aktiven B2B Vertrieb, für Senior Profile mind. 5 Jahre - gerne im SaaS Bereich \n\n • Hunter Mentalität: Nachweisbare Erfahrung in der aktiven Neukundengewinnung & Freude daran, neue Geschäftsmöglichkeiten selbst zu erschließen \n\n • Sprachen: Französisch auf C2 Niveau & mind. B2 Deutsch ODER Schweizerdeutsch auf C2 Niveau \n\n • Digitalaffinität: Begeisterung für digitale Produkte & erklärungsbedürftige Lösungen \n\n • Reisebereitschaft: Lust auf regelmäßige Kundentermine in der gesamten Schweiz \n\n • Bestehende Arbeitsberechtigung für die Schweiz \n\n Digitales, innovatives Produkt. Echte Nachfrage. Viel Freiheit im Sales. \n Interessiert? Dann schick uns deinen Lebenslauf & erfahre in einem kurzen, unverbindlichen Telefonat mehr zu Gehalt, Arbeitgeber & Team \n\n Find more English Speaking Jobs in Switzerland on Arbeitnow",
+   "description": "Du willst Sales mit Impact & eine Mission mit Mehrwert? \n Dann werde zur Speerspitze unserer Expansion in der Schweiz. \n Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. \n Bereits heute ist das digitale Parksystem an über 500 Standorten im DACH-Raum etabliert . Jetzt soll die Expansion in der Schweiz gezielt vorangetrieben werden. \n Als (Senior) Sales Manager (m|w|d) identifizierst du Geschäftspotenziale in der Deutschschweiz, gewinnst neue Kunden & steuerst den gesamten Sales Cycle von Erstkontakt bis Abschluss. \n Schranken, Tickets & Parkscheiben waren gestern. Jetzt kommt Parken 2.0. 🚗📲 \n\n 🏅 DEINE BENEFITS:\n\n • 100 % Remote: Flexible Arbeit von überall innerhalb der Schweiz \n\n • Gestaltungsfreiheit: Eigene Vertriebsstrategie, flexible Tagesplanung & Raum für deine Ideen \n\n • Zusätzliche Mobilitätspauschale: Monatlich 1.000 CHF Autospesen \n\n • 28 Urlaubstage: Zeit für Reisen, Erholung & alles, was dir wichtig ist \n\n • EU Workation: Arbeiten, wo andere Urlaub machen \n\n • Moderner Arbeitsplatz: Hochwertiges Apple Equipment & Handy \n\n • Weiterentwicklung: Umfangreiche interne Trainings & individuelle Entwicklung \n\n • Zusatzleistungen: Essenszuschuss & exklusive Corporate Benefits \n\n • Sicherer Arbeitsplatz: Etablierte Kundenbasis, stabiles Wachstum & langfristige Perspektive \n\n • Nachhaltige Mission: Dein Beitrag für smartere Mobilität & effizient genutzten Parkraum \n\n • Attraktive Vergütung: \n\n - Midlevel: Fixgehalt ab 70.000 CHF \n- Seniorlevel: Fixgehalt ab 80.000 CHF \n • Ungedeckelte Provision: Bei Zielerreichung ca. 40.000 bis 60.000 CHF jährlich mit Potenzial nach oben \n\n 🧩 DEINE AUFGABEN: \n\n Als (Senior) Sales Executive Schweiz verantwortest du den weiteren Aufbau des Schweizer Marktes & gewinnst eigenständig neue Kunden für eine digitale SaaS Full Service Lösung im Mobilitätsumfeld. \nZu deiner Zielgruppe zählen z.B. Einzelhandel, Kliniken, Kommunen & Tourismusbetriebe . \n Das bedeutet konkret: \n\n • Marktentwicklung: Identifikation neuer Geschäftspotenziale, Aufbau deines Kunden- & Partnernetzwerks \n\n • Business Development: Aktive Mitgestaltung der Vertriebsstrategie für die Schweiz \n\n • Akquise: Eigenständige Ansprache potenzieller Kunden sowie Bearbeitung qualifizierter Leads aus dem SDR Team \n\n • Full Cycle Sales: Verantwortung für Beratung, Angebot, Verhandlung & Vertragsabschluss über den gesamten Sales Prozess hinweg \n\n • Consultative Selling: Beratung zu digitalen Lösungen, technischen Konzepten, Vertragsmodellen, Ausschreibungen & individuellen Kundenanforderungen \n\n • Außendienst: Persönliche Kundentermine in der gesamten Schweiz mit rund 30% selbst planbarer Reisetätigkeit \n\n • Zusammenarbeit: Enge Abstimmung mit SDR, Sales & Strategy für eine optimale Umsetzung gewonnener Projekte \n\n • Vertriebserfahrung: Mind. 2 Jahre Erfahrung im aktiven B2B Vertrieb, für Senior Profile mind. 5 Jahre - gerne im SaaS Bereich \n\n • Hunter Mentalität: Nachweisbare Erfahrung in der aktiven Neukundengewinnung & Freude daran, neue Geschäftsmöglichkeiten selbst zu erschließen \n\n • Sprachen: Französisch auf C2 Niveau & mind. B2 Deutsch ODER Schweizerdeutsch auf C2 Niveau \n\n • Digitalaffinität: Begeisterung für digitale Produkte & erklärungsbedürftige Lösungen \n\n • Reisebereitschaft: Lust auf regelmäßige Kundentermine in der gesamten Schweiz \n\n • Bestehende Arbeitsberechtigung für die Schweiz \n\n Digitales, innovatives Produkt. Echte Nachfrage. Viel Freiheit im Sales. \n Interessiert? Dann schick uns deinen Lebenslauf & erfahre in einem kurzen, unverbindlichen Telefonat mehr zu Gehalt, Arbeitgeber & Team \n\n Find Jobs in Switzerland on Arbeitnow",
    "contactEmail": null,
    "contract": "Mid, fulltime permanent",
    "salary": "",
@@ -5544,6 +5506,54 @@
    "recruiterWhy": "employeur direct",
    "reference": null,
    "summary": "Développement commercial • Vous identifiez et prospectez de nouveaux clients dans le secteur industriel autour d'Annecy. Vous comprenez leurs enjeux et proposez les profils d'ingénieurs adaptés. Vous construisez une relation de confiance et assurez le suivi et la fidélisation."
+  },
+  {
+   "id": "adzuna-5993276609",
+   "source": "Adzuna",
+   "title": "Commercial Sédentaire Btob - Grands Comptes H/F",
+   "company": "LIP Tertiaire",
+   "location": "Vaulx-en-Velin, Lyon",
+   "remote": false,
+   "url": "https://www.adzuna.fr/details/5993276609?utm_medium=api&utm_source=d81896fb",
+   "description": "Vos missions Rattaché(e) au Responsable Commercial et après une période d'intégration et de formation, vous aurez pour principales missions : - Développer et fidéliser un portefeuille de clients professionnels et grands comptes ; - Entretenir une relation commerciale durable, assurer les relances, négocier les offres et conclure les ventes ; - Réaliser des actions de prospection téléphonique à partir d'une base de contacts qualifiée. Identifier de nouvelles opportunités commerciales et proposer…",
+   "contactEmail": null,
+   "contract": "",
+   "salary": "12–12 €",
+   "salaryMin": 12,
+   "salaryMax": 12,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-12-07T12:33:35Z",
+   "tags": [
+    "Unknown"
+   ],
+   "score": 80,
+   "reasons": [
+    "Compétences : Direction commerciale, Négociation grands comptes, Prospection B2B, Gestion de portefeuille clients",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Direction commerciale",
+    "Négociation grands comptes",
+    "Prospection B2B",
+    "Gestion de portefeuille clients"
+   ],
+   "status": "new",
+   "firstSeen": "2026-12-09T02:31:57.773Z",
+   "salaryAnnual": {
+    "min": 12,
+    "max": 12,
+    "currency": "EUR",
+    "from": "year",
+    "estimated": false,
+    "known": true,
+    "label": "12€ / an"
+   },
+   "viaAgency": false,
+   "viaPlatform": false,
+   "recruiterWhy": "employeur direct",
+   "reference": null,
+   "summary": "Identifier de nouvelles opportunités commerciales et proposer…"
   },
   {
    "id": "adzuna-5988945555",
@@ -5768,6 +5778,49 @@
     "estimated": false,
     "known": true,
     "label": "30 k–37 k € / an"
+   },
+   "viaAgency": false,
+   "viaPlatform": false,
+   "recruiterWhy": "employeur direct",
+   "reference": null,
+   "summary": "DAVRICOURT a besoin de vous pour développer l'activité de notre agence basée à Lyon."
+  },
+  {
+   "id": "adzuna-5983354627",
+   "source": "Adzuna",
+   "title": "Business Manager (H/F) - Lyon",
+   "company": "DAVRICOURT",
+   "location": "Ecully, Lyon",
+   "remote": false,
+   "url": "https://www.adzuna.fr/details/5983354627?utm_medium=api&utm_source=d81896fb",
+   "description": "DAVRICOURT a besoin de vous pour développer l'activité de notre agence basée à Lyon. En véritable intrapreneur, vous aurez pour objectifs de développer votre portefeuille client et de recruter votre propre équipe de consultants et de les manager, tout en maitrisant votre centre de profits : Développement commercial : - Développer le portefeuille clients de votre périmètre ; - Animer les rendez-vous clients et identifier leurs besoins en prestation et/ou recrutement ; - Concevoir des offres sur …",
+   "contactEmail": null,
+   "contract": "permanent, full_time",
+   "salary": "",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-11-30T14:15:02Z",
+   "tags": [
+    "Emplois Vente"
+   ],
+   "score": 80,
+   "reasons": [
+    "Compétences : Business development, Management d'équipe, Gestion de portefeuille clients, Recrutement",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Business development",
+    "Management d'équipe",
+    "Gestion de portefeuille clients",
+    "Recrutement"
+   ],
+   "status": "new",
+   "firstSeen": "2026-12-09T02:31:57.773Z",
+   "salaryAnnual": {
+    "label": "Salaire annuel non indiqué",
+    "known": false
    },
    "viaAgency": false,
    "viaPlatform": false,
@@ -6090,7 +6143,7 @@
    "company": "Michael Page",
    "location": "1er-Arrondissement, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/details/5991629165?utm_medium=api&utm_source=d81896fb",
+   "url": "https://www.adzuna.fr/land/ad/5991629165?se=Rjxt2Hjz8RGQ_dNvClMZTQ&utm_medium=api&utm_source=d81896fb&v=543EEFAA0930245FF7087F1438C22EB7E10993E1",
    "description": "Acteur national de référence dans le secteur de la construction et de la transition écologique, notre groupe s'appuie sur un réseau d'agences régionales spécialisées dans la rénovation énergétique, la réhabilitation globale de logements collectifs en site habité et la transformation bas-carbone de l'habitat. Alliant l'agilité d'équipes locales à la solidité d'un grand groupe, nous créons un rôle clé de Responsable Commercial (F/H). Ce poste s'adresse à un profil développeur capable d'allier pré…",
    "contactEmail": null,
    "contract": "permanent",
@@ -6122,6 +6175,46 @@
    "recruiterWhy": "cabinet / agence de recrutement connu",
    "reference": null,
    "summary": "Alliant l'agilité d'équipes locales à la solidité d'un grand groupe, nous créons un rôle clé de Responsable Commercial (F/H). Ce poste s'adresse à un profil développeur capable d'allier pré…"
+  },
+  {
+   "id": "adzuna-5991629112",
+   "source": "Adzuna",
+   "title": "Responsable Commercial Électrotechnique Itinéra H/F (CDI)",
+   "company": "Michael Page",
+   "location": "1er-Arrondissement, Lyon",
+   "remote": false,
+   "url": "https://www.adzuna.fr/land/ad/5991629112?se=Rjxt2Hjz8RGQ_dNvClMZTQ&utm_medium=api&utm_source=d81896fb&v=5EEBCB710BA0EE69B5B484535F492C6AE504EC1D",
+   "description": "Notre client est une entreprise reconnue dans l'environnement de l'électrotechnique et de la distribution électrique. Grâce à son expertise technique, elle accompagne ses clients dans leurs projets en proposant des solutions à forte valeur ajoutée. Présente sur un marché dynamique, elle se distingue par la qualité de son accompagnement, sa proximité avec ses partenaires et sa capacité à répondre aux enjeux techniques des professionnels du secteur. Dans le cadre de son développement, elle souhai…",
+   "contactEmail": null,
+   "contract": "permanent",
+   "salary": "",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-12-06T00:35:01Z",
+   "tags": [
+    "Unknown"
+   ],
+   "score": 78,
+   "reasons": [
+    "Compétences : Direction commerciale",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Direction commerciale"
+   ],
+   "status": "new",
+   "firstSeen": "2026-12-06T14:30:32.309Z",
+   "salaryAnnual": {
+    "label": "Salaire annuel non indiqué",
+    "known": false
+   },
+   "viaAgency": true,
+   "viaPlatform": false,
+   "recruiterWhy": "l'annonce indique un recrutement pour un client",
+   "reference": null,
+   "summary": "Notre client est une entreprise reconnue dans l'environnement de l'électrotechnique et de la distribution électrique. Grâce à son expertise technique, elle accompagne ses clients dans leurs projets en proposant des solutions à forte valeur ajoutée. Dans le cadre de son développement, elle souhai…"
   },
   {
    "id": "adzuna-5993276606",
@@ -6169,6 +6262,46 @@
    "summary": "En postulant à cette offre, vous aurez l'opportunité de rejoindre une PME industrielle experte en métrologie, basée en Isère. Il s'agit d'une création de poste : la fonction commerciale, aujourd'hui partagée entre plusieurs collaborate…"
   },
   {
+   "id": "adzuna-5995055054",
+   "source": "Adzuna",
+   "title": "Responsable Commercial Technique marché France H/F (CDI)",
+   "company": "Michael Page",
+   "location": "4ème-Arrondissement, Lyon",
+   "remote": false,
+   "url": "https://www.adzuna.fr/land/ad/5995055054?se=Rjxt2Hjz8RGQ_dNvClMZTQ&utm_medium=api&utm_source=d81896fb&v=7D22EF0B22A57E4222B039E3E4414AF872D5EDF6",
+   "description": "Notre client évolue dans l'univers des solutions d'automatisation industrielle et du mouvement linéaire. Présent sur des marchés internationaux, notre client favorise la proximité avec sa clientèle, l'innovation et la qualité de service. Responsabilités du poste : * Être en charge des initiatives commerciales sur le marché français, tant auprès des distributeurs que des clients directs : se concentrer sur les nouvelles opportunités commerciales, les visites clients et la gestion de la relation …",
+   "contactEmail": null,
+   "contract": "permanent",
+   "salary": "",
+   "salaryMin": null,
+   "salaryMax": null,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-12-09T00:41:35Z",
+   "tags": [
+    "Unknown"
+   ],
+   "score": 78,
+   "reasons": [
+    "Compétences : Direction commerciale",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Direction commerciale"
+   ],
+   "status": "new",
+   "firstSeen": "2026-12-09T02:31:57.773Z",
+   "salaryAnnual": {
+    "label": "Salaire annuel non indiqué",
+    "known": false
+   },
+   "viaAgency": true,
+   "viaPlatform": false,
+   "recruiterWhy": "l'annonce indique un recrutement pour un client",
+   "reference": null,
+   "summary": "Notre client évolue dans l'univers des solutions d'automatisation industrielle et du mouvement linéaire. Présent sur des marchés internationaux, notre client favorise la proximité avec sa clientèle, l'innovation et la qualité de service."
+  },
+  {
    "id": "adzuna-5992910535",
    "source": "Adzuna",
    "title": "Responsable Commercial Électrotechnique Itinérant H/F",
@@ -6207,46 +6340,6 @@
    "recruiterWhy": "l'annonce indique un recrutement pour un client",
    "reference": null,
    "summary": "Description du poste : Notre client est une entreprise reconnue dans l'environnement de l'électrotechnique et de la distribution électrique. Grâce à son expertise technique, elle accompagne ses clients dans leurs projets en proposant des solutions à forte valeur ajoutée."
-  },
-  {
-   "id": "adzuna-5991629112",
-   "source": "Adzuna",
-   "title": "Responsable Commercial Électrotechnique Itinéra H/F (CDI)",
-   "company": "Michael Page",
-   "location": "1er-Arrondissement, Lyon",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5991629112?utm_medium=api&utm_source=d81896fb",
-   "description": "Notre client est une entreprise reconnue dans l'environnement de l'électrotechnique et de la distribution électrique. Grâce à son expertise technique, elle accompagne ses clients dans leurs projets en proposant des solutions à forte valeur ajoutée. Présente sur un marché dynamique, elle se distingue par la qualité de son accompagnement, sa proximité avec ses partenaires et sa capacité à répondre aux enjeux techniques des professionnels du secteur. Dans le cadre de son développement, elle souhai…",
-   "contactEmail": null,
-   "contract": "permanent",
-   "salary": "",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-12-06T00:35:01Z",
-   "tags": [
-    "Unknown"
-   ],
-   "score": 78,
-   "reasons": [
-    "Compétences : Direction commerciale",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Direction commerciale"
-   ],
-   "status": "new",
-   "firstSeen": "2026-12-06T14:30:32.309Z",
-   "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
-   },
-   "viaAgency": true,
-   "viaPlatform": false,
-   "recruiterWhy": "l'annonce indique un recrutement pour un client",
-   "reference": null,
-   "summary": "Notre client est une entreprise reconnue dans l'environnement de l'électrotechnique et de la distribution électrique. Grâce à son expertise technique, elle accompagne ses clients dans leurs projets en proposant des solutions à forte valeur ajoutée. Dans le cadre de son développement, elle souhai…"
   },
   {
    "id": "adzuna-5989619280",
@@ -6736,7 +6829,7 @@
    "location": "Lyon",
    "remote": false,
    "url": "https://www.arbeitnow.fr/jobs/companies/sevenroomsuk/account-executive-french-and-english-lyon-305894",
-   "description": "About the Team \n\n The Sales team at SevenRooms is on a mission to reshape the hospitality industry by empowering operators to take control of their guest relationships. We’re a passionate, high-performing group of go-getters who act as trusted advisors to restaurants and hospitality groups around the world. We take a consultative approach to sales—identifying business gaps, crafting thoughtful solutions, and helping operators reduce reliance on third-party networks. We believe in the power of hospitality, and we’re proud to partner with businesses to streamline operations and deliver magical guest experiences every day.\n\n About the Role \n\n As an Account Executive, you’ll work directly with restaurants and hospitality groups to understand their business needs and recommend the best-fit SevenRooms solutions—from reservations and table management to online ordering and marketing automation. You’ll drive new business by adding operators to the platform and working closely with our onboarding and account teams to ensure a smooth and enthusiastic transition. This role plays a key part in helping hospitality operators thrive, combining strategic thinking, relationship-building, and product knowledge to deliver real impact.\n\n You’re excited about this opportunity because you will… \n\n• Build and Manage a Sales Pipeline . Identify and engage prospective restaurants and hospitality groups to grow your book of business.\n\n• Showcase the Platform. Present the value of SevenRooms through compelling demos and conversations that help operators understand how we can support their success.\n\n• Lead Sales from Start to Finish. Own the full sales cycle—from prospecting and pitching to negotiation, contracting, and go-live support.\n\n• Deliver Live Product Demos. Conduct live, engaging product walkthroughs both virtually and in person when needed.\n\n• Be a Trusted Partner. Build strong relationships with prospects and clients, always advocating for their success and acting as a true advisor throughout the process.\n\n We’re excited about you because… \n\n• You have 3+ years of experience in hospitality technology sales\n\n• You’re confident presenting to clients both in person and virtually\n\n• You’re self-driven and comfortable working independently, whether in the office or remotely\n\n• You’re tech-savvy and quick to pick up new tools and platforms\n\n• You’re results-oriented and bring energy and focus to your daily work\n\n• You’ve worked with tools like Salesforce, Outreach, or similar systems\n\n• You have a background in hospitality or restaurants (a big plus!)\n\n• You’re open to occasional travel into key markets to connect with clients face-to-face\n\n• You speak fluent French and English \n\n• You are based in Lyon, France \n\n Notice to Applicants for Jobs Located in NYC or Remote Jobs Associated With Office in NYC Only\n\n We use Covey as part of our hiring and/or promotional process for jobs in NYC and certain features may qualify it as an AEDT in NYC. As part of the hiring and/or promotion process, we provide Covey with job requirements and candidate submitted applications. We began using Covey Scout for Inbound from August 21, 2023, through December 21, 2023, and resumed using Covey Scout for Inbound again on June 29, 2024.\n\n The Covey tool has been reviewed by an independent auditor. Results of the audit may be viewed here: Covey \n About SevenRooms \n\n In 2011, Joel Montaniel, Allison Page, and Kinesh Patel founded SevenRooms after noticing that hospitality operators were missing a critical ingredient in the systems they were using to run their business: guest data. What began as a mission to help restaurants better understand and serve their guests evolved into a powerful platform used by merchants around the world.\n\n With best-in-class tools for marketing, operations, and guest experience — all deeply integrated with its industry-leading CRM — SevenRooms empowers operators to drive revenue, streamline operations, and deliver experiences that keep guests coming back.\n\n In 2025, DoorDash acquired SevenRooms to strengthen its in-store strategy and expand its merchant-first offerings. The combination brings together DoorDash’s scale, reach, and digital innovation with SevenRooms’ in-store capabilities to support hospitality businesses across every channel — from discovery and delivery to on-premise dining.\n\n As DoorDash builds out its in-store capabilities, SevenRooms plays a central role in enabling merchants to grow their businesses and connect more meaningfully with guests, whether they’re ordering online or dining in. This move reflects DoorDash’s broader commitment to empowering local businesses, fostering stronger connections between consumers and the places they love, and building technology that meets merchants — and their customers — wherever they are.\n\n Beware of recruitment scams: DoorDash, Deliveroo, and Wolt will never ask you to pay money or share sensitive financial information during hiring — learn more about our legitimate recruiting process at Recruitment Scam Awareness - DoorDash . \n\n Find Jobs in France on Arbeitnow",
+   "description": "About the Team \n\n The Sales team at SevenRooms is on a mission to reshape the hospitality industry by empowering operators to take control of their guest relationships. We’re a passionate, high-performing group of go-getters who act as trusted advisors to restaurants and hospitality groups around the world. We take a consultative approach to sales—identifying business gaps, crafting thoughtful solutions, and helping operators reduce reliance on third-party networks. We believe in the power of hospitality, and we’re proud to partner with businesses to streamline operations and deliver magical guest experiences every day.\n\n About the Role \n\n As an Account Executive, you’ll work directly with restaurants and hospitality groups to understand their business needs and recommend the best-fit SevenRooms solutions—from reservations and table management to online ordering and marketing automation. You’ll drive new business by adding operators to the platform and working closely with our onboarding and account teams to ensure a smooth and enthusiastic transition. This role plays a key part in helping hospitality operators thrive, combining strategic thinking, relationship-building, and product knowledge to deliver real impact.\n\n You’re excited about this opportunity because you will… \n\n• Build and Manage a Sales Pipeline . Identify and engage prospective restaurants and hospitality groups to grow your book of business.\n\n• Showcase the Platform. Present the value of SevenRooms through compelling demos and conversations that help operators understand how we can support their success.\n\n• Lead Sales from Start to Finish. Own the full sales cycle—from prospecting and pitching to negotiation, contracting, and go-live support.\n\n• Deliver Live Product Demos. Conduct live, engaging product walkthroughs both virtually and in person when needed.\n\n• Be a Trusted Partner. Build strong relationships with prospects and clients, always advocating for their success and acting as a true advisor throughout the process.\n\n We’re excited about you because… \n\n• You have 3+ years of experience in hospitality technology sales\n\n• You’re confident presenting to clients both in person and virtually\n\n• You’re self-driven and comfortable working independently, whether in the office or remotely\n\n• You’re tech-savvy and quick to pick up new tools and platforms\n\n• You’re results-oriented and bring energy and focus to your daily work\n\n• You’ve worked with tools like Salesforce, Outreach, or similar systems\n\n• You have a background in hospitality or restaurants (a big plus!)\n\n• You’re open to occasional travel into key markets to connect with clients face-to-face\n\n• You speak fluent French and English \n\n• You are based in Lyon, France \n\n Notice to Applicants for Jobs Located in NYC or Remote Jobs Associated With Office in NYC Only\n\n We use Covey as part of our hiring and/or promotional process for jobs in NYC and certain features may qualify it as an AEDT in NYC. As part of the hiring and/or promotion process, we provide Covey with job requirements and candidate submitted applications. We began using Covey Scout for Inbound from August 21, 2023, through December 21, 2023, and resumed using Covey Scout for Inbound again on June 29, 2024.\n\n The Covey tool has been reviewed by an independent auditor. Results of the audit may be viewed here: Covey \n About SevenRooms \n\n In 2011, Joel Montaniel, Allison Page, and Kinesh Patel founded SevenRooms after noticing that hospitality operators were missing a critical ingredient in the systems they were using to run their business: guest data. What began as a mission to help restaurants better understand and serve their guests evolved into a powerful platform used by merchants around the world.\n\n With best-in-class tools for marketing, operations, and guest experience — all deeply integrated with its industry-leading CRM — SevenRooms empowers operators to drive revenue, streamline operations, and deliver experiences that keep guests coming back.\n\n In 2025, DoorDash acquired SevenRooms to strengthen its in-store strategy and expand its merchant-first offerings. The combination brings together DoorDash’s scale, reach, and digital innovation with SevenRooms’ in-store capabilities to support hospitality businesses across every channel — from discovery and delivery to on-premise dining.\n\n As DoorDash builds out its in-store capabilities, SevenRooms plays a central role in enabling merchants to grow their businesses and connect more meaningfully with guests, whether they’re ordering online or dining in. This move reflects DoorDash’s broader commitment to empowering local businesses, fostering stronger connections between consumers and the places they love, and building technology that meets merchants — and their customers — wherever they are.\n\n Beware of recruitment scams: DoorDash, Deliveroo, and Wolt will never ask you to pay money or share sensitive financial information during hiring — learn more about our legitimate recruiting process at Recruitment Scam Awareness - DoorDash . \n\n Find more English Speaking Jobs in France on Arbeitnow",
    "contactEmail": null,
    "contract": "",
    "salary": "",
@@ -6849,53 +6942,6 @@
    "recruiterWhy": "l'annonce indique un recrutement pour un client",
    "reference": null,
    "summary": "Vous êtes un véritable référent au sein de l'agence, aussi bien auprès de vos collaborateurs que de vos clients.À ce t…"
-  },
-  {
-   "id": "adzuna-5984613681",
-   "source": "Adzuna",
-   "title": "Business Manager (H/F) - Lyon",
-   "company": "DAVRICOURT",
-   "location": "Ecully, Lyon",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5984613681?utm_medium=api&utm_source=d81896fb",
-   "description": "Développer le portefeuille clients de votre périmètre ; - Animer les rendez-vous clients et identifier leurs besoins en prestation et/ou recrutement ; - Concevoir des offres sur mesure et rédiger les propositions techniques commerciales et financières ; - Mener les négociations salariales et tarifaires. Recrutement : - Identifier, qualifier et recruter des consultants experts en fonction des projets de vos clients ; - Réaliser les entretiens candidats ; - Organiser et réaliser les entretiens en…",
-   "contactEmail": null,
-   "contract": "contract",
-   "salary": "30000–35000 €",
-   "salaryMin": 30000,
-   "salaryMax": 35000,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-12-01T13:54:53Z",
-   "tags": [
-    "Unknown"
-   ],
-   "score": 75,
-   "reasons": [
-    "Compétences : Management d'équipe, Gestion de portefeuille clients, Recrutement",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Management d'équipe",
-    "Gestion de portefeuille clients",
-    "Recrutement"
-   ],
-   "status": "new",
-   "firstSeen": "2026-12-05T14:28:58.654Z",
-   "salaryAnnual": {
-    "min": 30000,
-    "max": 35000,
-    "currency": "EUR",
-    "from": "year",
-    "estimated": false,
-    "known": true,
-    "label": "30 k–35 k € / an"
-   },
-   "viaAgency": false,
-   "viaPlatform": false,
-   "recruiterWhy": "employeur direct",
-   "reference": null,
-   "summary": "Recrutement : - Identifier, qualifier et recruter des consultants experts en fonction des projets de vos clients ; - Réaliser les entretiens candidats ; - Organiser et réaliser les entretiens en…"
   },
   {
    "id": "adzuna-5985633591",
