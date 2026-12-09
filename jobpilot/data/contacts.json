@@ -295,7 +295,9 @@
     "name": "SOCIETE GENERALE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T19:37:48.966Z"
+    "aiTried": false,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-09T13:41:47.114Z"
   },
   "fiducial informatique": {
     "name": "FIDUCIAL INFORMATIQUE",
@@ -3417,7 +3419,9 @@
     "name": "FRANCE COLLECTIVITE HYGIENE EN ABREGE FC",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T01:03:13.941Z"
+    "aiTried": false,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-09T13:41:25.663Z"
   },
   "caisse reg credit agricole mut ctre est": {
     "name": "CAISSE REG CREDIT AGRICOLE MUT CTRE-EST",
@@ -3425,7 +3429,7 @@
     "v": 3,
     "aiTried": false,
     "aliasesTried": true,
-    "checkedAt": "2026-12-09T02:37:56.129Z"
+    "checkedAt": "2026-12-09T13:41:26.281Z"
   },
   "caisse de credit mutuel du sud est": {
     "name": "CAISSE DE CREDIT MUTUEL DU SUD-EST",
@@ -3433,7 +3437,7 @@
     "v": 3,
     "aiTried": false,
     "aliasesTried": true,
-    "checkedAt": "2026-12-09T02:37:56.174Z"
+    "checkedAt": "2026-12-09T13:41:29.504Z"
   },
   "big company": {
     "name": "BIG COMPANY",

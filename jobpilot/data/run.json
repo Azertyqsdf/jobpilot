@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-09T13:29:44.433Z",
+  "startedAt": "2026-12-09T13:36:38.093Z",
   "sources": {
     "arbeitnow": "900 offres",
     "remotive": "78 offres",
@@ -8,20 +8,20 @@
     "manuel": "1 offre(s)",
     "laBonneBoite": "313 entreprises"
   },
-  "summaries": "résumés automatiques (IA indisponible : Gemini indisponible (gemini-omni-1.1-flash: 429, gemini-flash-latest: 503, gemini-flash-latest: 0))",
-  "finishedAt": "2026-12-09T13:34:04.292Z",
+  "summaries": "résumés automatiques (IA indisponible : Gemini indisponible (gemini-flash-latest: 503, gemini-3.8-flash: 503, gemini-3.7-flash: 503))",
+  "finishedAt": "2026-12-09T13:40:49.242Z",
   "fetched": 1803,
-  "unique": 1449,
-  "kept": 131,
+  "unique": 1447,
+  "kept": 130,
   "zones": {
     "autres": {
       "trouvees": 783,
       "retenues": 0,
       "exclues": {
-        "aucun mot obligatoire": 88,
+        "aucun mot obligatoire": 87,
         "note < 75": 783,
-        "lieu hors zone": 584,
-        "mot exclu dans le titre": 111
+        "lieu hors zone": 586,
+        "mot exclu dans le titre": 110
       }
     },
     "Lyon": {
@@ -35,8 +35,8 @@
       }
     },
     "Genève": {
-      "trouvees": 40,
-      "retenues": 8,
+      "trouvees": 38,
+      "retenues": 7,
       "exclues": {
         "lieu hors zone": 1,
         "aucun mot obligatoire": 3,
@@ -54,5 +54,5 @@
     }
   },
   "prospection": "40 entreprises examinées, 0 nouvelles adresses ; 35 offres et 47 entreprises joignables par e-mail",
-  "reponses": "9 réponse(s) suivie(s), 2 nouvelle(s)"
+  "reponses": "9 réponse(s) suivie(s)"
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T13:34:04.292Z",
+ "updatedAt": "2026-12-09T13:40:49.242Z",
  "jobs": [
   {
    "tags": [
@@ -1190,13 +1190,13 @@
    "firstSeen": "2026-12-08T00:47:44.221Z",
    "application": "adzuna-5993591850",
    "salaryAnnual": {
-    "min": 60,
-    "max": 80,
+    "min": 60000,
+    "max": 80000,
     "currency": "EUR",
     "from": "year",
     "estimated": false,
     "known": true,
-    "label": "60–80 € / an"
+    "label": "60 k–80 k € / an"
    },
    "viaAgency": true,
    "viaPlatform": false,
@@ -3061,13 +3061,13 @@
    "status": "new",
    "firstSeen": "2026-12-08T16:52:29.401Z",
    "salaryAnnual": {
-    "min": 42,
-    "max": 42000,
+    "min": 42000,
+    "max": 42000000,
     "currency": "EUR",
     "from": "year",
     "estimated": false,
     "known": true,
-    "label": "42–42 k € / an"
+    "label": "42 k–42000 k € / an"
    },
    "viaAgency": false,
    "viaPlatform": false,
@@ -4467,42 +4467,6 @@
    "recruiterWhy": "employeur direct",
    "reference": null,
    "summary": "Sonar enables organizations to ship agentic code with confidence. Code creation is abundant, but confidence is scarce. On a daily basis, you will • Generate new leads and opportunities within an assigned territory, leading to closing business enabling you to exceed your revenue targets quarterly and yearly."
-  },
-  {
-   "id": "arbeitnow-senior-sales-manager-tech-scale-up-mwd-genf-391093",
-   "source": "Arbeitnow",
-   "title": "(Senior) Sales Manager Tech-Scale Up (m|w|d)",
-   "company": "ANGEHEUERT GmbH",
-   "location": "Genf, Genf, Schweiz",
-   "remote": false,
-   "url": "https://www.arbeitnow.ch/jobs/companies/angeheuert-gmbh/senior-sales-manager-tech-scale-up-mwd-genf-391093",
-   "description": "Du willst Sales mit Impact & eine Mission mit Mehrwert? \n Dann werde zur Speerspitze unserer Expansion in der Schweiz. \n Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. \n Bereits heute ist das digitale Parksystem an über 500 Standorten im DACH-Raum etabliert . Jetzt soll die Expansion in der Schweiz gezielt vorangetrieben werden. \n Als (Senior) Sales Manager (m|w|d) identifizierst du Geschäftspotenziale in der Deutschschweiz, gewinnst neue Kunden & steuerst den gesamten Sales Cycle von Erstkontakt bis Abschluss. \n Schranken, Tickets & Parkscheiben waren gestern. Jetzt kommt Parken 2.0. 🚗📲 \n\n 🏅 DEINE BENEFITS:\n\n • 100 % Remote: Flexible Arbeit von überall innerhalb der Schweiz \n\n • Gestaltungsfreiheit: Eigene Vertriebsstrategie, flexible Tagesplanung & Raum für deine Ideen \n\n • Zusätzliche Mobilitätspauschale: Monatlich 1.000 CHF Autospesen \n\n • 28 Urlaubstage: Zeit für Reisen, Erholung & alles, was dir wichtig ist \n\n • EU Workation: Arbeiten, wo andere Urlaub machen \n\n • Moderner Arbeitsplatz: Hochwertiges Apple Equipment & Handy \n\n • Weiterentwicklung: Umfangreiche interne Trainings & individuelle Entwicklung \n\n • Zusatzleistungen: Essenszuschuss & exklusive Corporate Benefits \n\n • Sicherer Arbeitsplatz: Etablierte Kundenbasis, stabiles Wachstum & langfristige Perspektive \n\n • Nachhaltige Mission: Dein Beitrag für smartere Mobilität & effizient genutzten Parkraum \n\n • Attraktive Vergütung: \n\n - Midlevel: Fixgehalt ab 70.000 CHF \n- Seniorlevel: Fixgehalt ab 80.000 CHF \n • Ungedeckelte Provision: Bei Zielerreichung ca. 40.000 bis 60.000 CHF jährlich mit Potenzial nach oben \n\n 🧩 DEINE AUFGABEN: \n\n Als (Senior) Sales Executive Schweiz verantwortest du den weiteren Aufbau des Schweizer Marktes & gewinnst eigenständig neue Kunden für eine digitale SaaS Full Service Lösung im Mobilitätsumfeld. \nZu deiner Zielgruppe zählen z.B. Einzelhandel, Kliniken, Kommunen & Tourismusbetriebe . \n Das bedeutet konkret: \n\n • Marktentwicklung: Identifikation neuer Geschäftspotenziale, Aufbau deines Kunden- & Partnernetzwerks \n\n • Business Development: Aktive Mitgestaltung der Vertriebsstrategie für die Schweiz \n\n • Akquise: Eigenständige Ansprache potenzieller Kunden sowie Bearbeitung qualifizierter Leads aus dem SDR Team \n\n • Full Cycle Sales: Verantwortung für Beratung, Angebot, Verhandlung & Vertragsabschluss über den gesamten Sales Prozess hinweg \n\n • Consultative Selling: Beratung zu digitalen Lösungen, technischen Konzepten, Vertragsmodellen, Ausschreibungen & individuellen Kundenanforderungen \n\n • Außendienst: Persönliche Kundentermine in der gesamten Schweiz mit rund 30% selbst planbarer Reisetätigkeit \n\n • Zusammenarbeit: Enge Abstimmung mit SDR, Sales & Strategy für eine optimale Umsetzung gewonnener Projekte \n\n • Vertriebserfahrung: Mind. 2 Jahre Erfahrung im aktiven B2B Vertrieb, für Senior Profile mind. 5 Jahre - gerne im SaaS Bereich \n\n • Hunter Mentalität: Nachweisbare Erfahrung in der aktiven Neukundengewinnung & Freude daran, neue Geschäftsmöglichkeiten selbst zu erschließen \n\n • Sprachen: Französisch auf C2 Niveau & mind. B2 Deutsch ODER Schweizerdeutsch auf C2 Niveau \n\n • Digitalaffinität: Begeisterung für digitale Produkte & erklärungsbedürftige Lösungen \n\n • Reisebereitschaft: Lust auf regelmäßige Kundentermine in der gesamten Schweiz \n\n • Bestehende Arbeitsberechtigung für die Schweiz \n\n Digitales, innovatives Produkt. Echte Nachfrage. Viel Freiheit im Sales. \n Interessiert? Dann schick uns deinen Lebenslauf & erfahre in einem kurzen, unverbindlichen Telefonat mehr zu Gehalt, Arbeitgeber & Team \n\n Find more English Speaking Jobs in Switzerland on Arbeitnow",
-   "contactEmail": null,
-   "contract": "Mid, fulltime permanent",
-   "salary": "",
-   "postedAt": "2026-12-05T06:31:35.000Z",
-   "tags": [],
-   "score": 80,
-   "reasons": [
-    "Compétences : Business development, Management d'équipe, Prospection B2B",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Business development",
-    "Management d'équipe",
-    "Prospection B2B"
-   ],
-   "status": "new",
-   "firstSeen": "2026-12-05T14:28:58.654Z",
-   "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
-   },
-   "viaAgency": false,
-   "viaPlatform": false,
-   "recruiterWhy": "employeur direct",
-   "reference": null,
-   "summary": "Du willst Sales mit Impact & eine Mission mit Mehrwert? Dann werde zur Speerspitze unserer Expansion in der Schweiz. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung."
   },
   {
    "id": "adzuna-5989637884",
