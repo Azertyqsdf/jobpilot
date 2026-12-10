@@ -704,7 +704,9 @@
     "name": "Job-Room",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T19:05:04.238Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T06:56:05.331Z"
   },
   "red hot talents": {
     "name": "Red Hot Talents",
@@ -1365,7 +1367,9 @@
     "name": "Automatique et Industrie",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T20:17:36.441Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T06:56:30.924Z"
   },
   "hays france": {
     "name": "Hays France",
@@ -3071,8 +3075,9 @@
     "name": "IFI INFORMATIQUE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-26T20:36:59.849Z",
-    "aiTried": true
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T06:55:44.268Z"
   },
   "le fil de l arve": {
     "name": "LE FIL DE L'ARVE",
@@ -3429,7 +3434,7 @@
     "v": 3,
     "aiTried": false,
     "aliasesTried": true,
-    "checkedAt": "2026-12-10T01:51:26.078Z"
+    "checkedAt": "2026-12-10T06:57:36.284Z"
   },
   "caisse de credit mutuel du sud est": {
     "name": "CAISSE DE CREDIT MUTUEL DU SUD-EST",
@@ -5118,9 +5123,19 @@
   },
   "jobmania": {
     "name": "Jobmania",
-    "reason": "site officiel introuvable",
+    "website": "https://www.jobmania.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
     "v": 3,
-    "checkedAt": "2026-12-02T09:29:53.697Z"
+    "isRecruiter": true,
+    "sirens": [
+      "533894630",
+      "518900733",
+      "508823614"
+    ],
+    "generic": null,
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T06:55:47.808Z"
   },
   "collective work": {
     "name": "Collective.work",
@@ -5180,14 +5195,17 @@
     "name": "ASTRA X RH",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-12-03T05:16:37.090Z",
-    "aiTried": true
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T06:55:35.489Z"
   },
   "julius baer": {
     "name": "Julius Baer",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-12-03T05:16:42.675Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T06:56:14.960Z"
   },
   "bras droit des dirigeants": {
     "name": "Bras Droit Des Dirigeants",
@@ -5230,9 +5248,15 @@
   },
   "international sos france": {
     "name": "International SOS France",
-    "reason": "site officiel introuvable",
+    "website": "https://www.internationalsos.com/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
     "v": 3,
-    "checkedAt": "2026-12-04T06:07:59.068Z"
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": null,
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T06:55:44.920Z"
   },
   "samsic emploi": {
     "name": "Samsic Emploi",
@@ -5362,7 +5386,9 @@
     "name": "KALIXENS RH LYON",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-12-05T23:16:00.626Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T06:56:30.467Z"
   },
   "bouygues construction": {
     "name": "Bouygues Construction",
@@ -5423,7 +5449,9 @@
     "name": "EPITECH Industrie & Ingénierie",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-12-05T23:16:59.927Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T06:56:45.712Z"
   },
   "groupement interprofessionnel europeen d assurances": {
     "name": "Groupement Interprofessionnel Européen d'Assurances ",
@@ -5530,7 +5558,9 @@
     "name": "Synergie Lyon Tertiaire",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-12-06T14:35:17.729Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T06:57:24.692Z"
   },
   "crit": {
     "name": "Crit",
@@ -5697,13 +5727,16 @@
     "name": "LISE CHARMEL INDUSTRIE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-12-07T17:16:19.340Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T06:57:05.328Z"
   },
   "societe de constructions mecaniques et electriques de la croix d argent": {
     "name": "SOCIETE DE CONSTRUCTIONS MECANIQUES ET ELECTRIQUES DE LA CROIX D'ARGENT",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-12-07T17:16:36.214Z"
+    "checkedAt": "2026-12-07T17:16:36.214Z",
+    "aiTried": true
   },
   "sevenroomsuk": {
     "name": "Sevenroomsuk",
@@ -5836,7 +5869,8 @@
     "name": "LES EDITIONS DE BIONNAY",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-12-08T16:57:23.841Z"
+    "checkedAt": "2026-12-08T16:57:23.841Z",
+    "aiTried": true
   },
   "collective": {
     "name": "Collective",
@@ -5856,7 +5890,9 @@
     "name": "Domino RH - Staff Lyon",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-12-08T22:42:44.520Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T06:57:12.878Z"
   },
   "selectra": {
     "name": "Selectra",
@@ -5900,6 +5936,87 @@
     "name": "Hays Internal France",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-12-09T19:10:19.899Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T06:56:36.609Z"
+  },
+  "rec partners": {
+    "name": "REC PARTNERS",
+    "website": "https://recpartners.com/home",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": {
+      "email": "info@recpartners.com",
+      "source": "https://recpartners.com/contact-us"
+    },
+    "genericVerdict": "taille inconnue et activité hors recrutement : on préfère ne pas écrire à l'adresse générale",
+    "checkedAt": "2026-12-10T06:53:42.383Z"
+  },
+  "groupe actual": {
+    "name": "Groupe Actual",
+    "website": "https://www.actualgroup.com/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": true,
+    "sirens": [
+      "024301203"
+    ],
+    "generic": null,
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T06:55:12.901Z"
+  },
+  "lien competences": {
+    "name": "Lien & Compétences",
+    "website": "https://lien-competences.fr/",
+    "email": "recrutement@lien-competences.fr",
+    "source": "https://lien-competences.fr/",
+    "verified": "nom",
+    "kind": "recrutement",
+    "v": 3,
+    "isRecruiter": true,
+    "sirens": [
+      "883735904",
+      "484141395",
+      "907751663"
+    ],
+    "generic": null,
+    "checkedAt": "2026-12-10T06:53:49.995Z"
+  },
+  "fiderim deux savoie": {
+    "name": "Fiderim Deux Savoie",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T06:55:17.047Z"
+  },
+  "descours cabaud": {
+    "name": "DESCOURS & CABAUD",
+    "website": "https://www.descours-cabaud.com/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [
+      "965507684"
+    ],
+    "generic": null,
+    "checkedAt": "2026-12-10T06:54:09.190Z"
+  },
+  "fiderim francheville mornant": {
+    "name": "FIDERIM FRANCHEVILLE - MORNANT",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T06:56:56.403Z"
+  },
+  "viqi": {
+    "name": "VIQI",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-10T06:54:20.762Z"
   }
 }
