@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T19:09:58.322Z",
+ "updatedAt": "2026-12-10T01:49:41.211Z",
  "jobs": [
   {
    "tags": [
@@ -2813,7 +2813,7 @@
    "company": "Mercato de l'emploi",
    "location": "1er-Arrondissement, Lyon",
    "remote": false,
-   "url": "https://www.adzuna.fr/details/5988195263?utm_medium=api&utm_source=d81896fb",
+   "url": "https://www.adzuna.fr/land/ad/5988195263?se=YKBEgzv08RGcb_VXqF0NdQ&utm_medium=api&utm_source=d81896fb&v=B5A55904B9956DCEFD7B137A9B9A083FE4474965",
    "description": "Notre client est une entreprise à taille humaine, spécialisée dans la commercialisation de solutions, de machines et d'équipements techniques destinés aux professionnels des secteurs du recyclage des matériaux, des carrières, des travaux publics, de l'industrie minérale et des cimenteries. Forte d'une solide expertise technique et d'une connaissance approfondie de son marché, l'entreprise s'appuie sur une organisation opérationnelle expérimentée et une approche de proximité avec ses clients. El…",
    "contactEmail": null,
    "contract": "permanent",
@@ -3938,6 +3938,52 @@
    "summary": "Description du poste : Rattaché(e) au Responsable du développement commercial, vous êtes amené à : - Viser la conquête de nouveaux clients au travers de différentes actions de prospection définies (approche directe, réseautage, communication, petit déjeuner, etc) - Participer à l'ouverture de nouveaux comptes suite au "
   },
   {
+   "id": "adzuna-5994598512",
+   "source": "Adzuna",
+   "title": "Chargé de recrutement (H/F)",
+   "company": "Domino RH - Recrutement interne",
+   "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
+   "remote": false,
+   "url": "https://www.adzuna.fr/details/5994598512?utm_medium=api&utm_source=d81896fb",
+   "description": "Domino RH recrute son futur Chargé de Recrutement passionné et dynamique pour rejoindre notre Agence Mission dans le secteur BTP, industrie et logistique. Sous la responsabilité de la responsable d'agence, vous travaillerez en collaboration directe avec celle-ci et serez en relation permanente avec les intérimaires. Vos missions seront variées et stimulantes. Vous commencerez par le sourcing de candidats, en identifiant les talents qui correspondent aux besoins de l'entreprise. Vous rédigerez e…",
+   "contactEmail": null,
+   "contract": "permanent, full_time",
+   "salary": "25000–30000 €",
+   "salaryMin": 25000,
+   "salaryMax": 30000,
+   "salaryPredicted": false,
+   "salaryCurrency": "EUR",
+   "postedAt": "2026-12-08T14:18:51Z",
+   "tags": [
+    "Emplois RH et Recrutement"
+   ],
+   "score": 83,
+   "reasons": [
+    "Compétences : Supply chain & logistique, Recrutement",
+    "Intitulé proche de ton profil"
+   ],
+   "matchedSkills": [
+    "Supply chain & logistique",
+    "Recrutement"
+   ],
+   "status": "new",
+   "firstSeen": "2026-12-10T01:45:23.819Z",
+   "salaryAnnual": {
+    "min": 25000,
+    "max": 30000,
+    "currency": "EUR",
+    "from": "year",
+    "estimated": false,
+    "known": true,
+    "label": "25 k–30 k € / an"
+   },
+   "viaAgency": true,
+   "viaPlatform": false,
+   "recruiterWhy": "cabinet / agence de recrutement connu",
+   "reference": null,
+   "summary": "Domino RH recrute son futur Chargé de Recrutement passionné et dynamique pour rejoindre notre Agence Mission dans le secteur BTP, industrie et logistique. Vos missions seront variées et stimulantes. Vous commencerez par le sourcing de candidats, en identifiant les talents qui correspondent aux besoins de l'entreprise."
+  },
+  {
    "id": "adzuna-5994616045",
    "source": "Adzuna",
    "title": "Business développer Intérim et recrutement F/H",
@@ -5044,46 +5090,6 @@
    "summary": "Description du poste : Notre client est une entreprise reconnue dans l'environnement de l'électrotechnique et de la distribution électrique. Grâce à son expertise technique, elle accompagne ses clients dans leurs projets en proposant des solutions à forte valeur ajoutée."
   },
   {
-   "id": "adzuna-5991629112",
-   "source": "Adzuna",
-   "title": "Responsable Commercial Électrotechnique Itinéra H/F (CDI)",
-   "company": "Michael Page",
-   "location": "1er-Arrondissement, Lyon",
-   "remote": false,
-   "url": "https://www.adzuna.fr/details/5991629112?utm_medium=api&utm_source=d81896fb",
-   "description": "Notre client est une entreprise reconnue dans l'environnement de l'électrotechnique et de la distribution électrique. Grâce à son expertise technique, elle accompagne ses clients dans leurs projets en proposant des solutions à forte valeur ajoutée. Présente sur un marché dynamique, elle se distingue par la qualité de son accompagnement, sa proximité avec ses partenaires et sa capacité à répondre aux enjeux techniques des professionnels du secteur. Dans le cadre de son développement, elle souhai…",
-   "contactEmail": null,
-   "contract": "permanent",
-   "salary": "",
-   "salaryMin": null,
-   "salaryMax": null,
-   "salaryPredicted": false,
-   "salaryCurrency": "EUR",
-   "postedAt": "2026-12-06T00:35:01Z",
-   "tags": [
-    "Unknown"
-   ],
-   "score": 78,
-   "reasons": [
-    "Compétences : Direction commerciale",
-    "Intitulé proche de ton profil"
-   ],
-   "matchedSkills": [
-    "Direction commerciale"
-   ],
-   "status": "new",
-   "firstSeen": "2026-12-06T14:30:32.309Z",
-   "salaryAnnual": {
-    "label": "Salaire annuel non indiqué",
-    "known": false
-   },
-   "viaAgency": true,
-   "viaPlatform": false,
-   "recruiterWhy": "l'annonce indique un recrutement pour un client",
-   "reference": null,
-   "summary": "Notre client est une entreprise reconnue dans l'environnement de l'électrotechnique et de la distribution électrique. Grâce à son expertise technique, elle accompagne ses clients dans leurs projets en proposant des solutions à forte valeur ajoutée. Dans le cadre de son développement, elle souhai…"
-  },
-  {
    "id": "adzuna-5995055054",
    "source": "Adzuna",
    "title": "Responsable Commercial Technique marché France H/F (CDI)",
@@ -5384,7 +5390,7 @@
    "location": "Paris, France; Bordeaux, France; Lyon, France; Marseille, France; Biarritz, France; Nantes, France; Annecy, France",
    "remote": false,
    "url": "https://www.arbeitnow.fr/jobs/companies/alan/sales-team-lead-bdr-small-mid-market-paris-france-bordeaux-france-lyon-france-marseille-france-biarritz-france-nantes-france-annecy-48243",
-   "description": "Health can’t wait . \n Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t.\n Alan exists to end the wait.\n Health is a universal right, and we believe this right can only become real when it’s coupled with prevention. We need to stop treating health as something we repair and start treating it as something we build, every day. It’s not solely a question of willpower. It’s the healthcare system itself that needs to work for everyone, in a sustainable way.\n So we are building the new standard in prevention insurance. Alan is the first company that integrates insurance, prevention, and care into a single, acclaimed user experience.\n We are on an incredible journey to build a global leading company, with a unique culture . We already partner with 40K+ companies of all sizes, serving more than 1M+ members, and have reached €800M+ in ARR.\n Prevention as the new norm. That's what we're building with our team of 1000+ people. If it speaks to you: we're hiring across France, Spain, Belgium, and Canada. And beyond.\n ⭐ Sales Team Lead (BDR, Small or Mid-market) ⭐ \n We're hiring for several Sales Team Lead roles in France to lead one of our growing teams of Sales:\n • Mid-market teams (Retail, Food & Beverage, Engineering & Construction or Company Outsourcing), targeting companies with 30–300 employees\n\n• Occupational Health team, targeting companies of 1–30 employees with no health insurance or prévoyance opportunity open at Alan.\n\n• Inbound Sales team, targeting companies with fewer than 10 employees, run fully inbound.\n\n• BDR team , leading BDR as part of our Sales Graduate Program\n\n In this role, you will own acquisition on one of the Small / Mid-Market segments in France and run the business end-to-end. You'll be hands-on in the field while coaching and scaling a crew of Sales to win the associated market.\n This position sits at the heart of our growth ambition. We have just passed the one million member milestone, and this is only the beginning. We're accelerating acquisition in France, and Mid-Market is one of the core pillars of that plan.\n\n Why mid-market is exciting at Alan: \n • A large market with real momentum. You'll lead growth on a big B2B segment where our offer is already winning. We have strong references to build on.\n\n• Faster cycles, real stakes. Deals typically involve HR, Finance and the CEO, and sometimes a broker. Cycles are shorter than in Enterprise, so you see the results of your decisions quickly.\n\n• A strong product story. Companies in this range want a modern, digital health experience with fair pricing. They also want simple HR administration. This is where Alan stands out against traditional insurers and brokers.\n\n• Attractive economics. The segment has solid margins and is a key pillar of Alan's path to profitability in France.\n\n BDR and Inbound Sales are also amongst our fastest growing teams where there's a great opportunity to demonstrate your leadership.\n\n ⭐ What you will do ⭐ \n You will be the Sales leader of one of the BDR / Small / Mid-Market teams in France, responsible for both hitting the numbers and building the machine. \n\n For Mid-market Sales Team Lead opportunities, you will:\n • Own the associated Mid-Market acquisition plan in France. Design and execute the go-to-market strategy for 30–300 employee customers, from targeting to closing, to reach ambitious acquisition targets.\n\n• Lead a team of Sales: \n • Drive hiring, onboarding and career development as we scale the crew.\n\n• Help each team member reach their targets with clear expectations, rigorous follow-up, and ongoing coaching on methodology, deal execution and pipeline management.\n\n• Be in the field with the team: joining key meetings, supporting tough negotiations, and owning strategic opportunities to maximize win rates.\n\n• Empower every member of the crew. Create the conditions for everyone to reach and exceed their goals: a strong feedback culture, clear ownership and autonomy.\n\n• Ensure market fit and remove blockers. Surface customer expectations, patterns and blockers. Make sure they're addressed through the right plans (product, pricing, ops, marketing, etc.).\n\n ⭐ Is it what you are looking for? You may be a great fit at Alan if you... ⭐ \n • Have at least 6 years of experience in B2B sales, with a proven track record of hitting and exceeding targets as an Account Executive and Sales Leader\n\n• Have at least 1 year of experience leading and coaching sales teams, with the ability to set a high bar, give clear direction and help people grow\n\n• Have full working proficiency in French, and an advanced level of English for internal communication\n\n• Have a very hands-on mentality: you love being in the field with your team, joining customer meetings, helping on tough negotiations and sharing what works\n\n• Have experience selling to small or mid-market companies (30–300 employees) in multi-stakeholder deals\n\n• Are comfortable operating in fast-paced, ambiguous environments, and can prioritize ruthlessly\n\n• Are data-driven and analytical: you know how to use KPIs to drive performance, run analyses and make decisions\n\n• Have strong cross-functional collaboration skills and an appetite for building things with others (sales ops, marketing, etc.)\n\n• Are based in (or willing to relocate to) Paris, Bordeaux, Marseille, Lyon, Nantes, Biarritz or Annecy \n\n Nice-to-have: \n • Experience selling to HR, Finance and C-level stakeholders\n\n• Having already opened or scaled a new segment or market in a fast-growing company\n\n• Experience selling insurance, benefits, HR tech or SaaS\n\n For these opportunities, we are aiming to hire within the C1-E level range .\n\n 🙌   Perks & Benefits \n At Alan, we believe that being in good health is a basic need , and it starts with our employees. This is why Alaners are provided with a stimulating environment and perks ensuring they are happy, efficient and spend only high-quality time with co-workers. \n Therefore, we offer: \n • Fair rewards . Generous equity packages complement your base salary, for permanent contracts only. \n\n• Flexible Office . Amazing office space at our Paris HQ or sponsored co-working hubs in Bordeaux, Marseille, Lyon, Annecy, Nantes or Biarritz.\n\n• All the tools you need . Top of the range equipment: Macbook Pro, keyboard, laptop stand, monitor, and Bose noise-canceling headphones.\n\n• Flexible vacation policy and flexible working hours . Organize your time as you wish.\n\n• Delightful healthcare insurance . Extremely comprehensive health insurance - 100% of the contribution covered by Alan for you and your family, for permanent contracts only. \n\n• Transport . Country-specific commuter benefits.\n\n• Learning & Training opportunities . A highly flexible Training policy free books and budget to attend and speak at conferences if the opportunity arises.\n\n• Parental leave . Extended parental leave for all new parents, for permanent contracts only. \n\n Important note: we hire people not roles. \n After reading this job description, if you feel like you don’t have all the necessary prerequisites but that it matches where you are now or what you'd like to grow into in your next position, we encourage you to apply !\n Not everybody will enter our recruitment process, but all, no matter how underrepresented, should feel free to apply as it can only bring learnings or success.\n 🔖 Check out our About Alan and Career pages, as well as our Medium , blog and Glassdoor page for more info.\n\n #LI-DNP\n Find Jobs in France on Arbeitnow",
+   "description": "Health can’t wait . \n Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t.\n Alan exists to end the wait.\n Health is a universal right, and we believe this right can only become real when it’s coupled with prevention. We need to stop treating health as something we repair and start treating it as something we build, every day. It’s not solely a question of willpower. It’s the healthcare system itself that needs to work for everyone, in a sustainable way.\n So we are building the new standard in prevention insurance. Alan is the first company that integrates insurance, prevention, and care into a single, acclaimed user experience.\n We are on an incredible journey to build a global leading company, with a unique culture . We already partner with 40K+ companies of all sizes, serving more than 1M+ members, and have reached €800M+ in ARR.\n Prevention as the new norm. That's what we're building with our team of 1000+ people. If it speaks to you: we're hiring across France, Spain, Belgium, and Canada. And beyond.\n ⭐ Sales Team Lead (BDR, Small or Mid-market) ⭐ \n We're hiring for several Sales Team Lead roles in France to lead one of our growing teams of Sales:\n • Mid-market teams (Retail, Food & Beverage, Engineering & Construction or Company Outsourcing), targeting companies with 30–300 employees\n\n• Occupational Health team, targeting companies of 1–30 employees with no health insurance or prévoyance opportunity open at Alan.\n\n• Inbound Sales team, targeting companies with fewer than 10 employees, run fully inbound.\n\n• BDR team , leading BDR as part of our Sales Graduate Program\n\n In this role, you will own acquisition on one of the Small / Mid-Market segments in France and run the business end-to-end. You'll be hands-on in the field while coaching and scaling a crew of Sales to win the associated market.\n This position sits at the heart of our growth ambition. We have just passed the one million member milestone, and this is only the beginning. We're accelerating acquisition in France, and Mid-Market is one of the core pillars of that plan.\n\n Why mid-market is exciting at Alan: \n • A large market with real momentum. You'll lead growth on a big B2B segment where our offer is already winning. We have strong references to build on.\n\n• Faster cycles, real stakes. Deals typically involve HR, Finance and the CEO, and sometimes a broker. Cycles are shorter than in Enterprise, so you see the results of your decisions quickly.\n\n• A strong product story. Companies in this range want a modern, digital health experience with fair pricing. They also want simple HR administration. This is where Alan stands out against traditional insurers and brokers.\n\n• Attractive economics. The segment has solid margins and is a key pillar of Alan's path to profitability in France.\n\n BDR and Inbound Sales are also amongst our fastest growing teams where there's a great opportunity to demonstrate your leadership.\n\n ⭐ What you will do ⭐ \n You will be the Sales leader of one of the BDR / Small / Mid-Market teams in France, responsible for both hitting the numbers and building the machine. \n\n For Mid-market Sales Team Lead opportunities, you will:\n • Own the associated Mid-Market acquisition plan in France. Design and execute the go-to-market strategy for 30–300 employee customers, from targeting to closing, to reach ambitious acquisition targets.\n\n• Lead a team of Sales: \n • Drive hiring, onboarding and career development as we scale the crew.\n\n• Help each team member reach their targets with clear expectations, rigorous follow-up, and ongoing coaching on methodology, deal execution and pipeline management.\n\n• Be in the field with the team: joining key meetings, supporting tough negotiations, and owning strategic opportunities to maximize win rates.\n\n• Empower every member of the crew. Create the conditions for everyone to reach and exceed their goals: a strong feedback culture, clear ownership and autonomy.\n\n• Ensure market fit and remove blockers. Surface customer expectations, patterns and blockers. Make sure they're addressed through the right plans (product, pricing, ops, marketing, etc.).\n\n ⭐ Is it what you are looking for? You may be a great fit at Alan if you... ⭐ \n • Have at least 6 years of experience in B2B sales, with a proven track record of hitting and exceeding targets as an Account Executive and Sales Leader\n\n• Have at least 1 year of experience leading and coaching sales teams, with the ability to set a high bar, give clear direction and help people grow\n\n• Have full working proficiency in French, and an advanced level of English for internal communication\n\n• Have a very hands-on mentality: you love being in the field with your team, joining customer meetings, helping on tough negotiations and sharing what works\n\n• Have experience selling to small or mid-market companies (30–300 employees) in multi-stakeholder deals\n\n• Are comfortable operating in fast-paced, ambiguous environments, and can prioritize ruthlessly\n\n• Are data-driven and analytical: you know how to use KPIs to drive performance, run analyses and make decisions\n\n• Have strong cross-functional collaboration skills and an appetite for building things with others (sales ops, marketing, etc.)\n\n• Are based in (or willing to relocate to) Paris, Bordeaux, Marseille, Lyon, Nantes, Biarritz or Annecy \n\n Nice-to-have: \n • Experience selling to HR, Finance and C-level stakeholders\n\n• Having already opened or scaled a new segment or market in a fast-growing company\n\n• Experience selling insurance, benefits, HR tech or SaaS\n\n For these opportunities, we are aiming to hire within the C1-E level range .\n\n 🙌   Perks & Benefits \n At Alan, we believe that being in good health is a basic need , and it starts with our employees. This is why Alaners are provided with a stimulating environment and perks ensuring they are happy, efficient and spend only high-quality time with co-workers. \n Therefore, we offer: \n • Fair rewards . Generous equity packages complement your base salary, for permanent contracts only. \n\n• Flexible Office . Amazing office space at our Paris HQ or sponsored co-working hubs in Bordeaux, Marseille, Lyon, Annecy, Nantes or Biarritz.\n\n• All the tools you need . Top of the range equipment: Macbook Pro, keyboard, laptop stand, monitor, and Bose noise-canceling headphones.\n\n• Flexible vacation policy and flexible working hours . Organize your time as you wish.\n\n• Delightful healthcare insurance . Extremely comprehensive health insurance - 100% of the contribution covered by Alan for you and your family, for permanent contracts only. \n\n• Transport . Country-specific commuter benefits.\n\n• Learning & Training opportunities . A highly flexible Training policy free books and budget to attend and speak at conferences if the opportunity arises.\n\n• Parental leave . Extended parental leave for all new parents, for permanent contracts only. \n\n Important note: we hire people not roles. \n After reading this job description, if you feel like you don’t have all the necessary prerequisites but that it matches where you are now or what you'd like to grow into in your next position, we encourage you to apply !\n Not everybody will enter our recruitment process, but all, no matter how underrepresented, should feel free to apply as it can only bring learnings or success.\n 🔖 Check out our About Alan and Career pages, as well as our Medium , blog and Glassdoor page for more info.\n\n #LI-DNP\n Find more English Speaking Jobs in France on Arbeitnow",
    "contactEmail": null,
    "contract": "Full Time",
    "salary": "",

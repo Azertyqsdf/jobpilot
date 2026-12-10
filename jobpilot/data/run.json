@@ -1,55 +1,55 @@
 {
-  "startedAt": "2026-12-09T19:05:45.291Z",
+  "startedAt": "2026-12-10T01:45:23.819Z",
   "sources": {
     "arbeitnow": "900 offres",
     "remotive": "78 offres",
     "franceTravail": "accès à l'API « Offres d'emploi » non accordé (autorisation spéciale à demander)",
-    "adzuna": "825 offres",
+    "adzuna": "822 offres",
     "manuel": "1 offre(s)",
     "laBonneBoite": "313 entreprises"
   },
   "summaries": "résumés automatiques (IA indisponible : Gemini indisponible (gemini-omni-1.2-flash: 429, gemini-omni-1.1-flash: 429, gemini-flash-latest: 0))",
-  "finishedAt": "2026-12-09T19:09:58.322Z",
-  "fetched": 1804,
-  "unique": 1508,
+  "finishedAt": "2026-12-10T01:49:41.211Z",
+  "fetched": 1801,
+  "unique": 1483,
   "kept": 130,
   "zones": {
     "autres": {
-      "trouvees": 845,
+      "trouvees": 809,
       "retenues": 0,
       "exclues": {
-        "aucun mot obligatoire": 95,
-        "note < 75": 845,
-        "lieu hors zone": 629,
-        "mot exclu dans le titre": 121
+        "lieu hors zone": 602,
+        "note < 75": 809,
+        "aucun mot obligatoire": 90,
+        "mot exclu dans le titre": 117
       }
     },
     "Haute-Savoie": {
-      "trouvees": 224,
-      "retenues": 16,
+      "trouvees": 237,
+      "retenues": 17,
       "exclues": {
-        "mot exclu dans le titre": 43,
-        "aucun mot obligatoire": 20,
-        "offre trop ancienne": 3
-      }
-    },
-    "Lyon": {
-      "trouvees": 402,
-      "retenues": 85,
-      "exclues": {
-        "lieu hors zone": 55,
-        "mot exclu dans le titre": 45,
-        "aucun mot obligatoire": 33,
-        "offre trop ancienne": 4
+        "mot exclu dans le titre": 42,
+        "aucun mot obligatoire": 31,
+        "lieu hors zone": 1
       }
     },
     "Genève": {
-      "trouvees": 37,
+      "trouvees": 39,
       "retenues": 7,
       "exclues": {
         "lieu hors zone": 1,
         "aucun mot obligatoire": 3,
-        "mot exclu dans le titre": 1
+        "mot exclu dans le titre": 2
+      }
+    },
+    "Lyon": {
+      "trouvees": 398,
+      "retenues": 84,
+      "exclues": {
+        "lieu hors zone": 53,
+        "mot exclu dans le titre": 45,
+        "aucun mot obligatoire": 34,
+        "offre trop ancienne": 1
       }
     }
   },
