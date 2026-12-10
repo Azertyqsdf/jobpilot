@@ -1,58 +1,48 @@
 {
-  "startedAt": "2026-12-10T06:48:51.316Z",
+  "startedAt": "2026-12-10T20:59:16.059Z",
   "sources": {
     "arbeitnow": "900 offres",
-    "remotive": "78 offres",
+    "remotive": "84 offres",
     "franceTravail": "accès à l'API « Offres d'emploi » non accordé (autorisation spéciale à demander)",
-    "adzuna": "838 offres",
+    "adzuna": "erreur : 503 Service Temporarily Unavailable — https://api.adzuna.com/v1/api/jobs/fr/search/1",
     "manuel": "1 offre(s)",
     "laBonneBoite": "313 entreprises"
   },
-  "summaries": "résumés automatiques (IA indisponible : Gemini indisponible (gemini-omni-1.1-flash: 429, gemini-flash-latest: 503, gemini-flash-latest: 0))",
-  "finishedAt": "2026-12-10T06:53:39.731Z",
-  "fetched": 1817,
-  "unique": 1542,
-  "kept": 148,
+  "summaries": "5 résumés IA",
+  "finishedAt": "2026-12-10T21:00:52.489Z",
+  "fetched": 985,
+  "unique": 864,
+  "kept": 32,
   "zones": {
     "autres": {
       "trouvees": 854,
       "retenues": 0,
       "exclues": {
-        "lieu hors zone": 635,
+        "mot exclu dans le titre": 109,
         "note < 75": 854,
-        "mot exclu dans le titre": 127,
-        "aucun mot obligatoire": 92
+        "lieu hors zone": 640,
+        "aucun mot obligatoire": 105
       }
     },
     "Lyon": {
-      "trouvees": 416,
-      "retenues": 93,
-      "exclues": {
-        "lieu hors zone": 59,
-        "aucun mot obligatoire": 29,
-        "mot exclu dans le titre": 55,
-        "offre trop ancienne": 1
-      }
-    },
-    "Genève": {
-      "trouvees": 39,
-      "retenues": 7,
+      "trouvees": 3,
+      "retenues": 0,
       "exclues": {
         "lieu hors zone": 1,
-        "aucun mot obligatoire": 3,
-        "mot exclu dans le titre": 2
+        "offre trop ancienne": 1
       }
     },
     "Haute-Savoie": {
-      "trouvees": 233,
-      "retenues": 26,
-      "exclues": {
-        "mot exclu dans le titre": 39,
-        "aucun mot obligatoire": 17,
-        "offre trop ancienne": 1
-      }
+      "trouvees": 3,
+      "retenues": 1,
+      "exclues": {}
+    },
+    "Genève": {
+      "trouvees": 4,
+      "retenues": 1,
+      "exclues": {}
     }
   },
-  "prospection": "40 entreprises examinées, 1 nouvelles adresses ; 38 offres et 47 entreprises joignables par e-mail",
+  "prospection": "40 entreprises examinées, 0 nouvelles adresses ; 28 offres et 47 entreprises joignables par e-mail",
   "reponses": "9 réponse(s) suivie(s)"
 }

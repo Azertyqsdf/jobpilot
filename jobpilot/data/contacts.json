@@ -256,13 +256,17 @@
     "name": "PLG",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T19:37:31.099Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T21:02:37.540Z"
   },
   "bnp paribas personal finance": {
     "name": "BNP PARIBAS PERSONAL FINANCE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T19:37:38.643Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T21:03:04.115Z"
   },
   "naos": {
     "name": "NAOS",
@@ -295,15 +299,17 @@
     "name": "SOCIETE GENERALE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "aiTried": false,
+    "aiTried": true,
     "aliasesTried": true,
-    "checkedAt": "2026-12-10T01:52:02.757Z"
+    "checkedAt": "2026-12-10T21:03:39.826Z"
   },
   "fiducial informatique": {
     "name": "FIDUCIAL INFORMATIQUE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T19:38:21.412Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T21:04:16.075Z"
   },
   "groupe seb france": {
     "name": "GROUPE SEB FRANCE",
@@ -804,19 +810,29 @@
     "name": "UNION DES PRODUCTEURS LOCAUX D'ELECTRICI",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T19:38:47.387Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T21:04:25.757Z"
   },
   "met energie france": {
     "name": "MET ENERGIE FRANCE",
-    "reason": "site officiel introuvable",
+    "website": "https://www.met-energie.com/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
     "v": 3,
-    "checkedAt": "2026-11-23T19:38:33.704Z"
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": null,
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T21:03:54.720Z"
   },
   "energy pool developpement": {
     "name": "ENERGY POOL DEVELOPPEMENT",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T19:38:59.690Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T21:05:09.743Z"
   },
   "statkraft markets gmbh": {
     "name": "STATKRAFT MARKETS GMBH",
@@ -3418,31 +3434,32 @@
     "name": "ENERCHOICE FRANCE SAS",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T01:03:10.662Z"
+    "checkedAt": "2026-11-27T01:03:10.662Z",
+    "aiTried": true
   },
   "france collectivite hygiene en abrege fc": {
     "name": "FRANCE COLLECTIVITE HYGIENE EN ABREGE FC",
     "reason": "site officiel introuvable",
     "v": 3,
-    "aiTried": false,
+    "aiTried": true,
     "aliasesTried": true,
-    "checkedAt": "2026-12-10T01:51:45.955Z"
+    "checkedAt": "2026-12-10T21:03:04.423Z"
   },
   "caisse reg credit agricole mut ctre est": {
     "name": "CAISSE REG CREDIT AGRICOLE MUT CTRE-EST",
     "reason": "site officiel introuvable",
     "v": 3,
-    "aiTried": false,
+    "aiTried": true,
     "aliasesTried": true,
-    "checkedAt": "2026-12-10T06:57:36.284Z"
+    "checkedAt": "2026-12-10T21:02:36.903Z"
   },
   "caisse de credit mutuel du sud est": {
     "name": "CAISSE DE CREDIT MUTUEL DU SUD-EST",
     "reason": "site officiel introuvable",
     "v": 3,
-    "aiTried": false,
+    "aiTried": true,
     "aliasesTried": true,
-    "checkedAt": "2026-12-10T01:51:26.137Z"
+    "checkedAt": "2026-12-10T21:02:37.002Z"
   },
   "big company": {
     "name": "BIG COMPANY",
@@ -3477,7 +3494,9 @@
     "name": "NAOS FRANCE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T01:03:27.136Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T21:03:06.712Z"
   },
   "club employes": {
     "name": "CLUB EMPLOYES",
@@ -3502,7 +3521,8 @@
     "name": "ND DISTRIBUTION",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T01:03:33.861Z"
+    "checkedAt": "2026-11-27T01:03:33.861Z",
+    "aiTried": true
   },
   "toporder": {
     "name": "TOPORDER",
@@ -3529,13 +3549,17 @@
     "name": "STRADA PERFORMANCE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T01:03:41.791Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T21:03:04.656Z"
   },
   "arrow generiques": {
     "name": "ARROW GENERIQUES",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T01:03:48.991Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T21:03:45.213Z"
   },
   "sylarele": {
     "name": "SYLARELE",
@@ -3555,7 +3579,8 @@
     "name": "SIS",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T01:03:53.742Z"
+    "checkedAt": "2026-11-27T01:03:53.742Z",
+    "aiTried": true
   },
   "passman": {
     "name": "PASSMAN",
@@ -3571,21 +3596,38 @@
   },
   "alliance des energies": {
     "name": "ALLIANCE DES ENERGIES",
-    "reason": "site officiel introuvable",
+    "website": "https://alliancedesenergies.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
     "v": 3,
-    "checkedAt": "2026-11-27T01:04:15.445Z"
+    "isRecruiter": false,
+    "sirens": [
+      "178003845",
+      "424761419"
+    ],
+    "generic": {
+      "email": "contact@alliancedesenergies.fr",
+      "source": "https://alliancedesenergies.fr/contact/"
+    },
+    "genericVerdict": "taille inconnue et activité hors recrutement : on préfère ne pas écrire à l'adresse générale",
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T21:03:50.061Z"
   },
   "lyonnaise de banque": {
     "name": "LYONNAISE DE BANQUE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T01:04:19.630Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T21:04:10.232Z"
   },
   "e x m euro et expertise monetique": {
     "name": "E.X.M. EURO ET EXPERTISE MONETIQUE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T01:04:21.319Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T21:04:35.902Z"
   },
   "opera energie": {
     "name": "OPERA ENERGIE",
@@ -3603,7 +3645,9 @@
     "name": "ETS METALLURGIQUES EMILE MAURIN",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T01:04:34.178Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T21:04:42.458Z"
   },
   "tcem": {
     "name": "TCEM",
@@ -3623,13 +3667,16 @@
     "name": "STRADA ACTION",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T01:04:47.427Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T21:04:59.140Z"
   },
   "si bureautique rhone alpes": {
     "name": "SI BUREAUTIQUE RHONE ALPES",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T01:04:48.686Z"
+    "checkedAt": "2026-11-27T01:04:48.686Z",
+    "aiTried": true
   },
   "akkodis digital sas": {
     "name": "AKKODIS DIGITAL SAS",
@@ -3740,7 +3787,8 @@
     "name": "3H DISTRIBUTION",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T15:17:52.099Z"
+    "checkedAt": "2026-11-27T15:17:52.099Z",
+    "aiTried": true
   },
   "medialex": {
     "name": "Medialex",
@@ -3762,25 +3810,38 @@
     "name": "LAMA FRANCE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T15:18:12.535Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T21:05:36.301Z"
   },
   "caisse federale de credit mutuel societe": {
     "name": "CAISSE FEDERALE DE CREDIT MUTUEL SOCIETE",
-    "reason": "site officiel introuvable",
+    "website": "https://www.creditmutuel.fr/home/index.html",
+    "reason": "aucune adresse de recrutement publiée sur le site",
     "v": 3,
-    "checkedAt": "2026-11-27T15:18:20.187Z"
+    "isRecruiter": false,
+    "sirens": [
+      "588505354"
+    ],
+    "generic": null,
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T21:05:37.121Z"
   },
   "groupe progres sa": {
     "name": "GROUPE PROGRES SA",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T15:18:25.172Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-10T21:05:15.270Z"
   },
   "my little invest": {
     "name": "MY LITTLE INVEST",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T15:18:27.455Z"
+    "checkedAt": "2026-11-27T15:18:27.455Z",
+    "aiTried": true
   },
   "metronomi": {
     "name": "METRONOMI",
@@ -3821,7 +3882,8 @@
     "name": "HISTOIRE DE POINTS DE VUE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T15:18:43.545Z"
+    "checkedAt": "2026-11-27T15:18:43.545Z",
+    "aiTried": true
   },
   "simplifia": {
     "name": "SIMPLIFIA",
