@@ -502,7 +502,9 @@
     "name": "SOCIETE DE PUBLICITE AUDIOVISUELLE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T20:19:12.741Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-11T22:16:57.668Z"
   },
   "funke france": {
     "name": "FUNKE FRANCE",
@@ -590,7 +592,9 @@
     "name": "COGNIZANT TECHNOLOGY SOLUTIONS FRANCE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-24T13:50:26.662Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-11T22:17:47.708Z"
   },
   "eg radio digital": {
     "name": "EG RADIO DIGITAL",
@@ -1275,7 +1279,8 @@
     "name": "ACM",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T20:13:00.722Z"
+    "checkedAt": "2026-11-23T20:13:00.722Z",
+    "aiTried": true
   },
   "fab group": {
     "name": "FAB GROUP",
@@ -4227,7 +4232,8 @@
     "name": "INFITEL",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T20:21:32.186Z"
+    "checkedAt": "2026-11-27T20:21:32.186Z",
+    "aiTried": true
   },
   "visio screen": {
     "name": "VISIO-SCREEN",
@@ -4266,7 +4272,9 @@
     "name": "FIDUCIAL BUREAUTIQUE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T20:21:55.714Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-11T22:16:28.509Z"
   },
   "akuiteo": {
     "name": "AKUITEO",
@@ -4298,19 +4306,24 @@
     "name": "HEADQUARTEX",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T20:22:09.598Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-11T22:16:44.288Z"
   },
   "laboratoires juvise pharmaceuticals": {
     "name": "LABORATOIRES JUVISE PHARMACEUTICALS",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T20:22:17.316Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-11T22:16:57.341Z"
   },
   "recreaclub": {
     "name": "RECREACLUB",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T20:22:30.653Z"
+    "checkedAt": "2026-11-27T20:22:30.653Z",
+    "aiTried": true
   },
   "rosebud": {
     "name": "ROSEBUD",
@@ -4348,13 +4361,16 @@
     "name": "DELTA SECURITY SOLUTIONS",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T20:22:40.753Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-11T22:17:23.820Z"
   },
   "edgl": {
     "name": "EDGL",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T20:22:41.904Z"
+    "checkedAt": "2026-11-27T20:22:41.904Z",
+    "aiTried": true
   },
   "lyomat sa": {
     "name": "LYOMAT SA",
@@ -4377,13 +4393,23 @@
     "name": "COMPTOIR CENTRAL DES LAMPES",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T20:22:52.326Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-11T22:17:21.921Z"
   },
   "capeb rhone et grand lyon": {
     "name": "CAPEB RHONE ET GRAND LYON",
-    "reason": "site officiel introuvable",
+    "website": "https://www.capeb.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
     "v": 3,
-    "checkedAt": "2026-11-27T20:23:01.200Z"
+    "isRecruiter": false,
+    "sirens": [
+      "775682107"
+    ],
+    "generic": null,
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-11T22:17:09.252Z"
   },
   "tech soft 3d": {
     "name": "TECH SOFT 3D",
@@ -4462,7 +4488,8 @@
     "name": "PC COOL WORKING EN ABREGE PCCW",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T20:23:15.673Z"
+    "checkedAt": "2026-11-27T20:23:15.673Z",
+    "aiTried": true
   },
   "log system": {
     "name": "LOG SYSTEM",
@@ -4508,7 +4535,9 @@
     "name": "SOC REGIONALE DE VOYAGES",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T20:23:28.730Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-11T22:17:55.288Z"
   },
   "union rcf notre dame": {
     "name": "UNION RCF NOTRE-DAME",

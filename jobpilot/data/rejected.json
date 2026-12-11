@@ -1,17 +1,10 @@
 [
  {
-  "title": "CDD - Conseiller de Vente - Temps Partiel (H/F) - Octobre Editions",
-  "company": "Sezane 3",
-  "location": "Lyon, France",
-  "score": 20,
-  "why": "note 20 < 75"
- },
- {
-  "title": "Global SEO/GEO Manager (CDD 8 mois)",
-  "company": "Les Pépites",
-  "location": "Annecy, Auvergne-Rhône-Alpes, France",
-  "score": 45,
-  "why": "note 45 < 75"
+  "title": "VP of Design",
+  "company": "Proton",
+  "location": "Geneva, London, England, United Kingdom",
+  "score": 33,
+  "why": "note 33 < 75"
  },
  {
   "title": "Staff Software Engineer (Java) - Billing",
@@ -35,11 +28,39 @@
   "why": "note 0 < 75"
  },
  {
-  "title": "Ingénieur du système de management de la qualité",
-  "company": "Portalp",
-  "location": "38120, Saint-Égrève, Auvergne-Rhône-Alpes, France, Auvergne-Rhône-Alpes, France",
+  "title": "Data Scientist Confirmé(e) H/F  - Lyon",
+  "company": "AVISIA",
+  "location": "Lyon, Auvergne-Rhône-Alpes, France",
+  "score": 45,
+  "why": "note 45 < 75"
+ },
+ {
+  "title": "System modelling Engineer",
+  "company": "Vertical Compute",
+  "location": "Grenoble, Auvergne-Rhône-Alpes, France",
   "score": 0,
-  "why": "lieu hors zone (38120, Saint-Égrève, Auvergne-Rhône-Alpes, France, Auvergne-Rhône-Alpes, France)"
+  "why": "lieu hors zone (Grenoble, Auvergne-Rhône-Alpes, France)"
+ },
+ {
+  "title": "Customer Support Specialist - CDI",
+  "company": "Joivy",
+  "location": "Lyon, Auvergne-Rhône-Alpes, France",
+  "score": 10,
+  "why": "note 10 < 75"
+ },
+ {
+  "title": "CDD - Conseiller de Vente - Temps Partiel (H/F) - Octobre Editions",
+  "company": "Sezane 3",
+  "location": "Lyon, France",
+  "score": 20,
+  "why": "note 20 < 75"
+ },
+ {
+  "title": "Global SEO/GEO Manager (CDD 8 mois)",
+  "company": "Les Pépites",
+  "location": "Annecy, Auvergne-Rhône-Alpes, France",
+  "score": 45,
+  "why": "note 45 < 75"
  },
  {
   "title": "Head of Legal",
@@ -54,13 +75,6 @@
   "location": "Geneva",
   "score": 40,
   "why": "note 40 < 75"
- },
- {
-  "title": "Marketing Operations",
-  "company": "Alan",
-  "location": "Paris, France; Bordeaux, France; Lyon, France; Marseille, France; Biarritz, France; Nantes, France; Annecy, France; Madrid, Spain; Barcelona, Spain",
-  "score": 65,
-  "why": "note 65 < 75"
  },
  {
   "title": "Directeur(trice) commercial(e) - Construction F/H",
@@ -87,8 +101,8 @@
   "title": "Ingénieur Commercial Industrie (H/F) (CDI)",
   "company": "UPTOO",
   "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
-  "score": 50,
-  "why": "note 50 < 75"
+  "score": 0,
+  "why": "offre trop ancienne"
  },
  {
   "title": "Technico-commercial H/F",
@@ -224,27 +238,6 @@
   "why": "note 5 < 75"
  },
  {
-  "title": "Conseiller Commercial VN - Mg H/F",
-  "company": "Jean Lain Mobilité",
-  "location": "Sallanches, Bonneville",
-  "score": 53,
-  "why": "note 53 < 75"
- },
- {
-  "title": "Conseiller Commercial VN - Volkswagen H/F",
-  "company": "Jean Lain Mobilité",
-  "location": "Cluses, Bonneville",
-  "score": 53,
-  "why": "note 53 < 75"
- },
- {
-  "title": "Conseiller Commercial Véhicules d'Occasion - Jean Lain Mobilités H/F",
-  "company": "Jean Lain Mobilité",
-  "location": "Annecy, Haute-Savoie",
-  "score": 20,
-  "why": "note 20 < 75"
- },
- {
   "title": "Vendeur en Boulangerie H/F",
   "company": "La Boulangerie du Marché",
   "location": "Bonneville, Haute-Savoie",
@@ -259,11 +252,18 @@
   "why": "note 20 < 75"
  },
  {
-  "title": "Technicien de Maintenance SAV Itinérant H/F",
-  "company": "Babcock Wanson",
-  "location": "Annecy, Haute-Savoie",
-  "score": 10,
-  "why": "note 10 < 75"
+  "title": "Conseiller Commercial VN - Mg H/F",
+  "company": "Jean Lain Mobilité",
+  "location": "Sallanches, Bonneville",
+  "score": 53,
+  "why": "note 53 < 75"
+ },
+ {
+  "title": "Conseiller Commercial VN - Volkswagen H/F",
+  "company": "Jean Lain Mobilité",
+  "location": "Annemasse, Saint-Julien-en-Genevois",
+  "score": 53,
+  "why": "note 53 < 75"
  },
  {
   "title": "Conseiller Commercial Btob - Volkswagen Utilitaires H/F",
@@ -287,6 +287,20 @@
   "why": "note 53 < 75"
  },
  {
+  "title": "Conseiller Commercial Véhicules d'Occasion - Jean Lain Mobilités H/F",
+  "company": "Jean Lain Mobilité",
+  "location": "Annecy, Haute-Savoie",
+  "score": 20,
+  "why": "note 20 < 75"
+ },
+ {
+  "title": "Délégué médical en reconversion H/F",
+  "company": "Direction de Développement Vitalis",
+  "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
+  "score": 0,
+  "why": "offre trop ancienne"
+ },
+ {
   "title": "Directeur d'agence F/H MAAF",
   "company": "MAAF",
   "location": "Annemasse, Saint-Julien-en-Genevois",
@@ -301,11 +315,11 @@
   "why": "note 20 < 75"
  },
  {
-  "title": "Délégué médical en reconversion H/F",
-  "company": "Direction de Développement Vitalis",
-  "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
-  "score": 18,
-  "why": "note 18 < 75"
+  "title": "Manager commerce Cadre - Annemasse (74) F/H",
+  "company": "ACTUAL TALENT",
+  "location": "Annemasse, Saint-Julien-en-Genevois",
+  "score": 55,
+  "why": "note 55 < 75"
  },
  {
   "title": "Chargé de développement réseau H/F",
@@ -313,13 +327,6 @@
   "location": "Thyez, Bonneville",
   "score": 20,
   "why": "note 20 < 75"
- },
- {
-  "title": "Technico-Commercial H/F",
-  "company": "GROUPE SDI",
-  "location": "Annecy, Haute-Savoie",
-  "score": 30,
-  "why": "note 30 < 75"
  },
  {
   "title": "Chef des Ventes H/F",
@@ -357,13 +364,6 @@
   "why": "aucun mot obligatoire"
  },
  {
-  "title": "Vendeur Magasin (h/f)",
-  "company": "Iziwork",
-  "location": "Cluses, Bonneville",
-  "score": 0,
-  "why": "mot exclu dans le titre"
- },
- {
   "title": "Vendeur Magasin (H/F)",
   "company": "France Travail",
   "location": "Thyez, Bonneville",
@@ -378,18 +378,18 @@
   "why": "offre trop ancienne"
  },
  {
+  "title": "Technicien de Maintenance SAV Itinérant H/F",
+  "company": "Babcock Wanson",
+  "location": "Annecy, Haute-Savoie",
+  "score": 10,
+  "why": "note 10 < 75"
+ },
+ {
   "title": "Commercial Sédentaire CVC H/F",
   "company": "ORHIGIN",
   "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
   "score": 30,
   "why": "note 30 < 75"
- },
- {
-  "title": "Commercial Itinérant H/F",
-  "company": "Saint-Gobain",
-  "location": "Sallanches, Bonneville",
-  "score": 43,
-  "why": "note 43 < 75"
  },
  {
   "title": "Magasinier (H/F)",
@@ -427,6 +427,20 @@
   "why": "mot exclu dans le titre"
  },
  {
+  "title": "Chef de secteur restauration Fruits et légumes (Chef de secteur RHF-RHD)",
+  "company": "Advisia RH",
+  "location": "Evian-les-Bains, Thonon-les-Bains",
+  "score": 30,
+  "why": "note 30 < 75"
+ },
+ {
+  "title": "Commercial itinérant",
+  "company": "CEDEOSGDBF",
+  "location": "Evian-les-Bains, Thonon-les-Bains",
+  "score": 20,
+  "why": "note 20 < 75"
+ },
+ {
   "title": "Business Developer (H/F)",
   "company": "Manpower",
   "location": "Thyez, Bonneville",
@@ -449,14 +463,14 @@
  },
  {
   "title": "Stage - Développeur/euse Java augmenté/e par l'IA - Business Line Développement Régional - Annecy",
-  "company": "Sopra Steria",
+  "company": "Forums Talents Handicap",
   "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
   "score": 0,
   "why": "mot exclu dans le titre"
  },
  {
   "title": "Stage - Développeur/euse Java augmenté/e par l'IA - Business Line Développement Régional - Annecy",
-  "company": "Forums Talents Handicap",
+  "company": "Sopra Steria",
   "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
   "score": 0,
   "why": "mot exclu dans le titre"
@@ -476,13 +490,6 @@
   "why": "mot exclu dans le titre"
  },
  {
-  "title": "Conseiller de Vente en Maquillage - Soin H/F",
-  "company": "Penelope Welcome",
-  "location": "Annecy, Haute-Savoie",
-  "score": 0,
-  "why": "note 0 < 75"
- },
- {
   "title": "Chef des Ventes Régional Btob - Annecy - Annemasse - Thonon H/F",
   "company": "Jean Lain Mobilité",
   "location": "Annecy, Haute-Savoie",
@@ -497,32 +504,11 @@
   "why": "note 20 < 75"
  },
  {
-  "title": "Ingénieur Commercial Ascenseurs Modernisation H/F",
-  "company": "Schindler",
-  "location": "Annecy, Haute-Savoie",
-  "score": 60,
-  "why": "note 60 < 75"
- },
- {
   "title": "Responsable Magasin Itinérant(e) Multisites (H/F)",
   "company": "France Travail",
   "location": "Scionzier, Bonneville",
   "score": 0,
   "why": "note 0 < 75"
- },
- {
-  "title": "Conseiller de Vente - Temps Partiel H/F",
-  "company": "VANESSA BRUNO",
-  "location": "Annecy, Haute-Savoie",
-  "score": 0,
-  "why": "note 0 < 75"
- },
- {
-  "title": "Délégué Commercial en GMS - Bsa - Alcool H/F",
-  "company": "Marvesting",
-  "location": "Annecy, Haute-Savoie",
-  "score": 20,
-  "why": "note 20 < 75"
  },
  {
   "title": "Conseiller-ère de vente (H/F)",
@@ -553,20 +539,6 @@
   "why": "offre trop ancienne"
  },
  {
-  "title": "Vendeuse à Domicile Beauté Télétravail E-Commerce et Vente Directe H/F",
-  "company": "FM",
-  "location": "Annecy, Haute-Savoie",
-  "score": 0,
-  "why": "mot exclu dans le titre"
- },
- {
-  "title": "Vendeur/euse Boulangerie/Patisserie - H/F",
-  "company": "E.Leclerc",
-  "location": "Ville-la-Grand, Saint-Julien-en-Genevois",
-  "score": 0,
-  "why": "mot exclu dans le titre"
- },
- {
   "title": "Vendeur/euse Charcuterie/Traiteur - H/F",
   "company": "E.Leclerc",
   "location": "Ville-la-Grand, Saint-Julien-en-Genevois",
@@ -574,9 +546,9 @@
   "why": "mot exclu dans le titre"
  },
  {
-  "title": "Conseiller Vendeur Polyvalent H/F",
-  "company": "Gamm Vert - Groupe Oxyane",
-  "location": "Rumilly, Annecy",
+  "title": "Vendeur/euse Boulangerie/Patisserie - H/F",
+  "company": "E.Leclerc",
+  "location": "Ville-la-Grand, Saint-Julien-en-Genevois",
   "score": 0,
   "why": "mot exclu dans le titre"
  },
@@ -593,13 +565,6 @@
   "location": "Annecy, Haute-Savoie",
   "score": 0,
   "why": "mot exclu dans le titre"
- },
- {
-  "title": "Chargé de Gestion et Vente H/F",
-  "company": "FEU VERT",
-  "location": "Annemasse, Saint-Julien-en-Genevois",
-  "score": 0,
-  "why": "note 0 < 75"
  },
  {
   "title": "Conseiller Service Après-Vente H/F",
@@ -637,13 +602,6 @@
   "why": "note 6 < 75"
  },
  {
-  "title": "Conseiller de Vente Bricolage H/F",
-  "company": "L'Entrepôt du Bricolage",
-  "location": "Saint-Julien-en-Genevois, Haute-Savoie",
-  "score": 0,
-  "why": "note 0 < 75"
- },
- {
   "title": "CHEF DE SECTEUR GMS (H/F)",
   "company": "MIX BUFFET Groupe",
   "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
@@ -651,18 +609,18 @@
   "why": "note 0 < 75"
  },
  {
-  "title": "Vendeur Conseil - Ameublement H/F",
-  "company": "Belhome",
-  "location": "Epagny Metz-Tessy, Annecy",
-  "score": 0,
-  "why": "mot exclu dans le titre"
- },
- {
   "title": "CONSEILLER DE VENTE H/F - MARCHÉ BIO",
   "company": "Botanic",
   "location": "Annecy-le-Vieux, Annecy",
   "score": 6,
   "why": "note 6 < 75"
+ },
+ {
+  "title": "Chargé de Gestion et Vente H/F",
+  "company": "FEU VERT",
+  "location": "Annemasse, Saint-Julien-en-Genevois",
+  "score": 0,
+  "why": "note 0 < 75"
  },
  {
   "title": "Technico-Commercial Matériaux de Construction H/F",
@@ -677,6 +635,76 @@
   "location": "Epagny Metz-Tessy, Annecy",
   "score": 0,
   "why": "mot exclu dans le titre"
+ },
+ {
+  "title": "Délégué commercial en GMS H/F - BSA / Alcool",
+  "company": "Marvesting",
+  "location": "Annecy, Haute-Savoie",
+  "score": 20,
+  "why": "note 20 < 75"
+ },
+ {
+  "title": "Commercial prescripteur CVC H/F",
+  "company": "",
+  "location": "Evian-les-Bains, Thonon-les-Bains",
+  "score": 33,
+  "why": "note 33 < 75"
+ },
+ {
+  "title": "Vendeur Pièces auto de réemploi en ligne (H/F)",
+  "company": "France Travail",
+  "location": "Thonon-les-Bains-Ouest, Thonon-les-Bains",
+  "score": 0,
+  "why": "mot exclu dans le titre"
+ },
+ {
+  "title": "RESPONSABLE CORNER (H/F) - ANNECY - CDD 35H",
+  "company": "TARA JARMON ",
+  "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
+  "score": 33,
+  "why": "note 33 < 75"
+ },
+ {
+  "title": "Commercial en Téléphonie H/F",
+  "company": "Chez Switch",
+  "location": "Annecy, Haute-Savoie",
+  "score": 20,
+  "why": "note 20 < 75"
+ },
+ {
+  "title": "Conseiller de Vente en Maquillage - Soin H/F",
+  "company": "Penelope Welcome",
+  "location": "Annecy, Haute-Savoie",
+  "score": 0,
+  "why": "note 0 < 75"
+ },
+ {
+  "title": "Commercial CHR H/F - CDI - Pays du Mont-Blanc (74)",
+  "company": "Heineken",
+  "location": "Sallanches, Bonneville",
+  "score": 30,
+  "why": "note 30 < 75"
+ },
+ {
+  "title": "Commercial CHR- CDI -Pays du Mont-Blanc (74) (H/F)",
+  "company": "France Travail",
+  "location": "Sallanches, Bonneville",
+  "score": 30,
+  "why": "note 30 < 75"
+ },
+ {
+  "title": "Vendeur / Vendeuse en tissus - ANNEMASSE (H/F)",
+  "company": "France Travail",
+  "location": "Annemasse, Saint-Julien-en-Genevois",
+  "score": 0,
+  "why": "mot exclu dans le titre"
+ },
+ {
+  "title": "Manager Commerce F/H",
+  "company": "Auchan Retail France",
+  "location": "Annecy, Haute-Savoie",
+  "score": 0,
+  "why": "aucun mot obligatoire"
  },
  {
   "title": "MANAGER de commerce F/H",
@@ -698,13 +726,6 @@
   "location": "Annecy, Haute-Savoie",
   "score": 40,
   "why": "note 40 < 75"
- },
- {
-  "title": "Manager Commercial Terrain - Partenaire Free H/F",
-  "company": "ENERCHOICE FRANCE SAS",
-  "location": "Annecy, Haute-Savoie",
-  "score": 58,
-  "why": "note 58 < 75"
  },
  {
   "title": "Responsable de magasin H/F",
@@ -745,8 +766,8 @@
   "title": "Développeur Android KMP - Annecy (H/F)",
   "company": "KLANIK",
   "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
-  "score": 20,
-  "why": "note 20 < 75"
+  "score": 0,
+  "why": "offre trop ancienne"
  },
  {
   "title": "Responsable Administratif et Financier F/H",
@@ -777,32 +798,18 @@
   "why": "note 60 < 75"
  },
  {
-  "title": "Vendeur à la Cour des Matériaux H/F",
-  "company": "Leroy Merlin",
-  "location": "Ville-la-Grand, Saint-Julien-en-Genevois",
-  "score": 0,
-  "why": "mot exclu dans le titre"
- },
- {
-  "title": "Vendeur en Magasin H/F",
-  "company": "Leroy Merlin",
-  "location": "Épagny, Annecy",
-  "score": 0,
-  "why": "mot exclu dans le titre"
- },
- {
-  "title": "Ingénieur d'affaires confirmé H/F - Annecy",
-  "company": "CORIS INNOVATION",
-  "location": "Annecy, Haute-Savoie",
-  "score": 60,
-  "why": "note 60 < 75"
- },
- {
   "title": "RESPONSABLE D'AGENCE POLYVALENT(E) (H/F)",
   "company": "France Travail",
   "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
   "score": 60,
   "why": "note 60 < 75"
+ },
+ {
+  "title": "Manager Commercial Terrain - Partenaire Free H/F",
+  "company": "ENERCHOICE FRANCE SAS",
+  "location": "Annecy, Haute-Savoie",
+  "score": 58,
+  "why": "note 58 < 75"
  },
  {
   "title": "Chef d'agence (f/h) (H/F)",
@@ -840,13 +847,6 @@
   "why": "note 30 < 75"
  },
  {
-  "title": "Ingénieur d'affaires confirmé H/F - Annecy F/H",
-  "company": "CORIS INNOVATION",
-  "location": "Annecy, Haute-Savoie",
-  "score": 60,
-  "why": "note 60 < 75"
- },
- {
   "title": "Commercial B to B (H/F)",
   "company": "France Travail",
   "location": "Annemasse, Saint-Julien-en-Genevois",
@@ -854,11 +854,11 @@
   "why": "note 20 < 75"
  },
  {
-  "title": "Coordinateur d'équipe logistique H/F",
-  "company": "Auchan Retail France",
-  "location": "Epagny Metz-Tessy, Annecy",
+  "title": "Chef d'entreprise franchisé - manager humain",
+  "company": "La Compagnie des Lavandières",
+  "location": "Annecy, Haute-Savoie",
   "score": 0,
-  "why": "aucun mot obligatoire"
+  "why": "mot exclu dans le titre"
  },
  {
   "title": "Gérant de magasin – Vins et spiritueux (H/F)",
@@ -866,6 +866,13 @@
   "location": "Archamps, Saint-Julien-en-Genevois",
   "score": 5,
   "why": "note 5 < 75"
+ },
+ {
+  "title": "Coordinateur d'équipe logistique H/F",
+  "company": "Auchan Retail France",
+  "location": "Epagny Metz-Tessy, Annecy",
+  "score": 0,
+  "why": "aucun mot obligatoire"
  },
  {
   "title": "Responsable de magasin (H/F)",
@@ -880,6 +887,13 @@
   "location": "Argonay, Annecy",
   "score": 0,
   "why": "mot exclu dans le titre"
+ },
+ {
+  "title": "DIRECTEUR DE CENTRE F/H",
+  "company": "HUMANAE",
+  "location": "Annemasse, Saint-Julien-en-Genevois",
+  "score": 23,
+  "why": "note 23 < 75"
  },
  {
   "title": "MANAGER DE MAGASIN ADJ 35h (H/F)-ST JULIEN EN G.",
@@ -931,11 +945,11 @@
   "why": "aucun mot obligatoire"
  },
  {
-  "title": "Gérant de magasin – Vins et spiritueux (H/F) (CDI)",
-  "company": "Groupe OpenSourcing",
-  "location": "Archamps, Saint-Julien-en-Genevois",
+  "title": "Chef(fe) de secteur alimentaire F/H",
+  "company": "DISTRISALLANCHES",
+  "location": "Sallanches, Bonneville",
   "score": 0,
-  "why": "aucun mot obligatoire"
+  "why": "note 0 < 75"
  },
  {
   "title": "Directeur de Centre H/F",
@@ -959,11 +973,18 @@
   "why": "mot exclu dans le titre"
  },
  {
-  "title": "Commercial itinérant",
-  "company": "CEDEOSGDBF",
-  "location": "Evian-les-Bains, Thonon-les-Bains",
-  "score": 20,
-  "why": "note 20 < 75"
+  "title": "Commercial Itinérant H/F",
+  "company": "Saint-Gobain",
+  "location": "Sallanches, Bonneville",
+  "score": 43,
+  "why": "note 43 < 75"
+ },
+ {
+  "title": "Responsable de site H/F",
+  "company": "SDEZ",
+  "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
+  "score": 0,
+  "why": "offre trop ancienne"
  },
  {
   "title": "Technicien Usinage H/F",
@@ -973,25 +994,11 @@
   "why": "note 10 < 75"
  },
  {
-  "title": "Responsable de site H/F",
-  "company": "SDEZ",
-  "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
-  "score": 10,
-  "why": "note 10 < 75"
- },
- {
-  "title": "Technicien SAV & Réparation Confirmé - Volets Roulants Menuiseries Serrurerie - Kpark H/F",
-  "company": "Kpark",
-  "location": "Annecy, Haute-Savoie",
-  "score": 0,
-  "why": "aucun mot obligatoire"
- },
- {
   "title": "CHEF D'EQUIPE RÉSEAUX SECS H/F",
   "company": "LTd",
   "location": "La Roche-sur-Foron, Bonneville",
-  "score": 4,
-  "why": "note 4 < 75"
+  "score": 0,
+  "why": "offre trop ancienne"
  },
  {
   "title": "CHARGE D'AFFAIRES FIBRE OPTIQUE (H/F)",
@@ -1029,6 +1036,13 @@
   "why": "note 0 < 75"
  },
  {
+  "title": "Technicien SAV & Réparation Confirmé - Volets Roulants Menuiseries Serrurerie - Kpark H/F",
+  "company": "Kpark",
+  "location": "Annecy, Haute-Savoie",
+  "score": 0,
+  "why": "aucun mot obligatoire"
+ },
+ {
   "title": "Stage : Stagiaire Juriste Droit des Affaires H/F",
   "company": "Stage",
   "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
@@ -1036,18 +1050,18 @@
   "why": "mot exclu dans le titre"
  },
  {
-  "title": "Chef gérant - Sallanches (H/F)",
-  "company": "Elior",
-  "location": "Sallanches, Bonneville",
-  "score": 0,
-  "why": "note 0 < 75"
- },
- {
   "title": "Préparateur de commande - ACTUAL intérim H/F",
   "company": "AFTRAL",
   "location": "Argonay, Annecy",
   "score": 40,
   "why": "note 40 < 75"
+ },
+ {
+  "title": "Chef gérant - Sallanches (H/F)",
+  "company": "Elior",
+  "location": "Sallanches, Bonneville",
+  "score": 0,
+  "why": "note 0 < 75"
  },
  {
   "title": "Ingénieur HSE Site H/F",
@@ -1078,11 +1092,18 @@
   "why": "note 58 < 75"
  },
  {
-  "title": "Conseiller Vente Immobilier Annecy H/F",
-  "company": "Guy Hoquet",
-  "location": "Annecy, Haute-Savoie",
-  "score": 0,
-  "why": "note 0 < 75"
+  "title": "Technico-commercial H/F",
+  "company": "GROUPE SDI",
+  "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
+  "score": 30,
+  "why": "note 30 < 75"
+ },
+ {
+  "title": "Chargé de Clientèle - Secteur Thonon - Evian H/F",
+  "company": "O2",
+  "location": "Thonon-les-Bains, Haute-Savoie",
+  "score": 10,
+  "why": "note 10 < 75"
  },
  {
   "title": "Technico-Commercial Itinerant - Négoce Matériaux H/F",
@@ -1095,13 +1116,6 @@
   "title": "RESPONSABLE D'ATELIER H/F - ANNEMASSE",
   "company": "LOXAM",
   "location": "Ville-la-Grand, Saint-Julien-en-Genevois",
-  "score": 10,
-  "why": "note 10 < 75"
- },
- {
-  "title": "Chargé de Clientèle - Secteur Thonon - Evian H/F",
-  "company": "O2",
-  "location": "Thonon-les-Bains, Haute-Savoie",
   "score": 10,
   "why": "note 10 < 75"
  },
@@ -1148,6 +1162,13 @@
   "why": "note 10 < 75"
  },
  {
+  "title": "Conseiller Vente Immobilier Annecy H/F",
+  "company": "Guy Hoquet",
+  "location": "Annecy, Haute-Savoie",
+  "score": 0,
+  "why": "note 0 < 75"
+ },
+ {
   "title": "Responsable d'exploitation - Devenez chef d'agence en franchise",
   "company": "Pestaly",
   "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
@@ -1162,18 +1183,18 @@
   "why": "note 10 < 75"
  },
  {
-  "title": "Responsable de secteur / Responsable régional - Annecy (74)- CDI - F/H",
-  "company": "CAPOLEA",
-  "location": "Annecy, Haute-Savoie",
-  "score": 20,
-  "why": "note 20 < 75"
- },
- {
   "title": "Responsable logistique - Devenez chef d'agence en franchise, formé(e) en 15 jours",
   "company": "Pestaly",
   "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
   "score": 0,
   "why": "mot exclu dans le titre"
+ },
+ {
+  "title": "Responsable de secteur / Responsable régional - Annecy (74)- CDI - F/H",
+  "company": "CAPOLEA",
+  "location": "Annecy, Haute-Savoie",
+  "score": 0,
+  "why": "offre trop ancienne"
  },
  {
   "title": "CONDUCTEUR POIDS LOURDS (F/H)",
@@ -1267,13 +1288,6 @@
   "why": "note 4 < 75"
  },
  {
-  "title": "Agent technico-commercial - H/F",
-  "company": "Chausson Materiaux",
-  "location": "Annemasse, Saint-Julien-en-Genevois",
-  "score": 40,
-  "why": "note 40 < 75"
- },
- {
   "title": "Responsable de pole (H/F)",
   "company": "Domino RH - Recrutement interne",
   "location": "Bonneville, Haute-Savoie",
@@ -1295,6 +1309,13 @@
   "why": "note 40 < 75"
  },
  {
+  "title": "Agent technico-commercial - H/F",
+  "company": "Chausson Materiaux",
+  "location": "Annemasse, Saint-Julien-en-Genevois",
+  "score": 40,
+  "why": "note 40 < 75"
+ },
+ {
   "title": "Chef d’équipe Chauffage et Travaux",
   "company": "Pépite.",
   "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
@@ -1309,11 +1330,11 @@
   "why": "note 68 < 75"
  },
  {
-  "title": "Agent technico-commercial Réseaux & TP - H/F",
-  "company": "Chausson Matériaux",
-  "location": "Evian-les-Bains, Thonon-les-Bains",
-  "score": 20,
-  "why": "note 20 < 75"
+  "title": "Commercial itinérant Grands Comptes Réseaux & TP - H/F",
+  "company": "Chausson Materiaux",
+  "location": "Annecy, Haute-Savoie",
+  "score": 68,
+  "why": "note 68 < 75"
  },
  {
   "title": "Consultant / Consultante en recrutement",
@@ -1351,13 +1372,6 @@
   "why": "aucun mot obligatoire"
  },
  {
-  "title": "Consultant Immobilier Indépendant – Expert en Viager H/F (Indépendant / Freelance)",
-  "company": "Efficity",
-  "location": "Passy, Chamonix-Mont-Blanc",
-  "score": 0,
-  "why": "mot exclu dans le titre"
- },
- {
   "title": "Consultant spécialisé en validation de nettoyage H/F",
   "company": "COPHACLEAN",
   "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
@@ -1393,6 +1407,13 @@
   "why": "note 5 < 75"
  },
  {
+  "title": "Consultant Immobilier Indépendant – Expert en Viager H/F (Indépendant / Freelance)",
+  "company": "Efficity",
+  "location": "Passy, Chamonix-Mont-Blanc",
+  "score": 0,
+  "why": "mot exclu dans le titre"
+ },
+ {
   "title": "Consultant(e) Confirmé(e) Semarchy xDI H/F (IT)",
   "company": "Free-Work",
   "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
@@ -1400,81 +1421,11 @@
   "why": "aucun mot obligatoire"
  },
  {
-  "title": "AIDE SOIGNANT (F/H)",
-  "company": "Agence Appel Médical Annecy",
-  "location": "Archamps, Saint-Julien-en-Genevois",
-  "score": 4,
-  "why": "note 4 < 75"
- },
- {
-  "title": "ACCOMPAGNANT EDUCATIF ET SOCIAL (F/H)",
-  "company": "Agence Appel Médical Annecy",
-  "location": "Alby-sur-Chéran, Annecy",
-  "score": 4,
-  "why": "note 4 < 75"
- },
- {
-  "title": "INFIRMIER DE (F/H)",
-  "company": "Agence Appel Médical Annecy",
-  "location": "Evian-les-Bains, Thonon-les-Bains",
-  "score": 4,
-  "why": "note 4 < 75"
- },
- {
-  "title": "INFIRMIER-CDI (F/H)",
-  "company": "Agence Appel Médical Annecy",
-  "location": "Evian-les-Bains, Thonon-les-Bains",
-  "score": 4,
-  "why": "note 4 < 75"
- },
- {
-  "title": "INFIRMIER (F/H) CDD",
-  "company": "Agence Appel Médical Annecy",
-  "location": "Cruseilles, Saint-Julien-en-Genevois",
-  "score": 0,
-  "why": "aucun mot obligatoire"
- },
- {
-  "title": "INFIRMIER DE BLOC OPÉRATOIRE DE (F/H)",
-  "company": "Agence Appel Médical Rhône Alpes Bloc",
-  "location": "Archamps, Saint-Julien-en-Genevois",
-  "score": 0,
-  "why": "note 0 < 75"
- },
- {
   "title": "MÉDECIN GÉNÉRALISTE (F/H)",
   "company": "Conseil et Recrut Loire Auvergne",
   "location": "Annemasse, Saint-Julien-en-Genevois",
   "score": 18,
   "why": "note 18 < 75"
- },
- {
-  "title": "AIDE SOIGNANT (F/H) CDI",
-  "company": "Agence Appel Médical Annecy",
-  "location": "Evian-les-Bains, Thonon-les-Bains",
-  "score": 0,
-  "why": "aucun mot obligatoire"
- },
- {
-  "title": "INFIRMIER (F/H) CDI",
-  "company": "Agence Appel Médical Annecy",
-  "location": "Evian-les-Bains, Thonon-les-Bains",
-  "score": 0,
-  "why": "aucun mot obligatoire"
- },
- {
-  "title": "CDD AIDE SOIGNANT DECEMBRE 2026 H/F",
-  "company": "Agence Appel Médical Annecy",
-  "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
-  "score": 0,
-  "why": "aucun mot obligatoire"
- },
- {
-  "title": "CDD AIDE SOIGNANT (F/H) DECEMBRE 2026-JANVIER 2027",
-  "company": "Agence Appel Médical Annecy",
-  "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
-  "score": 0,
-  "why": "note 0 < 75"
  },
  {
   "title": "Maçon H/F/X",
@@ -1496,6 +1447,132 @@
   "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
   "score": 0,
   "why": "aucun mot obligatoire"
+ },
+ {
+  "title": "Électricien H/F/X",
+  "company": "Fidérim",
+  "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
+  "score": 0,
+  "why": "aucun mot obligatoire"
+ },
+ {
+  "title": "Electricien industriel H/F",
+  "company": "Fidérim",
+  "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
+  "score": 0,
+  "why": "aucun mot obligatoire"
+ },
+ {
+  "title": "Peintre industriel H/F",
+  "company": "Fidérim",
+  "location": "Thorens-Glières, Annecy",
+  "score": 0,
+  "why": "aucun mot obligatoire"
+ },
+ {
+  "title": "Peintre intérieur H/F/X",
+  "company": "Fidérim",
+  "location": "Thorens-Glières, Annecy",
+  "score": 0,
+  "why": "aucun mot obligatoire"
+ },
+ {
+  "title": "Maçon VRD H/F/X",
+  "company": "Fidérim",
+  "location": "Annecy-Nord-Ouest, Annecy",
+  "score": 4,
+  "why": "note 4 < 75"
+ },
+ {
+  "title": "Plombier H/F/X",
+  "company": "Fidérim",
+  "location": "Faverges, Annecy",
+  "score": 4,
+  "why": "note 4 < 75"
+ },
+ {
+  "title": "AIDE SOIGNANT (F/H)",
+  "company": "Agence Appel Médical Annecy",
+  "location": "Annecy, Haute-Savoie",
+  "score": 4,
+  "why": "note 4 < 75"
+ },
+ {
+  "title": "INFIRMIER DE BLOC OPÉRATOIRE DE (F/H)",
+  "company": "Agence Appel Médical Rhône Alpes Bloc",
+  "location": "Saint-Julien-en-Genevois, Haute-Savoie",
+  "score": 0,
+  "why": "note 0 < 75"
+ },
+ {
+  "title": "INFIRMIER (F/H) CDD",
+  "company": "Agence Appel Médical Annecy",
+  "location": "Reignier-Esery, Saint-Julien-en-Genevois",
+  "score": 0,
+  "why": "aucun mot obligatoire"
+ },
+ {
+  "title": "INFIRMIER DE (F/H)",
+  "company": "Agence Appel Médical Annecy",
+  "location": "Thonon-les-Bains, Haute-Savoie",
+  "score": 4,
+  "why": "note 4 < 75"
+ },
+ {
+  "title": "INFIRMIER-CDI (F/H)",
+  "company": "Agence Appel Médical Annecy",
+  "location": "Thonon-les-Bains, Haute-Savoie",
+  "score": 4,
+  "why": "note 4 < 75"
+ },
+ {
+  "title": "CDD IDE (F/H)",
+  "company": "Agence Appel Médical Annecy",
+  "location": "Cluses, Bonneville",
+  "score": 0,
+  "why": "aucun mot obligatoire"
+ },
+ {
+  "title": "Maçon traditionnel H/F/X",
+  "company": "Fidérim",
+  "location": "Evian-les-Bains, Thonon-les-Bains",
+  "score": 0,
+  "why": "aucun mot obligatoire"
+ },
+ {
+  "title": "Aide plombier H/F/X",
+  "company": "Fidérim",
+  "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
+  "score": 0,
+  "why": "aucun mot obligatoire"
+ },
+ {
+  "title": "Électricien CVC H/F/X",
+  "company": "Fidérim",
+  "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
+  "score": 0,
+  "why": "aucun mot obligatoire"
+ },
+ {
+  "title": "AIDE SOIGNANT (F/H) CDI",
+  "company": "Agence Appel Médical Annecy",
+  "location": "Thonon-les-Bains, Haute-Savoie",
+  "score": 0,
+  "why": "aucun mot obligatoire"
+ },
+ {
+  "title": "Chef d'équipe plombier chauffagiste H/F/X",
+  "company": "Fidérim",
+  "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
+  "score": 0,
+  "why": "aucun mot obligatoire"
+ },
+ {
+  "title": "Chef d'équipe plombier H/F/X",
+  "company": "Fidérim",
+  "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
+  "score": 0,
+  "why": "note 0 < 75"
  },
  {
   "title": "Conseiller technique - Diagnostic Automobile F/H",
@@ -1582,6 +1659,13 @@
   "why": "aucun mot obligatoire"
  },
  {
+  "title": "Conseiller Client / Réceptionnaire Après Vente BMW",
+  "company": "Saleve Automobiles",
+  "location": "Annemasse, Saint-Julien-en-Genevois",
+  "score": 0,
+  "why": "note 0 < 75"
+ },
+ {
   "title": "Stage : Stage Assistant Chef de Projet Digitaux - Product Owner Junior H/F",
   "company": "Stage",
   "location": "Argonay, Annecy",
@@ -1601,6 +1685,13 @@
   "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
   "score": 0,
   "why": "aucun mot obligatoire"
+ },
+ {
+  "title": "Développeur fullstack F/H",
+  "company": "Interaction Recrutement Interne",
+  "location": "Haute-Savoie, Auvergne-Rhône-Alpes",
+  "score": 50,
+  "why": "note 50 < 75"
  },
  {
   "title": "Technicien études de prix (H/F)",
@@ -1666,13 +1757,6 @@
   "why": "note 4 < 75"
  },
  {
-  "title": "Business Developer BtoB - Tech & Digital en alternance (H/F)",
-  "company": "EURIDIS",
-  "location": "Lyon, Rhône",
-  "score": 0,
-  "why": "mot exclu dans le titre"
- },
- {
   "title": "Technicien Itinérant Support Client (TISC) (H/F)",
   "company": "France Travail",
   "location": "1er-Arrondissement, Lyon",
@@ -1711,8 +1795,15 @@
   "title": "Europe Sales Director F/H",
   "company": "ETHIKA",
   "location": "Lyon, Rhône",
-  "score": 68,
-  "why": "note 68 < 75"
+  "score": 0,
+  "why": "offre trop ancienne"
+ },
+ {
+  "title": "Business Developer BtoB - Tech & Digital en alternance (H/F)",
+  "company": "EURIDIS",
+  "location": "Lyon, Rhône",
+  "score": 0,
+  "why": "mot exclu dans le titre"
  },
  {
   "title": "Technicien études de prix (H/F)",
@@ -1732,6 +1823,13 @@
   "title": "Conseiller Foncier (H/F)",
   "company": "France Travail",
   "location": "1er-Arrondissement, Lyon",
+  "score": 0,
+  "why": "note 0 < 75"
+ },
+ {
+  "title": "CDI - Ingénieur Développement et Innovation (H/F)",
+  "company": "Hermes",
+  "location": "Pierre-Bénite, Lyon",
   "score": 0,
   "why": "note 0 < 75"
  },
@@ -1776,6 +1874,20 @@
   "location": "Meyzieu, Lyon",
   "score": 0,
   "why": "lieu hors zone (Meyzieu, Lyon)"
+ },
+ {
+  "title": "Directeur d'agence immobilier Professionnel F/H",
+  "company": "HUMAN IMMOBILIER",
+  "location": "Lyon, Rhône",
+  "score": 20,
+  "why": "note 20 < 75"
+ },
+ {
+  "title": "SDR Senior – Responsable de la prospection inbound & outbound F/H",
+  "company": "CAROT'",
+  "location": "Lyon, Rhône",
+  "score": 0,
+  "why": "mot exclu dans le titre"
  },
  {
   "title": "Business Developer / Ingénieur d'Affaires – IT & Cybersécurité en alternance (H/F)",
@@ -1834,20 +1946,6 @@
   "why": "note 38 < 75"
  },
  {
-  "title": "Alternance : Business Developer / Ingénieur d'Affaires – IT & Cybersécurité en alternance (H/F)",
-  "company": "Stage",
-  "location": "Bron, Lyon",
-  "score": 0,
-  "why": "mot exclu dans le titre"
- },
- {
-  "title": "Business Developer BtoB Rhône - Solutions IT (F/H)",
-  "company": "ELAN",
-  "location": "Limonest, Lyon",
-  "score": 0,
-  "why": "lieu hors zone (Limonest, Lyon)"
- },
- {
   "title": "Responsable commercial Bâtiment",
   "company": "INGENIAPRO CONSULTING",
   "location": "Décines-Charpieu, Lyon",
@@ -1890,6 +1988,13 @@
   "why": "lieu hors zone (Meyzieu, Lyon)"
  },
  {
+  "title": "Responsable Commercial B2B ? Literie et Équipement Hôtelier F/H",
+  "company": "Mercato de l'emploi",
+  "location": "Lyon, Rhône",
+  "score": 0,
+  "why": "offre trop ancienne"
+ },
+ {
   "title": "Responsable du Développement Commercial F/H",
   "company": "Quardina",
   "location": "Mions, Lyon",
@@ -1918,18 +2023,18 @@
   "why": "mot exclu dans le titre"
  },
  {
-  "title": "Chef de Projets Réseaux de Chaleur F/H (CDI)",
-  "company": "DALKIA",
-  "location": "Villeurbanne, Lyon",
-  "score": 0,
-  "why": "note 0 < 75"
- },
- {
   "title": "Ingénieur(e) Commercial(e) Mécanique (H/F)",
   "company": "Direct Emploi",
   "location": "Vénissieux, Lyon",
   "score": 60,
   "why": "note 60 < 75"
+ },
+ {
+  "title": "Chef de Projets Réseaux de Chaleur F/H (CDI)",
+  "company": "Dalkia",
+  "location": "Villeurbanne, Lyon",
+  "score": 0,
+  "why": "note 0 < 75"
  },
  {
   "title": "Dessinateur-projeteur en CVC (H/F)",
@@ -2002,13 +2107,6 @@
   "why": "aucun mot obligatoire"
  },
  {
-  "title": "Business Developer - Agence Marketing H/F",
-  "company": "Altaide",
-  "location": "Lyon, Rhône",
-  "score": 70,
-  "why": "note 70 < 75"
- },
- {
   "title": "Technical Business developer",
   "company": "RTE international",
   "location": "Jonage, Lyon",
@@ -2054,8 +2152,8 @@
   "title": "Business developer H/F",
   "company": "FINALEASE GROUP SECURITY",
   "location": "Lyon, Rhône",
-  "score": 57,
-  "why": "note 57 < 75"
+  "score": 0,
+  "why": "offre trop ancienne"
  },
  {
   "title": "Business Developer Ferroviaire H/F",
@@ -2100,6 +2198,13 @@
   "why": "note 65 < 75"
  },
  {
+  "title": "Business Developer - Agence Marketing H/F",
+  "company": "Altaide",
+  "location": "Lyon, Rhône",
+  "score": 70,
+  "why": "note 70 < 75"
+ },
+ {
   "title": "Stage - Digital Business Developer H/F",
   "company": "Codeo",
   "location": "Rillieux-la-Pape, Lyon",
@@ -2119,6 +2224,13 @@
   "location": "Saint-Priest, Lyon",
   "score": 0,
   "why": "lieu hors zone (Saint-Priest, Lyon)"
+ },
+ {
+  "title": "Stage : Stage - Digital Business Developer H/F",
+  "company": "Stage",
+  "location": "Rillieux-la-Pape, Lyon",
+  "score": 0,
+  "why": "mot exclu dans le titre"
  },
  {
   "title": "(H/F) - BUSINESS DEVELOPER JUNIOR LYON - STAGE",
@@ -2184,6 +2296,13 @@
   "why": "mot exclu dans le titre"
  },
  {
+  "title": "Business Developer BtoB Rhône - Solutions IT (F/H)",
+  "company": "ELAN",
+  "location": "Limonest, Lyon",
+  "score": 0,
+  "why": "lieu hors zone (Limonest, Lyon)"
+ },
+ {
   "title": "Business Developer BtoB Rhône - Solutions IT (H/F)",
   "company": "France Travail",
   "location": "Limonest, Lyon",
@@ -2198,13 +2317,6 @@
   "why": "lieu hors zone (Limonest, Lyon)"
  },
  {
-  "title": "Apprentissage - Master 1 - Business Developer Efficience H/F",
-  "company": "Leyton France",
-  "location": "Lyon, Rhône",
-  "score": 0,
-  "why": "mot exclu dans le titre"
- },
- {
   "title": "BUSINESS MANAGER LYON",
   "company": "Red Hot Talents",
   "location": "1er-Arrondissement, Lyon",
@@ -2217,20 +2329,6 @@
   "location": "Tassin-la-Demi-Lune, Lyon",
   "score": 0,
   "why": "offre trop ancienne"
- },
- {
-  "title": "Business manager F/H",
-  "company": "JOB LINK Siège",
-  "location": "Lyon, Rhône",
-  "score": 65,
-  "why": "note 65 < 75"
- },
- {
-  "title": "Ingénieur - Business Manager Life Sciences H/F (CDI)",
-  "company": "TIME RECRUTEMENT",
-  "location": "Limonest, Lyon",
-  "score": 0,
-  "why": "lieu hors zone (Limonest, Lyon)"
  },
  {
   "title": "Business Manager Junior (H/F)",
@@ -2292,8 +2390,8 @@
   "title": "Business Manager (H/F) · Lyon · CDI F/H",
   "company": "LSI LYON",
   "location": "Lyon, Rhône",
-  "score": 68,
-  "why": "note 68 < 75"
+  "score": 0,
+  "why": "offre trop ancienne"
  },
  {
   "title": "Ingénieur d'affaires / Business Manager en Stage (H/F)",
@@ -2317,6 +2415,13 @@
   "why": "mot exclu dans le titre"
  },
  {
+  "title": "Ingénieur - Business Manager Life Sciences H/F (CDI)",
+  "company": "TIME RECRUTEMENT",
+  "location": "Limonest, Lyon",
+  "score": 0,
+  "why": "lieu hors zone (Limonest, Lyon)"
+ },
+ {
   "title": "Ingénieur d'affaires / Business Manager en Stage (H/F)",
   "company": "jobPosting",
   "location": "1er-Arrondissement, Lyon",
@@ -2331,18 +2436,18 @@
   "why": "note 70 < 75"
  },
  {
+  "title": "Business Manager | Ingénieur d'Affaires Junior H/F [Lyon 6e] F/H",
+  "company": "Kairo RH",
+  "location": "Lyon, Rhône",
+  "score": 0,
+  "why": "mot exclu dans le titre"
+ },
+ {
   "title": "Business Development Manager Lifecycle Services",
   "company": "Emerson",
   "location": "Saint-Priest, Lyon",
   "score": 0,
   "why": "lieu hors zone (Saint-Priest, Lyon)"
- },
- {
-  "title": "Manager Vente à Emporter - Livraison - Matsuri H/F",
-  "company": "Matsuri",
-  "location": "Lyon, Rhône",
-  "score": 28,
-  "why": "note 28 < 75"
  },
  {
   "title": "Business Relationship Manager (H/F) - CDI",
@@ -2380,6 +2485,13 @@
   "why": "note 50 < 75"
  },
  {
+  "title": "Manager Vente à Emporter - Livraison - Matsuri H/F",
+  "company": "Matsuri",
+  "location": "Lyon, Rhône",
+  "score": 28,
+  "why": "note 28 < 75"
+ },
+ {
   "title": "Chargé(e) de recrutement",
   "company": "Wellington",
   "location": "Ecully, Lyon",
@@ -2408,18 +2520,11 @@
   "why": "aucun mot obligatoire"
  },
  {
-  "title": "Conseiller Technico Commercial H/F",
-  "company": "Stanley Black & Decker France SAS",
-  "location": "Ecully, Lyon",
-  "score": 30,
-  "why": "note 30 < 75"
- },
- {
-  "title": "Conseiller Technico Commercial - N H/F",
-  "company": "Stanley Black & Decker France SAS",
-  "location": "Ecully, Lyon",
-  "score": 30,
-  "why": "note 30 < 75"
+  "title": "Alternance : Business Developer / Ingénieur d'Affaires – IT & Cybersécurité en alternance (H/F)",
+  "company": "Stage",
+  "location": "Bron, Lyon",
+  "score": 0,
+  "why": "mot exclu dans le titre"
  },
  {
   "title": "Responsable Recrutement et RH en Implant (H/F) - CDI - Lyon (69)",
@@ -2434,6 +2539,20 @@
   "location": "Lyon, Rhône",
   "score": 63,
   "why": "note 63 < 75"
+ },
+ {
+  "title": "Conseiller Technico Commercial H/F",
+  "company": "Stanley Black & Decker France SAS",
+  "location": "Ecully, Lyon",
+  "score": 30,
+  "why": "note 30 < 75"
+ },
+ {
+  "title": "Conseiller Technico Commercial - N H/F",
+  "company": "Stanley Black & Decker France SAS",
+  "location": "Ecully, Lyon",
+  "score": 30,
+  "why": "note 30 < 75"
  },
  {
   "title": "Ingénieur Développement Commercial - Secteur Bâtiment F/H",
@@ -2468,14 +2587,14 @@
   "company": "Michael Page",
   "location": "1er-Arrondissement, Lyon",
   "score": 0,
-  "why": "note 0 < 75"
+  "why": "offre trop ancienne"
  },
  {
   "title": "Chef de secteur des ventes F/H",
   "company": "SYNERGIE",
   "location": "Ecully, Lyon",
-  "score": 18,
-  "why": "note 18 < 75"
+  "score": 0,
+  "why": "offre trop ancienne"
  },
  {
   "title": "Chef de Secteur GMS H/F - Lyon",
@@ -2569,13 +2688,6 @@
   "why": "note 40 < 75"
  },
  {
-  "title": "Responsable des Opérations SAV - Région est - Kpark H/F",
-  "company": "Kpark",
-  "location": "1er-Arrondissement, Lyon",
-  "score": 40,
-  "why": "note 40 < 75"
- },
- {
   "title": "Chef de projets travaux TCE",
   "company": "Fed Construction",
   "location": "Rillieux-la-Pape, Lyon",
@@ -2611,13 +2723,6 @@
   "why": "note 68 < 75"
  },
  {
-  "title": "Chef d'Equipe Electricité H/F",
-  "company": "Crit",
-  "location": "Bron, Lyon",
-  "score": 6,
-  "why": "note 6 < 75"
- },
- {
   "title": "Chef de Groupe Travaux - Génie Civil Industriel - Lyon (H/F)",
   "company": "Direct Emploi",
   "location": "1er-Arrondissement, Lyon",
@@ -2632,11 +2737,32 @@
   "why": "note 5 < 75"
  },
  {
+  "title": "Responsable des Opérations SAV - Région est - Kpark H/F",
+  "company": "Kpark",
+  "location": "1er-Arrondissement, Lyon",
+  "score": 40,
+  "why": "note 40 < 75"
+ },
+ {
+  "title": "Chef d'Agence H/F",
+  "company": "APAVE",
+  "location": "Limonest, Lyon",
+  "score": 0,
+  "why": "lieu hors zone (Limonest, Lyon)"
+ },
+ {
   "title": "Technicien de maintenance industriel (H/F)",
   "company": "Adsearch",
   "location": "Vaulx-en-Velin, Lyon",
   "score": 0,
   "why": "aucun mot obligatoire"
+ },
+ {
+  "title": "Chef d'Equipe Electricité H/F",
+  "company": "Crit",
+  "location": "Bron, Lyon",
+  "score": 6,
+  "why": "note 6 < 75"
  },
  {
   "title": "Chef Gérant Cuisinant - Restauration Collective H/F",
@@ -2672,131 +2798,5 @@
   "location": "Lyon, Rhône",
   "score": 0,
   "why": "note 0 < 75"
- },
- {
-  "title": "Chef d'Equipe Electricité H/F",
-  "company": "France Travail",
-  "location": "Bron, Lyon",
-  "score": 6,
-  "why": "note 6 < 75"
- },
- {
-  "title": "Chef gérant (H/F)",
-  "company": "Direct Emploi",
-  "location": "Bron, Lyon",
-  "score": 0,
-  "why": "note 0 < 75"
- },
- {
-  "title": "Chef d'Equipe Electricité H/F",
-  "company": "CRIT LYON",
-  "location": "Bron, Lyon",
-  "score": 6,
-  "why": "note 6 < 75"
- },
- {
-  "title": "Chef gérant - Saint-Fons (H/F)",
-  "company": "Elior",
-  "location": "Saint-Fons, Lyon",
-  "score": 0,
-  "why": "note 0 < 75"
- },
- {
-  "title": "Juriste d'entreprise en droit des affaires H/F",
-  "company": "implid",
-  "location": "Caluire-et-Cuire, Lyon",
-  "score": 0,
-  "why": "note 0 < 75"
- },
- {
-  "title": "Juriste d'entreprise en droit des affaires F/H",
-  "company": "implid",
-  "location": "Lyon, Rhône",
-  "score": 0,
-  "why": "note 0 < 75"
- },
- {
-  "title": "Chef d'Équipe Élagueur H/F",
-  "company": "Energis RH",
-  "location": "Saint-Genis-Laval, Lyon",
-  "score": 0,
-  "why": "lieu hors zone (Saint-Genis-Laval, Lyon)"
- },
- {
-  "title": "Agent d'accueil (H/F)",
-  "company": "France Travail",
-  "location": "Corbas, Lyon",
-  "score": 0,
-  "why": "lieu hors zone (Corbas, Lyon)"
- },
- {
-  "title": "Chef Gérant Cuisinant - Restauration Collective H/F (H/F)",
-  "company": "France Travail",
-  "location": "Rillieux-la-Pape, Lyon",
-  "score": 6,
-  "why": "note 6 < 75"
- },
- {
-  "title": "Ingénieur procédés (H/F)",
-  "company": "Manpower",
-  "location": "1er-Arrondissement, Lyon",
-  "score": 4,
-  "why": "note 4 < 75"
- },
- {
-  "title": "Chef de Groupe Travaux - Génie Civil Industriel - Lyon (H/F)",
-  "company": "jobPosting",
-  "location": "1er-Arrondissement, Lyon",
-  "score": 0,
-  "why": "offre trop ancienne"
- },
- {
-  "title": "Technico commercial.e Itinérant Est F/H",
-  "company": "FrenchTex",
-  "location": "Mornant, Lyon",
-  "score": 0,
-  "why": "lieu hors zone (Mornant, Lyon)"
- },
- {
-  "title": "Chef de Groupe Travaux - Génie Civil Industriel - Lyon (H/F) (CDI)",
-  "company": "Les Colettes Sourcing",
-  "location": "1er-Arrondissement, Lyon",
-  "score": 0,
-  "why": "note 0 < 75"
- },
- {
-  "title": "Assistante mi-temps ADV H/F",
-  "company": "INITIAL LYON",
-  "location": "Vénissieux, Lyon",
-  "score": 0,
-  "why": "mot exclu dans le titre"
- },
- {
-  "title": "Ingénieur études en signalisation Ferroviaire F/H",
-  "company": "IT LINK FRANCE",
-  "location": "Lyon, Rhône",
-  "score": 0,
-  "why": "note 0 < 75"
- },
- {
-  "title": "Electrotechnicien itinérant F/H",
-  "company": "Cabeo RH",
-  "location": "Lyon, Rhône",
-  "score": 5,
-  "why": "note 5 < 75"
- },
- {
-  "title": "Coordinateur Production Mirage",
-  "company": "Sanofi",
-  "location": "Marcy-l'Étoile, Lyon",
-  "score": 0,
-  "why": "lieu hors zone (Marcy-l'Étoile, Lyon)"
- },
- {
-  "title": "Responsable d'Agence F/H - Négoce",
-  "company": "ADSEARCH",
-  "location": "Saint-Priest, Lyon",
-  "score": 0,
-  "why": "lieu hors zone (Saint-Priest, Lyon)"
  }
 ]
