@@ -1,48 +1,58 @@
 {
-  "startedAt": "2026-12-10T20:59:16.059Z",
+  "startedAt": "2026-12-11T04:46:44.360Z",
   "sources": {
     "arbeitnow": "900 offres",
     "remotive": "84 offres",
     "franceTravail": "accès à l'API « Offres d'emploi » non accordé (autorisation spéciale à demander)",
-    "adzuna": "erreur : 503 Service Temporarily Unavailable — https://api.adzuna.com/v1/api/jobs/fr/search/1",
+    "adzuna": "841 offres",
     "manuel": "1 offre(s)",
     "laBonneBoite": "313 entreprises"
   },
-  "summaries": "5 résumés IA",
-  "finishedAt": "2026-12-10T21:00:52.489Z",
-  "fetched": 985,
-  "unique": 864,
-  "kept": 32,
+  "summaries": "40 résumés IA",
+  "finishedAt": "2026-12-11T04:52:39.199Z",
+  "fetched": 1826,
+  "unique": 1541,
+  "kept": 144,
   "zones": {
     "autres": {
-      "trouvees": 854,
+      "trouvees": 863,
       "retenues": 0,
       "exclues": {
-        "mot exclu dans le titre": 109,
-        "note < 75": 854,
-        "lieu hors zone": 640,
-        "aucun mot obligatoire": 105
+        "lieu hors zone": 633,
+        "note < 75": 863,
+        "aucun mot obligatoire": 107,
+        "mot exclu dans le titre": 123
       }
     },
     "Lyon": {
-      "trouvees": 3,
-      "retenues": 0,
+      "trouvees": 402,
+      "retenues": 91,
       "exclues": {
-        "lieu hors zone": 1,
+        "lieu hors zone": 48,
+        "mot exclu dans le titre": 48,
+        "aucun mot obligatoire": 29,
         "offre trop ancienne": 1
       }
     },
     "Haute-Savoie": {
-      "trouvees": 3,
-      "retenues": 1,
-      "exclues": {}
+      "trouvees": 239,
+      "retenues": 21,
+      "exclues": {
+        "mot exclu dans le titre": 45,
+        "aucun mot obligatoire": 19,
+        "offre trop ancienne": 1
+      }
     },
     "Genève": {
-      "trouvees": 4,
-      "retenues": 1,
-      "exclues": {}
+      "trouvees": 37,
+      "retenues": 6,
+      "exclues": {
+        "lieu hors zone": 1,
+        "aucun mot obligatoire": 2,
+        "mot exclu dans le titre": 2
+      }
     }
   },
-  "prospection": "40 entreprises examinées, 0 nouvelles adresses ; 28 offres et 47 entreprises joignables par e-mail",
+  "prospection": "40 entreprises examinées, 2 nouvelles adresses ; 38 offres et 47 entreprises joignables par e-mail",
   "reponses": "9 réponse(s) suivie(s)"
 }

@@ -1,0 +1,25 @@
+{
+  "id": "adzuna-5997896030",
+  "folder": "adzuna-5997896030",
+  "auto": true,
+  "title": "Commercial Export – Belgique / Luxembourg F/H",
+  "company": "SYVECO",
+  "url": "https://www.adzuna.fr/details/5997896030?utm_medium=api&utm_source=d81896fb",
+  "contactEmail": "rh@syveco.com",
+  "contactEmailSource": "https://www.syveco.com/en/career",
+  "lang": "fr",
+  "letterSource": "modèle — IA indisponible (Gemini indisponible (gemini-omni-1.2-flash: 429, gemini-omni-1.1-flash: 429, gem)",
+  "pdf": true,
+  "sent": "envoyé",
+  "matched": [
+    "Direction commerciale",
+    "Business development",
+    "Prospection B2B",
+    "Gestion de portefeuille clients",
+    "Développement international"
+  ],
+  "missing": [
+    "Unknown"
+  ],
+  "createdAt": "2026-12-11T04:57:54.951Z"
+}

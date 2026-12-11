@@ -364,9 +364,18 @@
   },
   "banque de france": {
     "name": "BANQUE DE FRANCE",
-    "reason": "site officiel introuvable",
+    "website": "https://www.banque-france.fr/fr",
+    "reason": "aucune adresse de recrutement publiée sur le site",
     "v": 3,
-    "checkedAt": "2026-11-23T19:39:04.145Z"
+    "isRecruiter": false,
+    "sirens": [
+      "572104891",
+      "582131264"
+    ],
+    "generic": null,
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-11T04:56:36.504Z"
   },
   "trading el": {
     "name": "TRADING EL",
@@ -463,7 +472,9 @@
     "name": "CARRE SANTE BEAUTE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T20:12:49.995Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-11T04:57:14.464Z"
   },
   "renovel": {
     "name": "RENOVEL",
@@ -838,7 +849,9 @@
     "name": "STATKRAFT MARKETS GMBH",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T19:39:19.193Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-11T04:56:42.860Z"
   },
   "arthrex france": {
     "name": "ARTHREX FRANCE",
@@ -907,9 +920,15 @@
   },
   "ansys france": {
     "name": "ANSYS FRANCE",
-    "reason": "site officiel introuvable",
+    "website": "https://ansys.synopsys.com/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
     "v": 3,
-    "checkedAt": "2026-11-23T19:40:09.956Z"
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": null,
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-11T04:56:36.432Z"
   },
   "bu invest": {
     "name": "BU INVEST",
@@ -1409,7 +1428,8 @@
     "name": "Rosen et Beaumont",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T20:17:46.909Z"
+    "checkedAt": "2026-11-23T20:17:46.909Z",
+    "aiTried": true
   },
   "invenio": {
     "name": "INVENIO",
@@ -1488,7 +1508,9 @@
     "name": "FIDERIM LYON",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T20:18:08.629Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-11T04:56:22.772Z"
   },
   "som saint priest": {
     "name": "SOM Saint Priest",
@@ -3876,7 +3898,9 @@
     "name": "CAISSE DE CREDIT MUNICIPAL DE LYON",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T15:18:38.587Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-11T04:56:47.450Z"
   },
   "histoire de points de vue": {
     "name": "HISTOIRE DE POINTS DE VUE",
@@ -5664,7 +5688,9 @@
     "name": "CRIT LYON",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-12-06T14:35:39.016Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-11T04:56:30.623Z"
   },
   "spie batignolles": {
     "name": "SPIE BATIGNOLLES",
@@ -5745,7 +5771,8 @@
     "name": "AMS",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-12-06T23:23:52.619Z"
+    "checkedAt": "2026-12-06T23:23:52.619Z",
+    "aiTried": true
   },
   "celad lyon": {
     "name": "CELAD-Lyon",
@@ -6080,5 +6107,120 @@
     "reason": "site officiel introuvable",
     "v": 3,
     "checkedAt": "2026-12-10T06:54:20.762Z"
+  },
+  "dmf": {
+    "name": "DMF",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-11T04:52:45.522Z",
+    "aiTried": true
+  },
+  "lien et competences": {
+    "name": "LIEN ET COMPETENCES",
+    "website": "https://lien-competences.fr/",
+    "email": "recrutement@lien-competences.fr",
+    "source": "https://lien-competences.fr/",
+    "verified": "nom",
+    "kind": "recrutement",
+    "v": 3,
+    "isRecruiter": true,
+    "sirens": [
+      "883735904",
+      "484141395",
+      "907751663"
+    ],
+    "generic": null,
+    "checkedAt": "2026-12-11T04:52:49.532Z"
+  },
+  "syveco": {
+    "name": "SYVECO",
+    "website": "https://www.syveco.com/en/",
+    "email": "rh@syveco.com",
+    "source": "https://www.syveco.com/en/career",
+    "verified": "nom",
+    "kind": "recrutement",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [
+      "487897449"
+    ],
+    "generic": {
+      "email": "info@syveco.com",
+      "source": "https://www.syveco.com/en//contact-us"
+    },
+    "checkedAt": "2026-12-11T04:52:55.067Z"
+  },
+  "compagnie de l arc atlantique": {
+    "name": "COMPAGNIE DE L'ARC ATLANTIQUE",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-11T04:53:17.111Z",
+    "aiTried": true
+  },
+  "gojob": {
+    "name": "Gojob",
+    "website": "https://gojob.com/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": true,
+    "sirens": [],
+    "generic": null,
+    "checkedAt": "2026-12-11T04:53:23.737Z"
+  },
+  "niji": {
+    "name": "Niji",
+    "website": "https://trusted.domainseller.site/niji.eu",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": null,
+    "checkedAt": "2026-12-11T04:53:32.538Z"
+  },
+  "mca groupe": {
+    "name": "MCA Groupe",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-11T04:56:21.630Z"
+  },
+  "everience": {
+    "name": "Everience",
+    "website": "https://www.everience.com/fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [
+      "381983568"
+    ],
+    "generic": null,
+    "checkedAt": "2026-12-11T04:53:46.881Z"
+  },
+  "copytop": {
+    "name": "COPYTOP",
+    "website": "https://www.copytop.com/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [
+      "330621244"
+    ],
+    "generic": null,
+    "checkedAt": "2026-12-11T04:53:51.133Z"
+  },
+  "pestaly": {
+    "name": "Pestaly",
+    "website": "https://www.pestaly.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": {
+      "email": "contact@pestaly.fr",
+      "source": "https://www.pestaly.fr/contact.html"
+    },
+    "genericVerdict": "taille inconnue et activité hors recrutement : on préfère ne pas écrire à l'adresse générale",
+    "checkedAt": "2026-12-11T04:53:51.599Z"
   }
 }
