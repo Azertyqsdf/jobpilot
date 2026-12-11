@@ -434,13 +434,17 @@
     "name": "ETABLISSEMENTS DESCOURS ET CABAUD RHONE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T19:40:25.545Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-11T08:39:19.117Z"
   },
   "chambre de commerce et d industrie de re": {
     "name": "CHAMBRE DE COMMERCE ET D'INDUSTRIE DE RE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T19:39:57.328Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-11T08:38:55.820Z"
   },
   "rex rotary": {
     "name": "REX ROTARY",
@@ -466,7 +470,9 @@
     "name": "BABOLAT VS",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-23T19:40:17.990Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-11T08:39:11.401Z"
   },
   "carre sante beaute": {
     "name": "CARRE SANTE BEAUTE",
@@ -3697,8 +3703,9 @@
     "name": "SI BUREAUTIQUE RHONE ALPES",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T01:04:48.686Z",
-    "aiTried": true
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-11T08:38:21.408Z"
   },
   "akkodis digital sas": {
     "name": "AKKODIS DIGITAL SAS",
@@ -3964,7 +3971,9 @@
     "name": "ONLYCE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T15:18:59.029Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-11T08:38:25.284Z"
   },
   "cembre sarl": {
     "name": "CEMBRE SARL",
@@ -3995,9 +4004,18 @@
   },
   "la compagnie des sens": {
     "name": "LA COMPAGNIE DES SENS",
-    "reason": "site officiel introuvable",
+    "website": "https://www.compagnie-des-sens.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
     "v": 3,
-    "checkedAt": "2026-11-27T15:19:17.201Z"
+    "isRecruiter": false,
+    "sirens": [
+      "799020516",
+      "824537286"
+    ],
+    "generic": null,
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-11T08:38:27.024Z"
   },
   "king jouet": {
     "name": "KING JOUET",
@@ -4062,7 +4080,9 @@
     "name": "SOFTWAY MEDICAL DEVELOPPEMENT",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T15:19:42.543Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-11T08:38:40.496Z"
   },
   "komia": {
     "name": "KOMIA",
@@ -4102,13 +4122,16 @@
     "name": "ASIAN CONCEPT",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T15:19:59.685Z"
+    "checkedAt": "2026-11-27T15:19:59.685Z",
+    "aiTried": true
   },
   "arkane studios": {
     "name": "ARKANE STUDIOS",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T15:20:05.510Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-11T08:39:22.010Z"
   },
   "descasystem sas": {
     "name": "DESCASYSTEM SAS",
@@ -4124,19 +4147,38 @@
     "name": "LR HEALTH & BEAUTY SYSTEMS SAS",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T15:20:11.527Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-11T08:39:32.516Z"
   },
   "sungrow power france": {
     "name": "SUNGROW POWER (FRANCE)",
-    "reason": "site officiel introuvable",
+    "website": "https://www.sungrowpower.com/us/en",
+    "reason": "aucune adresse de recrutement publiée sur le site",
     "v": 3,
-    "checkedAt": "2026-11-27T15:20:13.665Z"
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": {
+      "email": "infosec@sungrowpower.com",
+      "source": "https://www.sungrowpower.com/us/en/about-us/contact-us"
+    },
+    "genericVerdict": "petite entreprise (20 à 49 salariés)",
+    "email": "infosec@sungrowpower.com",
+    "source": "https://www.sungrowpower.com/us/en/about-us/contact-us",
+    "kind": "contact-pertinent",
+    "why": "petite entreprise (20 à 49 salariés)",
+    "verified": "nom",
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-11T08:39:25.080Z"
   },
   "ebra medias bourgogne rhone alpes": {
     "name": "EBRA MEDIAS BOURGOGNE RHONE-ALPES",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T15:20:20.580Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-11T08:39:11.721Z"
   },
   "adjectif": {
     "name": "ADJECTIF",
@@ -4178,7 +4220,8 @@
     "name": "LM ECO PRODUCTION",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T20:21:30.670Z"
+    "checkedAt": "2026-11-27T20:21:30.670Z",
+    "aiTried": true
   },
   "infitel": {
     "name": "INFITEL",
@@ -6222,5 +6265,32 @@
     },
     "genericVerdict": "taille inconnue et activité hors recrutement : on préfère ne pas écrire à l'adresse générale",
     "checkedAt": "2026-12-11T04:53:51.599Z"
+  },
+  "cv recrute": {
+    "name": "CV RECRUTE",
+    "website": "https://www.cvrecrute.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": true,
+    "sirens": [
+      "982399883"
+    ],
+    "generic": null,
+    "checkedAt": "2026-12-11T08:36:15.712Z"
+  },
+  "adone conseil": {
+    "name": "Adone Conseil",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-11T08:38:11.424Z"
+  },
+  "etablissement novahe": {
+    "name": "Etablissement : NOVAHE",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-11T08:36:47.442Z",
+    "aiTried": true
   }
 }

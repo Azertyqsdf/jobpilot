@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T04:52:39.197Z",
+ "updatedAt": "2026-12-11T08:36:13.475Z",
  "companies": [
   {
    "id": "lbb-83059066700028",
@@ -1869,11 +1869,13 @@
    "sector": "Commerce de gros (commerce interentreprises) de matériel électrique",
    "headcount": "",
    "score": 4.0673380509,
-   "email": "",
+   "email": "infosec@sungrowpower.com",
    "phone": "",
-   "website": "",
+   "website": "https://www.sungrowpower.com/us/en",
    "distance": null,
-   "rome": "M1302"
+   "rome": "M1302",
+   "emailSource": "https://www.sungrowpower.com/us/en/about-us/contact-us",
+   "emailWhy": "petite entreprise (20 à 49 salariés)"
   },
   {
    "id": "lbb-33280187700033",
