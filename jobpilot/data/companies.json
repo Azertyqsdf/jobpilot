@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T04:36:27.103Z",
+ "updatedAt": "2026-12-12T08:47:34.525Z",
  "companies": [
   {
    "id": "lbb-83059066700028",
@@ -3137,11 +3137,13 @@
    "sector": "Activités des agences de publicité",
    "headcount": "",
    "score": 2.55969651425,
-   "email": "",
+   "email": "contact@groupe361.com",
    "phone": "",
-   "website": "",
+   "website": "https://groupe361.com/",
    "distance": null,
-   "rome": "D1402"
+   "rome": "D1402",
+   "emailSource": "https://groupe361.com/contact/",
+   "emailWhy": "petite entreprise (20 à 49 salariés)"
   },
   {
    "id": "lbb-82138584600018",

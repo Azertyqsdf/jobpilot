@@ -1900,7 +1900,9 @@
     "name": "SILAEXPERT",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-24T13:51:11.839Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-12T08:52:12.352Z"
   },
   "composants circuits imprimes eurolam": {
     "name": "COMPOSANTS CIRCUITS IMPRIMES EUROLAM",
@@ -4701,9 +4703,26 @@
   },
   "groupe 361": {
     "name": "GROUPE 361",
-    "reason": "site officiel introuvable",
+    "website": "https://groupe361.com/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
     "v": 3,
-    "checkedAt": "2026-11-28T00:35:50.135Z"
+    "isRecruiter": false,
+    "sirens": [
+      "432158186"
+    ],
+    "generic": {
+      "email": "contact@groupe361.com",
+      "source": "https://groupe361.com/contact/"
+    },
+    "genericVerdict": "petite entreprise (20 à 49 salariés)",
+    "email": "contact@groupe361.com",
+    "source": "https://groupe361.com/contact/",
+    "kind": "contact-pertinent",
+    "why": "petite entreprise (20 à 49 salariés)",
+    "verified": "nom",
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-12T08:51:48.242Z"
   },
   "nomade productions": {
     "name": "NOMADE PRODUCTIONS",
@@ -4715,7 +4734,9 @@
     "name": "EVER TEAM SOFTWARE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-28T00:35:50.478Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-12T08:52:09.653Z"
   },
   "happyneuron": {
     "name": "HAPPYNEURON",
@@ -4783,7 +4804,8 @@
     "name": "GREENBUDDY",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-28T00:36:03.303Z"
+    "checkedAt": "2026-11-28T00:36:03.303Z",
+    "aiTried": true
   },
   "old skull games": {
     "name": "OLD SKULL GAMES",
@@ -4817,7 +4839,8 @@
     "name": "PROMOTION L ET H",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-28T00:36:07.505Z"
+    "checkedAt": "2026-11-28T00:36:07.505Z",
+    "aiTried": true
   },
   "eab construction": {
     "name": "EAB CONSTRUCTION",
@@ -6191,7 +6214,8 @@
     "name": "VIQI",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-12-10T06:54:20.762Z"
+    "checkedAt": "2026-12-10T06:54:20.762Z",
+    "aiTried": true
   },
   "dmf": {
     "name": "DMF",
@@ -6378,5 +6402,44 @@
     "aiTried": true,
     "aliasesTried": true,
     "checkedAt": "2026-12-12T04:38:51.592Z"
+  },
+  "solidarite pour reussir": {
+    "name": "SOLIDARITE POUR REUSSIR",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-12T08:47:53.214Z",
+    "aiTried": true
+  },
+  "michael page international france": {
+    "name": "MICHAEL PAGE INTERNATIONAL FRANCE",
+    "website": "https://www.michaelpage.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": true,
+    "sirens": [
+      "338338700",
+      "399256890"
+    ],
+    "generic": null,
+    "checkedAt": "2026-12-12T08:48:03.196Z"
+  },
+  "epitech": {
+    "name": "Epitech",
+    "website": "https://www.epitech.eu/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [
+      "423855196"
+    ],
+    "generic": null,
+    "checkedAt": "2026-12-12T08:48:18.777Z"
+  },
+  "cristal rh": {
+    "name": "Cristal RH",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "checkedAt": "2026-12-12T08:48:44.441Z",
+    "aiTried": true
   }
 }
