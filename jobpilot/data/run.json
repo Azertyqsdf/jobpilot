@@ -1,59 +1,58 @@
 {
-  "startedAt": "2026-12-11T22:06:01.792Z",
+  "startedAt": "2026-12-12T04:31:00.956Z",
   "sources": {
     "arbeitnow": "900 offres",
     "remotive": "78 offres",
     "franceTravail": "accès à l'API « Offres d'emploi » non accordé (autorisation spéciale à demander)",
-    "adzuna": "852 offres",
+    "adzuna": "813 offres",
     "manuel": "1 offre(s)",
     "laBonneBoite": "313 entreprises"
   },
-  "summaries": "résumés automatiques (IA indisponible : Gemini indisponible (gemini-omni-1.2-flash: 429, gemini-omni-1.1-flash: 429, gemini-flash-latest: 0))",
-  "finishedAt": "2026-12-11T22:13:25.423Z",
-  "fetched": 1831,
-  "unique": 1584,
-  "kept": 136,
+  "summaries": "40 résumés IA",
+  "finishedAt": "2026-12-12T04:36:27.104Z",
+  "fetched": 1792,
+  "unique": 1522,
+  "kept": 142,
   "zones": {
     "autres": {
-      "trouvees": 878,
+      "trouvees": 846,
       "retenues": 0,
       "exclues": {
-        "lieu hors zone": 648,
-        "note < 75": 878,
-        "aucun mot obligatoire": 124,
-        "mot exclu dans le titre": 106
-      }
-    },
-    "Genève": {
-      "trouvees": 41,
-      "retenues": 6,
-      "exclues": {
-        "offre trop ancienne": 5,
-        "lieu hors zone": 1,
-        "aucun mot obligatoire": 4,
-        "mot exclu dans le titre": 2
+        "lieu hors zone": 631,
+        "note < 75": 846,
+        "mot exclu dans le titre": 95,
+        "aucun mot obligatoire": 120
       }
     },
     "Lyon": {
-      "trouvees": 415,
-      "retenues": 86,
+      "trouvees": 411,
+      "retenues": 88,
       "exclues": {
-        "lieu hors zone": 54,
-        "mot exclu dans le titre": 49,
-        "aucun mot obligatoire": 23,
-        "offre trop ancienne": 26
+        "lieu hors zone": 56,
+        "mot exclu dans le titre": 56,
+        "aucun mot obligatoire": 29,
+        "offre trop ancienne": 3
+      }
+    },
+    "Genève": {
+      "trouvees": 37,
+      "retenues": 7,
+      "exclues": {
+        "lieu hors zone": 1,
+        "aucun mot obligatoire": 3,
+        "mot exclu dans le titre": 3
       }
     },
     "Haute-Savoie": {
-      "trouvees": 250,
-      "retenues": 18,
+      "trouvees": 228,
+      "retenues": 22,
       "exclues": {
-        "offre trop ancienne": 14,
-        "mot exclu dans le titre": 43,
-        "aucun mot obligatoire": 24
+        "mot exclu dans le titre": 40,
+        "aucun mot obligatoire": 23,
+        "offre trop ancienne": 1
       }
     }
   },
-  "prospection": "40 entreprises examinées, 0 nouvelles adresses ; 37 offres et 48 entreprises joignables par e-mail",
+  "prospection": "40 entreprises examinées, 0 nouvelles adresses ; 39 offres et 48 entreprises joignables par e-mail",
   "reponses": "9 réponse(s) suivie(s)"
 }

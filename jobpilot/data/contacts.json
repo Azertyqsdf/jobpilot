@@ -586,7 +586,8 @@
     "name": "INFIOS FRANCE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-24T13:50:26.737Z"
+    "checkedAt": "2026-11-24T13:50:26.737Z",
+    "aiTried": true
   },
   "cognizant technology solutions france": {
     "name": "COGNIZANT TECHNOLOGY SOLUTIONS FRANCE",
@@ -600,7 +601,8 @@
     "name": "EG RADIO DIGITAL",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-24T13:50:27.050Z"
+    "checkedAt": "2026-11-24T13:50:27.050Z",
+    "aiTried": true
   },
   "my digital buildings": {
     "name": "MY DIGITAL BUILDINGS",
@@ -1808,7 +1810,9 @@
     "name": "POSITIVE GROUP LYON",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-24T13:50:49.929Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-12T04:39:27.220Z"
   },
   "digitalisim": {
     "name": "DIGITALISIM",
@@ -4225,8 +4229,9 @@
     "name": "LM ECO PRODUCTION",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T20:21:30.670Z",
-    "aiTried": true
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-12T04:39:00.526Z"
   },
   "infitel": {
     "name": "INFITEL",
@@ -4543,7 +4548,9 @@
     "name": "UNION RCF NOTRE-DAME",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T20:23:34.569Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-12T04:39:07.251Z"
   },
   "sogelink group": {
     "name": "SOGELINK GROUP",
@@ -4578,7 +4585,9 @@
     "name": "BOSCH REXROTH D.S.I.",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T20:23:54.071Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-12T04:39:53.459Z"
   },
   "visiosfeir": {
     "name": "VISIOSFEIR",
@@ -4627,7 +4636,9 @@
     "name": "ECOD'AIR EA",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T20:24:23.797Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-12T04:39:53.240Z"
   },
   "jmj com": {
     "name": "JMJ COM",
@@ -4674,7 +4685,9 @@
     "name": "ARCHI CHOUETTE",
     "reason": "site officiel introuvable",
     "v": 3,
-    "checkedAt": "2026-11-27T20:24:49.922Z"
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-12T04:39:54.894Z"
   },
   "system med": {
     "name": "SYSTEM MED",
@@ -6321,5 +6334,49 @@
     "v": 3,
     "checkedAt": "2026-12-11T08:36:47.442Z",
     "aiTried": true
+  },
+  "s you": {
+    "name": "S&You",
+    "website": "https://www.sandyou.fr/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": true,
+    "sirens": [
+      "329925010"
+    ],
+    "generic": null,
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-12T04:38:23.462Z"
+  },
+  "ilem group": {
+    "name": "ilem Group",
+    "website": "https://www.ilemgroup.com/",
+    "reason": "aucune adresse de recrutement publiée sur le site",
+    "v": 3,
+    "isRecruiter": false,
+    "sirens": [],
+    "generic": {
+      "email": "info@ilemgroup.com",
+      "source": "https://www.ilemgroup.com/contact/"
+    },
+    "genericVerdict": "taille inconnue et activité hors recrutement : on préfère ne pas écrire à l'adresse générale",
+    "checkedAt": "2026-12-12T04:36:37.820Z"
+  },
+  "adequat lyon tertiaire": {
+    "name": "ADEQUAT LYON TERTIAIRE",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-12T04:38:33.434Z"
+  },
+  "adapei 69": {
+    "name": "Adapei 69",
+    "reason": "site officiel introuvable",
+    "v": 3,
+    "aiTried": true,
+    "aliasesTried": true,
+    "checkedAt": "2026-12-12T04:38:51.592Z"
   }
 }
